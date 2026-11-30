@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-11-29T18:20:55.065422+00:00
+Laatste update: 2026-11-30T00:55:01.105393+00:00
 
 ## Vogelgriep vastgesteld in Zegveld
 
