@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-05T00:15:16.041424+00:00
+Laatste update: 2026-12-05T08:31:57.753060+00:00
 
 ## Nederland en Europa zetten schouders onder verbetering van waterkwaliteit
 
@@ -815,54 +815,6 @@ Question for written answer E-004864/2026 to the Commission Rule 144 Sakis Arnao
 Priority question for written answer P-004943/2026 to the Commission Rule 144 Liesbet Sommen (PPE) Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004943_EN.html
-
----
-
-## Answer to a written question - Apple and Siri AI: EU consumers pay more for less. What safeguards against misleading advertising? - E-004182/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Fri, 04 Dec 2026 07:53:17 GMT
-
-See question(s) : E-004182/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004182-ASW_EN.pdf
-
----
-
-## Answer to a written question - Unresolved concerns regarding the composition of Bulgaria’s Supreme Judicial Council - E-004373/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Fri, 04 Dec 2026 07:53:15 GMT
-
-See question(s) : E-004373/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004373-ASW_EN.pdf
-
----
-
-## Answer to a written question - Adequate minimum wages in the EU - E-004482/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Fri, 04 Dec 2026 07:53:13 GMT
-
-See question(s) : E-004482/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004482-ASW_EN.pdf
-
----
-
-## Answer to a written question - Financial independence and self-determination of women - E-004072/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Fri, 04 Dec 2026 07:53:01 GMT
-
-See question(s) : E-004072/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004072-ASW_EN.pdf
 
 ---
 
