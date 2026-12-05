@@ -1,6 +1,18 @@
 # Politieke monitor
 
-Laatste update: 2026-12-04T17:28:59.175605+00:00
+Laatste update: 2026-12-05T00:15:16.041424+00:00
+
+## Nederland en Europa zetten schouders onder verbetering van waterkwaliteit
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 04 Dec 2026 18:03:00 GMT
+
+Minister Vincent Karremans (Infrastructuur en Waterstaat), minister Jaimi van Essen (Landbouw, Visserij, Voedselzekerheid en Natuur) en Eurocommissaris Jessika Roswall (Milieu, Waterbestendigheid en Circulaire Economie) hebben vandaag afgesproken...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/nederland-en-europa-zetten-schouders-onder-verbetering-van-waterkwaliteit
+
+---
 
 ## Agenda - The Week Ahead 07 – 13 December 2026
 
@@ -1886,18 +1898,6 @@ Minister-president Jetten is woensdag 2 december 2026 met een afvaardiging van h
 
 ---
 
-## Defensie investeert € 26,5 miljoen in Nederlandse technologie
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Mon, 30 Nov 2026 11:00:00 GMT
-
-Het kabinet heeft € 26,5 miljoen toegekend voor onderzoek en start-ups en onderzoek binnen het defensie en veiligheidsdomein. Dat maakt het ministerie van Economische Zaken en Klimaat samen met het ministerie van Defensie bekend.
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/defensie-investeert-euro265-miljoen-in-nederlandse-technologie
-
----
-
 ## Press release - EU Parliament leaders to discuss Lithuanian presidency priorities in Vilnius
 
 **Bron:** Europees Parlement - Persberichten
@@ -2534,6 +2534,30 @@ Source : © European Union, 2026 - EP
 
 ---
 
+## Food innovation : building public trust and outreach : Eurobarometer summary
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Tue, 27 Oct 2026 23:00:00 GMT
+
+Europe's food systems are facing a growing range of challenges. Climate change, biodiversity loss, pressure on natural resources, changing consumer expectations, global supply chain disruptions and the need to ensure long-term food security are increasingly shaping discussions about the future of food systems. At the same time, the European Union is seeking to strengthen the sustainability, resilience and competitiveness of its agri-food sector while continuing to ensure high standards of food safety and consumer protection. In this context, food innovation is receiving growing attention from policymakers, researchers, farmers, food producers and consumers. New technologies and production methods are being developed to help address challenges such as climate change, resource scarcity, pests and plant diseases, while supporting sustainable food production and expanding consumer choice. Food innovation may also contribute to broader European objectives related to food security, environmental sustainability, economic growth and scientific leadership.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/1f54451b-d7fd-11f1-8501-01aa75ed71a1/language-en
+
+---
+
+## Food innovation : building public trust and outreach : Eurobarometer report
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Tue, 27 Oct 2026 23:00:00 GMT
+
+Europe's food systems are facing a growing range of challenges. Climate change, biodiversity loss, pressure on natural resources, changing consumer expectations, global supply chain disruptions and the need to ensure long-term food security are increasingly shaping discussions about the future of food systems. At the same time, the European Union is seeking to strengthen the sustainability, resilience and competitiveness of its agri-food sector while continuing to ensure high standards of food safety and consumer protection. In this context, food innovation is receiving growing attention from policymakers, researchers, farmers, food producers and consumers. New technologies and production methods are being developed to help address challenges such as climate change, resource scarcity, pests and plant diseases, while supporting sustainable food production and expanding consumer choice. Food innovation may also contribute to broader European objectives related to food security, environmental sustainability, economic growth and scientific leadership.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/43151a21-d7fd-11f1-8501-01aa75ed71a1/language-en
+
+---
+
 ## Highlights - Votes: generational renewal, Indonesia, Canada and organics  - Committee on Agriculture and Rural Development
 
 **Bron:** Europees Parlement - AGRI
@@ -2567,6 +2591,122 @@ On 5 November 2026, AGRI Members and Commissioner  Christophe Hansen will explor
 On 4 November 2026, Members will exchange on the Commission’s new strategy for research and innovation in agriculture, forestry, rural areas and food systems. This new approach is intended to bring research closer to farmers and help innovation reach the market faster. It will be implemented through the Horizon Europe 2028-2034 programme, and the European Competitiveness Fund. Agenda and documents for the meeting of 4-5 November 2026 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/committees/en/product/product-details/20261027CAN79808
+
+---
+
+## Food and veterinary audits : programme 2027
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Mon, 12 Oct 2026 22:00:00 GMT
+
+This document provides the programme of audits and other controls on food and feed safety, animal health and welfare, plant health and import controls for 2027.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/434fb607-c77e-11f1-a77b-01aa75ed71a1/language-en
+
+---
+
+## Monitoring the nutrition quality of Europe’s food offer : insights on gaps and opportunities for food reformulation
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Mon, 05 Oct 2026 22:00:00 GMT
+
+Food reformulation policies for healthier food and beverage products available to consumers are considered among the most cost-effective actions to reduce unhealthy diets. Through different EU-funded programs (EUREMO, and Joint Actions Best-ReMaP and JANPA), several European countries were able to access funding and share best practices to support the harmonized collection of data from packaged foods and beverages. This harmonised data is hosted in the Food and Beverages Labels Explorer (FABLE), created by the Joint Research Centre, and is displayed in an interactive and intuitive way for policy makers, researchers, and the public. This report presents the results of the analysis of the European food-offer across five priority categories (breakfast cereals, bread products, fresh dairy & desserts, delicatessen meats and soft drinks) across 21 European countries. Our findings show that reformulation is both possible and urgently needed, with wide country-to-country variations in nutrient content and many sub-categories displaying large distributions of sugars, fats, salt and fibre. The evidence directly supports EU policy levers - targeted reformulation incentives, updated nutrient benchmarks, and enhanced FABLE-based monitoring - to accelerate healthier product portfolios and reduce diet-related disease burden.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/d737205f-c14e-11f1-988f-01aa75ed71a1/language-en
+
+---
+
+## The food and beverage market entry handbook Canada : a practical guide to the market in Canada for European agri-food products
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Sun, 13 Sep 2026 22:00:00 GMT
+
+This Handbook is intended to act as a reference for those agri-food producers planning for, or in the process of entering, the Canadian market. This Handbook provides step by-step guides on entering the agri-food market in Canada including relevant information such as analysis of the Canadian market for different product categories, market access and market entry procedures, IP protection, referrals to professional buyers and a signposting and referral system providing useful contacts and ways to penetrate the Canadian market.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/73a80c36-b0dd-11f1-b9e5-01aa75ed71a1/language-en
+
+---
+
+## The food and beverage market entry handbook Mexico : a practical guide to the market in Mexico for European agri-food products
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Wed, 02 Sep 2026 22:00:00 GMT
+
+This Handbook is intended to act as a reference for those agri-food producers planning for, or in the process of entering, the Mexican market. This Handbook provides step-by step guides on entering the agri-food market in Mexico including relevant information such as analysis of the Mexican market for different product categories, market access and market entry procedures, IP protection, referrals to professional buyers and a signposting and referral system providing useful contacts and ways to penetrate the Mexican market.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/9f23593d-a806-11f1-b25c-01aa75ed71a1/language-en
+
+---
+
+## Building FOOD 2040 stakeholder input for the new EU R&I strategic agenda for food systems : analysis and synthesis of the results from the open consultation survey
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Wed, 08 Jul 2026 22:00:00 GMT
+
+The report summarises input from 631 survey respondents and 63 written submissions to inform Food 2040, the new EU Strategic R&I Agenda for Food Systems. Stakeholders value the systems-thinking approach introduced by Food 2030 and see Food 2040 as an opportunity to build on it by strengthening implementation, impact, deployment and uptake. Key priorities include environmental impact, healthier diets, resilience, strategic autonomy, circularity, protein diversification, short supply chains and the scale-up of food-system innovation.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/388df32b-7cce-11f1-bf5e-01aa75ed71a1/language-en
+
+---
+
+## The food and beverage market entry handbook Thailand : a practical guide to the market in Thailand for European agri-food products
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Tue, 05 May 2026 22:00:00 GMT
+
+This Handbook is intended to act as a reference for those agri-food producers planning for, or in the process of entering, the Thai market. This Handbook provides step-by-step guides on entering the agri-food market in Thailand including relevant information such as analysis of the Thai market for different product categories, market access and market entry procedures, IP protection, referrals to professional buyers and a signposting and referral system providing useful contacts and ways to penetrate the Thai market.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/b192dd99-49bb-11f1-8095-01aa75ed71a1/language-en
+
+---
+
+## Food hygiene rules in the EU : consistent safety across the food chain
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Wed, 04 Feb 2026 23:00:00 GMT
+
+All food businesses operating in the EU — regardless of their size or type — must comply with basic hygiene requirements. Since 2006, the EU has applied a harmonised food hygiene policy known as the “Hygiene Package”, which sets a single framework of rules for all food and food businesses across Member States
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/7cf66af3-03d4-11f1-825d-01aa75ed71a1/language-en
+
+---
+
+## Literature review on the economics of food waste and losses in the food supply chain : evaluation of food waste interventions
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Thu, 22 Jan 2026 23:00:00 GMT
+
+his study presents a systematic literature review of food waste and loss interventions across the entire food supply chain, which is an area often underrepresented in existing research, where the focus is given to consumer level actions. Using the PRISMA method, we screened and selected 45 articles, including 21 review papers and 24 non-review studies. The selected articles were evaluated using the comprehensive criteria proposed by Caldeira et al. (2019), allowing us to map how interventions are planned, assessed, and reported across different supply chain stages and methodologies. Our review is the first to systematically apply these criteria to interventions discussed in research papers, identifying key gaps and strengths. The study concludes with actionable recommendations for improving intervention planning, such as defining clear objectives, ensuring long-term sustainability, and enhancing transferability. This review offers valuable insights for policymakers, businesses, and researchers aiming to design, evaluate, and implement more effective food waste interventions
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/27b2f556-f8d4-11f0-b9bc-01aa75ed71a1/language-en
+
+---
+
+## Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation
+
+**Bron:** Raad van de EU - Persberichten
+
+Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/
+
+---
+
+## Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine
+
+**Bron:** Raad van de EU - Persberichten
+
+The High Representative issued a statement on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/
 
 ---
 
@@ -2747,26 +2887,6 @@ Council agrees negotiating position on directive harmonising rules of transparen
 The Council and the European Parliament reached a provisional agreement on revised rules to make cross-border grids fit for the future,  ensuring energy security and achieving climate neutrality.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/
-
----
-
-## Speech by the President of the Eurogroup, Kyriakos Pierrakakis, at the European Stability Mechanism, Luxembourg, 1 December 2026
-
-**Bron:** Raad van de EU - Persberichten
-
-Eurogroup President Kyriakos Pierrakakis gave a speech at the European Stability Mechanism on Europe's economic priorities.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/
-
----
-
-## Keynote speech by President António Costa at the Annual Dinner of the European Parliament Former Members Association
-
-**Bron:** Raad van de EU - Persberichten
-
-The President of the European Council, António Costa, delivered a speech at the Annual Dinner of the European Parliament Former Members Association, in Brussels, on 1 December 2026.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/keynote-speech-by-president-antonio-costa-at-the-annual-dinner-of-the-european-parliament-former-members-association/
 
 ---
 
