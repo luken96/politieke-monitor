@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-06T14:00:04.380145+00:00
+Laatste update: 2026-12-06T22:06:26.456800+00:00
 
 ## Nederland en Europa zetten schouders onder verbetering van waterkwaliteit
 
