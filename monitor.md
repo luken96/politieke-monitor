@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-06T22:06:26.456800+00:00
+Laatste update: 2026-12-07T03:50:39.977748+00:00
 
 ## Nederland en Europa zetten schouders onder verbetering van waterkwaliteit
 
@@ -710,15 +710,15 @@ Question for written answer E-004807/2026/rev.1 to the Commission Rule 144 Paolo
 
 ---
 
-## EU provides €94 million in humanitarian aid for South Sudan in 2026
+## Commission imposes duties on unfairly subsidised imports of lightweight thermal paper
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Fri, 04 Dec 2026 00:00:00 +0100
 
-Conflict and violence, economic instability and climate-related shocks continue to deepen the crisis in South Sudan, further intensified by the impact of the war in neighbouring Sudan, with 1.3 million people arriving from Sudan since April 2023, including 900,000 South Sudanese returnees.
+Today the Commission imposed countervailing duties on imports into the EU of lightweight thermal paper from the People’s Republic of China.
 
-**Originele publicatie:** https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-provides-eur94-million-humanitarian-aid-south-sudan-2026-2026-12-04_en
+**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-imposes-duties-unfairly-subsidised-imports-lightweight-thermal-paper-2026-12-04_en
 
 ---
 
@@ -734,15 +734,15 @@ Facing labour shortages? Look no further than the experienced talent Europe has 
 
 ---
 
-## Commission imposes duties on unfairly subsidised imports of lightweight thermal paper
+## EU provides €94 million in humanitarian aid for South Sudan in 2026
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Fri, 04 Dec 2026 00:00:00 +0100
 
-Today the Commission imposed countervailing duties on imports into the EU of lightweight thermal paper from the People’s Republic of China.
+Conflict and violence, economic instability and climate-related shocks continue to deepen the crisis in South Sudan, further intensified by the impact of the war in neighbouring Sudan, with 1.3 million people arriving from Sudan since April 2023, including 900,000 South Sudanese returnees.
 
-**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-imposes-duties-unfairly-subsidised-imports-lightweight-thermal-paper-2026-12-04_en
+**Originele publicatie:** https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-provides-eur94-million-humanitarian-aid-south-sudan-2026-2026-12-04_en
 
 ---
 
@@ -818,18 +818,6 @@ Commission disbursed €1.79 billion to Ukraine. This is the ninth payment made 
 
 ---
 
-## EU and Mercosur hold meetings to boost sustainability and trade cooperation
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 04 Dec 2026 00:00:00 +0100
-
-Representatives from the EU and Mercosur regions met this week to strengthen cooperation across a range of areas, aiming to maximising mutual benefits under their groundbreaking trade agreement.
-
-**Originele publicatie:** https://international-partnerships.ec.europa.eu/news-and-events/news/eu-and-mercosur-hold-meetings-boost-sustainability-and-trade-cooperation-2026-12-04_en
-
----
-
 ## New EAfA toolkit to strengthen basic skills through apprenticeships
 
 **Bron:** Europese Commissie
@@ -839,6 +827,18 @@ Representatives from the EU and Mercosur regions met this week to strengthen coo
 The European Alliance for Apprenticeships (EAfA) has launched a new, user-friendly toolkit to help vocational education and training (VET) providers and employers strengthen apprentices’ literacy, numeracy, science, digital and citizenship skills.
 
 **Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/new-eafa-toolkit-strengthen-basic-skills-through-apprenticeships-2026-12-04_en
+
+---
+
+## EU and Mercosur hold meetings to boost sustainability and trade cooperation
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 04 Dec 2026 00:00:00 +0100
+
+Representatives from the EU and Mercosur regions met this week to strengthen cooperation across a range of areas, aiming to maximising mutual benefits under their groundbreaking trade agreement.
+
+**Originele publicatie:** https://international-partnerships.ec.europa.eu/news-and-events/news/eu-and-mercosur-hold-meetings-boost-sustainability-and-trade-cooperation-2026-12-04_en
 
 ---
 
@@ -908,7 +908,7 @@ According to the 2026 annual economic report of the EU fishing fleet, the econom
 
 **Gepubliceerd:** Fri, 04 Dec 2026 00:00:00 +0100
 
-The Netherlands is the third country to conclude a structured dialogue process, which the Commission started in November 2025.
+It is the third country to conclude a structured dialogue process, which the Commission started in November 2025.
 
 **Originele publicatie:** https://environment.ec.europa.eu/news/commission-netherlands-commit-stronger-eu-water-laws-implementation-2026-12-04_en
 
@@ -1202,18 +1202,6 @@ The European Commission has approved, under EU State aid rules, a €2.1 billion
 
 ---
 
-## Info Session for civilian companies - EDIP Industrial Reinforcement Actions (IRA)
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 03 Dec 2026 00:00:00 +0100
-
-DG DEFIS is hosting an information webinar on Industrial Reinforcement Actions (IRA) under the European Defence Industrial Programme (EDIP), designed for civilian companies that have little or no experience applying for EU defence funding.
-
-**Originele publicatie:** https://defence-industry-space.ec.europa.eu/info-session-civilian-companies-edip-industrial-reinforcement-actions-ira-2026-12-03_en
-
----
-
 ## Commission adopts first action plan to support women in research, innovation and startups
 
 **Bron:** Europese Commissie
@@ -1235,6 +1223,18 @@ The European Commission adopted its first-ever Action Plan for Women in Research
 The Commission welcomes political agreement by the European Parliament and the Council on new rules to establish an EU Digital Travel system. Travellers will be able to create and submit their digital travel credentials before travelling to or from the Schengen area.
 
 **Originele publicatie:** https://home-affairs.ec.europa.eu/news/commission-welcomes-political-agreement-eu-digital-travel-system-easier-and-safer-travel-2026-12-03_en
+
+---
+
+## Info Session for civilian companies - EDIP Industrial Reinforcement Actions (IRA)
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 03 Dec 2026 00:00:00 +0100
+
+DG DEFIS is hosting an information webinar on Industrial Reinforcement Actions (IRA) under the European Defence Industrial Programme (EDIP), designed for civilian companies that have little or no experience applying for EU defence funding.
+
+**Originele publicatie:** https://defence-industry-space.ec.europa.eu/info-session-civilian-companies-edip-industrial-reinforcement-actions-ira-2026-12-03_en
 
 ---
 
@@ -1358,63 +1358,63 @@ The update of the TEN-E regulation is intended to boost security of energy suppl
 
 ---
 
-## 5 things you should know about how climate policy can save you money
+## European Olive Branch Film Award for the Moroccan movie Banou
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 02 Dec 2026 00:00:00 +0100
 
-5 things you should know about how climate policy can save you money
+Tonight, for the second time, the European Commission will award a prize - “The European Olive Branch Film Award” - at the Euro-Mediterranean film festival Cinemamed, taking place in Brussels from 26 November to 4 December.
 
-**Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en
+**Originele publicatie:** https://north-africa-middle-east-gulf.ec.europa.eu/news/european-olive-branch-film-award-moroccan-movie-banou-2026-12-02_en
 
 ---
 
-## First EU Fusion Strategy seeks to deliver a Moonshot ambition: Europe to be the first to commercialise fusion energy
+## The European Migration Network publishes the EMN Observer Country Statistical Annex 2025
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 02 Dec 2026 00:00:00 +0100
 
-Research and innovation news alert: Today, the European Commission launched its first-ever Fusion Strategy. It provides a comprehensive plan to pivot from research to EU-wide commercialisation effort.
+The European Migration Network (EMN) has published the annual EMN Observer Country Statistical Annex for 2025. It complements the EMN Asylum and Migration Overview (AMO) 2025 and accompanying Statistical Annex developed by Eurostat and covering EU Member States and Norway.
 
-**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/first-eu-fusion-strategy-seeks-deliver-moonshot-ambition-europe-be-first-commercialise-fusion-energy-2026-12-02_en
+**Originele publicatie:** https://home-affairs.ec.europa.eu/news/european-migration-network-publishes-emn-observer-country-statistical-annex-2025-2026-12-02_en
 
 ---
 
-## Commission welcomes political agreement to upgrade and modernise Europe's energy infrastructure
+## EQAVET PLA 2026: graduate tracking as a tool for quality assurance and improving VET systems and policy
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 02 Dec 2026 00:00:00 +0100
 
-The European Commission welcomes the provisional political agreement reached by the European Parliament and the Council of the EU on a revised framework for cross-border energy infrastructure planning and development under the EU regulation on Trans-European Network for Energy (TEN-E).
+On 24-25 November, the EQAVET Network and related stakeholders met to explore how vocational education and training graduate tracking can be leveraged to strengthen VET quality assurance and policy.
 
-**Originele publicatie:** https://energy.ec.europa.eu/news/commission-welcomes-political-agreement-upgrade-and-modernise-europes-energy-infrastructure-2026-12-02_en
+**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/eqavet-pla-2026-graduate-tracking-tool-quality-assurance-and-improving-vet-systems-and-policy-2026-12-02_en
 
 ---
 
-## Results of 02-12-2026 auction (EU-Bills)
+## Commission sets out EU path to develop fusion energy
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 02 Dec 2026 00:00:00 +0100
 
-Auction results EU-Bills.
+The European Commission presented today the first-ever EU strategy to speed up the development of fusion energy and pave the way for the construction of the first fusion power plants in the European Union.
 
-**Originele publicatie:** https://commission.europa.eu/news-and-media/news/results-02-12-2026-auction-eu-bills-2026-12-02_en
+**Originele publicatie:** https://energy.ec.europa.eu/news/commission-sets-out-eu-path-develop-fusion-energy-2026-12-02_en
 
 ---
 
-## Announcement of next auction (EU-Bonds) on 07-12-2026
+## Commission proposes revision to future-proof Europe's energy system
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 02 Dec 2026 00:00:00 +0100
 
-Auction announcement EU-Bonds.
+The European Commission presented today proposals to strengthen the European Union's energy security across gas, electricity and liquid fuels.
 
-**Originele publicatie:** https://commission.europa.eu/news-and-media/news/announcement-next-auction-eu-bonds-07-12-2026-2026-12-02_en
+**Originele publicatie:** https://energy.ec.europa.eu/news/commission-proposes-revision-future-proof-europes-energy-system-2026-12-02_en
 
 ---
 
