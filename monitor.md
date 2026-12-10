@@ -1,6 +1,726 @@
 # Politieke monitor
 
-Laatste update: 2026-12-10T04:43:51.795106+00:00
+Laatste update: 2026-12-10T20:21:39.281408+00:00
+
+## AMENDMENTS 127-127 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(127-127)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 17:13:01 GMT
+
+AMENDMENTS 127-127 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-127-127_EN.pdf
+
+---
+
+## AMENDMENTS 148-157 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(148-157)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 17:03:01 GMT
+
+AMENDMENTS 148-157 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-148-157_EN.pdf
+
+---
+
+## AMENDMENTS 168-171 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(168-171)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 16:53:37 GMT
+
+AMENDMENTS 168-171 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-168-171_EN.pdf
+
+---
+
+## AMENDMENTS 158-167 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(158-167)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 16:53:17 GMT
+
+AMENDMENTS 158-167 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-158-167_EN.pdf
+
+---
+
+## Written question - Review of permits for hydropower plants in Finland and implementation of the Water Framework Directive - E-005013/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 16:23:00 GMT
+
+Question for written answer E-005013/2026 to the Commission Rule 144 Sirpa Pietikäinen (PPE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005013_EN.html
+
+---
+
+## Written question - Need for clear and credible evidence for the revision of EU tobacco legislation - E-005034/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 16:22:57 GMT
+
+Question for written answer E-005034/2026 to the Commission Rule 144 Ondřej Krutílek (ECR) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005034_EN.html
+
+---
+
+## AMENDMENTS 172-177 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(172-177)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 16:03:27 GMT
+
+AMENDMENTS 172-177 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-172-177_EN.pdf
+
+---
+
+## Minister-president Jetten neemt deel aan de G20 in Miami
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:57:00 GMT
+
+Minister-president Jetten neemt op 14 en 15 december 2026 deel aan de G20 Leaders Summit in Miami, Florida. Op deze G20 top, waar Nederland op uitnodiging van de huidige G20-voorzitter de Verenigde Staten aanwezig is, overleggen de grootste...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/minister-president-jetten-neemt-deel-aan-de-g20-in-miami
+
+---
+
+## Answer to a written question - Practical application of the conditionality of EU aid in the protection of freedom of religion in Africa - E-004272/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:55:07 GMT
+
+See question(s) : E-004272/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004272-ASW_EN.pdf
+
+---
+
+## Written question - Tackling Lyme disease and tick-borne diseases - E-004962/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:49:18 GMT
+
+Question for written answer E-004962/2026 to the Commission Rule 144 Jacek Ozdoba (ECR) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004962_EN.html
+
+---
+
+## Answer to a written question - Schengen consequences of Spain’s extraordinary regularisation - E-003756/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:33:25 GMT
+
+See question(s) : E-003756/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003756-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Mandatory halal certification in Indonesia and protection of European companies in the EU-Indonesia trade agreement - E-004257/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:33:09 GMT
+
+See question(s) : E-004257/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004257-ASW_EN.pdf
+
+---
+
+## RECOMMENDATION FOR A DECISION to raise no objections to the Commission delegated regulation of 25 November 2026 supplementing Regulation (EU) 2023/956 of the European Parliament and of the Council by further specifying the timing, administration, structure and level of fees and other aspects related to the management of the sale and repurchase of CBAM certificates, as well as the organisation and use of the common central platform, including the fees to cover the costs of the operation and management of the platform - B10-0600/2025
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:33:08 GMT
+
+RECOMMENDATION FOR A DECISION pursuant to Rule 114(6) of the Rules of Procedure to raise no objections to the Commission delegated regulation of 25 November 2026 supplementing Regulation (EU) 2023/956 of the European Parliament and of the Council by further specifying the timing, administration, structure and level of fees and other aspects related to the management of the sale and repurchase of CBAM certificates, as well as the organisation and use of the common central platform, including the fees to cover the costs of the operation and management of the platform (C(2026)8367 - 2026/3004(DEA)) Pierfrancesco Maran on behalf of the Committee on the Environment, Climate and Food Safety Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2025-0600_EN.html
+
+---
+
+## Answer to a written question - Misuse of Interpol red notices to target dissidents and journalists - E-003397/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:23:38 GMT
+
+See question(s) : E-003397/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003397-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Designation of 2028 as European Year of Islands and Mountains, ahead of the Greek Presidency of the Council of the EU in 2027 - E-004409/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:23:37 GMT
+
+See question(s) : E-004409/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004409-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Refusal to engage with Reza Pahlavi - E-004497/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:23:10 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004497-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Aid to the Raiffeisen Hunsrück Handelsgesellschaft (rural cooperative undertaking) - E-004467/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:23:07 GMT
+
+See question(s) : E-004467/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004467-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Arrest of Luisa González and other fundamental rights breaches in Ecuador by the Daniel Noboa Government - E-004361/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:23:01 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004361-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Parents’ educational freedom and the imposition of ideologies in early education - E-004310/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:07:32 GMT
+
+See question(s) : E-004310/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004310-ASW_EN.pdf
+
+---
+
+## AMENDMENTS 138-147 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(138-147)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:07:30 GMT
+
+AMENDMENTS 138-147 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-138-147_EN.pdf
+
+---
+
+## Answer to a written question - Over-centralisation of security powers in Peru and threats to fundamental freedoms - E-004461/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:03:17 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004461-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Attacks on democratic pluralism in Ecuador and forthcoming conclusion of European investment agreements - E-004462/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 15:03:01 GMT
+
+See question(s) : E-004462/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004462-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Implementation of the recast Single Permit Directive (EU) 2024/1233, in particular Chapter III (equal treatment) - E-004211/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 14:55:27 GMT
+
+See question(s) : E-004211/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004211-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Justification for and oversight of support for the ‘Thermal Hotel Wrello’ under the EU recovery and resilience plan - E-003550/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 14:46:35 GMT
+
+See question(s) : E-003550/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003550-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Global role of the euro, creation of common European debt and promotion of the digital euro in all transactions - E-003628/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 14:26:25 GMT
+
+See question(s) : E-003628/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003628-ASW_EN.pdf
+
+---
+
+## Begroting Bonaire niet goedgekeurd
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Thu, 10 Dec 2026 14:25:00 GMT
+
+Staatssecretaris Eric van der Burg (Koninkrijksrelaties) heeft zich onthouden van goedkeuring bij de begroting van Bonaire voor 2027. Dat betekent dat het bestuurscollege van Bonaire een nieuwe begroting moet opstellen. De reden is dat niet alle...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/begroting-bonaire-niet-goedgekeurd
+
+---
+
+## Per 2030 suikerbelasting op eten en drinken
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Thu, 10 Dec 2026 14:15:00 GMT
+
+Het kabinet wil per 1 januari 2030 een suikerbelasting voor eten invoeren, zodat ongezonde producten minder aantrekkelijk worden. Voorstel is de belasting te laten gelden voor voorverpakte producten die meer dan 13% suiker bevatten. Als een...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/per-2030-suikerbelasting-op-eten-en-drinken
+
+---
+
+## Press release - Press briefing on next week’s plenary session
+
+**Bron:** Europees Parlement - Persberichten
+
+**Gepubliceerd:** Thu, 10 Dec 2026 14:03:01 GMT
+
+Spokespersons for Parliament and for the political groups will hold a briefing on the 14 – 17 December plenary session, on Friday at 11.00 in Parliament’s Anna Politkovskaya press room. Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261210IPR49319/
+
+---
+
+## AMENDMENTS 128-137 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(128-137)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 13:53:15 GMT
+
+AMENDMENTS 128-137 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-128-137_EN.pdf
+
+---
+
+## MOTION FOR A RESOLUTION on the International Court of Justice’s judgment on Myanmar - B10-0553/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 13:42:16 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statement by the Commission pursuant to Rule 136(2) of the Rules of Procedure on the International Court of Justice’s judgment on Myanmar (2026/3002(RSP)) Yannis Maniatis, Nacho Sánchez Amor, Evin Incir on behalf of the S&D Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0553_EN.html
+
+---
+
+## AMENDMENTS 094-102 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council - A10-0303/2026(094-102)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 13:41:32 GMT
+
+AMENDMENTS 094-102 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council (COM(2025)0993 - C10-0354/2025 - 2025/0422(COD)) Committee on the Environment, Climate and Food Safety Committee on the Internal Market and Consumer Protection Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Michael Bloss, Andreas Schwab, Merja Kyllönen Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0303-AM-094-102_EN.pdf
+
+---
+
+## Written question - Public marks at regional level – compatibility with protected geographical indications - E-005040/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 13:15:46 GMT
+
+Question for written answer E-005040/2026 to the Commission Rule 144 Leire Pajín (S&D) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005040_EN.html
+
+---
+
+## Written question - Securing strategic penicillin production in the EU - E-005035/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 13:15:16 GMT
+
+Question for written answer E-005035/2026 to the Commission Rule 144 Sophia Kircher (PPE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005035_EN.html
+
+---
+
+## Written question - Keeping TAROM in business after its restructuring deadline - P-005055/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 13:15:11 GMT
+
+Priority question for written answer P-005055/2026 to the Commission Rule 144 Dan Barna (Renew), Vlad Vasile-Voiculescu (Renew) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-005055_EN.html
+
+---
+
+## Rijk trekt miljoenen uit voor extra rustplaatsen vrachtwagenchauffeurs
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Thu, 10 Dec 2026 12:00:00 GMT
+
+Met de aanleg van nieuwe parkeerplaatsen en efficiënter gebruik van bestaande ruimte moet het tekort aan parkeerplekken voor vrachtwagens de komende jaren worden teruggedrongen. Hiervoor maken het Rijk, regionale overheden en de private sector...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/rijk-trekt-miljoenen-uit-voor-extra-rustplaatsen-vrachtwagenchauffeurs
+
+---
+
+## MOTION FOR A RESOLUTION on the International Court of Justice’s judgment on Myanmar - B10-0554/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 11:14:51 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statement by the Commission pursuant to Rule 136(2) of the Rules of Procedure on the International Court of Justice’s judgment on Myanmar (2026/3002(RSP)) Rima Hassan, Lynn Boylan, Manon Aubry on behalf of The Left Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0554_EN.html
+
+---
+
+## MOTION FOR A RESOLUTION on restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) - B10-0551/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 11:14:25 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statements by the Council and the Commission pursuant to Rule 136(2) of the Rules of Procedure on restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) (2026/2946(RSP)) Lena Düpont, Jeroen Lenaers, Tomas Tobé, Sabine Verheyen, Michał Wawrykiewicz on behalf of the PPE Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0551_EN.html
+
+---
+
+## MOTION FOR A RESOLUTION on restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) - B10-0556/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 11:14:14 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statements by the Council and the Commission pursuant to Rule 136(2) of the Rules of Procedure on restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) (2026/2946(RSP)) Ana Catarina Mendes, Birgit Sippel, Krzysztof Śmiszek, Alessandro Zan on behalf of the S&D Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0556_EN.html
+
+---
+
+## MOTION FOR A RESOLUTION on the International Court of Justice’s judgment on Myanmar - B10-0557/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 11:03:43 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statement by the Commission pursuant to Rule 136(2) of the Rules of Procedure on the International Court of Justice’s judgment on Myanmar (2026/3002(RSP)) Catarina Vieira on behalf of the Verts/ALE Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0557_EN.html
+
+---
+
+## MOTION FOR A RESOLUTION on the restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) - B10-0552/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 10:52:40 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statements by the Council and the Commission pursuant to Rule 136(2) of the Rules of Procedure on the restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) (2026/2946(RSP)) András László, Kinga Gál, Tamás Deutsch, András Gyürk, Annamária Vicsek, Balázs Orbán, Csaba Dömötör, Enikő Győri, Ernő Schaller-Baross, György Hölvényi, Viktória Ferenc on behalf of the PfE Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0552_EN.html
+
+---
+
+## MOTION FOR A RESOLUTION on restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) - B10-0559/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 10:52:35 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statements by the Council and the Commission pursuant to Rule 136(2) of the Rules of Procedure on restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) (2026/2946(RSP)) Paolo Inselvini on behalf of the ECR Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0559_EN.html
+
+---
+
+## MOTION FOR A RESOLUTION on restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) - B10-0560/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 10:52:29 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statements by the Council and the Commission pursuant to Rule 136(2) of the Rules of Procedure on restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) (2026/2946(RSP)) Sophie Wilmès, Fabienne Keller, Veronika Cifrová Ostrihoňová, Moritz Körner, Raquel García Hermida-Van Der Walle, Irena Joveva, Ana Vasconcelos on behalf of the Renew Group Tineke Strik on behalf of the Verts/ALE Group Konstantinos Arvanitis on behalf of The Left Group Krzysztof Śmiszek Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0560_EN.html
+
+---
+
+## MOTION FOR A RESOLUTION on the International Court of Justice’s judgment on Myanmar - B10-0558/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 10:52:26 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statement by the Commission pursuant to Rule 136(2) of the Rules of Procedure on the International Court of Justice’s judgment on Myanmar (2026/3002(RSP)) Urmas Paet, Petras Auštrevičius, Malik Azmani, Dan Barna, Helmut Brandstätter, Svenja Hahn, Ľubica Karvašová, Ilhan Kyuchyuk, Marie-Agnes Strack-Zimmermann, Anna Stürgkh, Hilde Vautmans, Lucia Yar on behalf of the Renew Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0558_EN.html
+
+---
+
+## Answer to a written question - Deportations of Ukrainian nationals from the United States via Polish territory - E-004174/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 10:43:24 GMT
+
+See question(s) : E-004174/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004174-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Indigenous peoples’ rights and violence in the Interoceanic Corridor of the Isthmus of Tehuantepec - E-003355/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 10:35:37 GMT
+
+See question(s) : E-003355/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003355-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Risk of incorrect transposition of Directive (EU) 2024/2831 in Greece: presumption of employment limited to judicial proceedings only - P-004721/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 10:25:40 GMT
+
+See question(s) : P-004721/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004721-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Abusive use of negotiated procedures without publication in Greek public procurement - P-004397/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 09:58:25 GMT
+
+See question(s) : P-004397/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004397-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Indirect regulation of non-designated ChatGPT functionalities under Article 35 of the Digital Services Act (DSA) – follow-up to question E-003506/2026 - E-004265/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 09:58:23 GMT
+
+See question(s) : E-004265/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004265-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Political expression, viewpoint diversity and systemic risks in generative AI under the Digital Services Act (DSA) - E-004266/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 09:58:21 GMT
+
+See question(s) : E-004266/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004266-ASW_EN.pdf
+
+---
+
+## MOTION FOR A RESOLUTION on the International Court of Justice’s judgment on Myanmar - B10-0562/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 09:54:59 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statement by the Commission pursuant to Rule 136(2) of the Rules of Procedure on the International Court of Justice’s judgment on Myanmar (2026/3002(RSP)) Alexander Sell, Tomasz Froelich on behalf of the ESN Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0562_EN.html
+
+---
+
+## AMENDMENTS 088-093 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council - A10-0303/2026(088-093)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 09:49:12 GMT
+
+AMENDMENTS 088-093 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council (COM(2025)0993 - C10-0354/2025 - 2025/0422(COD)) Committee on the Environment, Climate and Food Safety Committee on the Internal Market and Consumer Protection Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Michael Bloss, Andreas Schwab, Merja Kyllönen Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0303-AM-088-093_EN.pdf
+
+---
+
+## Written question - Possible undermining of Regulation (EU) 2018/858 and Regulation (EU) 2026/1738 for used car parts - E-004986/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 09:18:55 GMT
+
+Question for written answer E-004986/2026 to the Commission Rule 144 Barry Andrews (Renew) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004986_EN.html
+
+---
+
+## Written question - Ecodesign requirements for tyres - E-004982/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 09:08:59 GMT
+
+Question for written answer E-004982/2026 to the Commission Rule 144 Raúl de la Hoz Quintano (PPE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004982_EN.html
+
+---
+
+## Written question - Ireland’s application of Directive 2011/24/EU - E-004985/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 09:08:35 GMT
+
+Question for written answer E-004985/2026 to the Commission Rule 144 Barry Andrews (Renew) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004985_EN.html
+
+---
+
+## Written question - Rule of law and investor protection in Brazil under the Global Gateway Investment Agenda - E-004983/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 09:08:34 GMT
+
+Question for written answer E-004983/2026 to the Commission Rule 144 Zala Černilec Tomašič (PPE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004983_EN.html
+
+---
+
+## Written question - Tax disparity between large digital platforms and local businesses – need to ensure a level playing field - E-004926/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 09:03:49 GMT
+
+Question for written answer E-004926/2026 to the Commission Rule 144 Susanna Ceccardi (PfE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004926_EN.html
+
+---
+
+## Written question - Will Slovenia pay for other countries’ unfulfilled obligations in connection with the implementation of the Pact on Migration and Asylum? - E-004984/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Thu, 10 Dec 2026 08:56:42 GMT
+
+Question for written answer E-004984/2026 to the Commission Rule 144 Romana Tomc (PPE), Zala Černilec Tomašič (PPE), Milan Zver (PPE), Branko Grims (PfE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004984_EN.html
+
+---
+
+## MOTION FOR A RESOLUTION on the International Court of Justice’s judgment on Myanmar - B10-0564/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 08:28:35 GMT
+
+MOTION FOR A RESOLUTION to wind up the debate on the statement by the Commission pursuant to Rule 136(2) of the Rules of Procedure on the International Court of Justice’s judgment on Myanmar (2026/3002(RSP)) Adam Bielan, Daniele Polato, Nora Junco García, Alexandr Vondra, Marlena Maląg, Tobiasz Bocheński, Joachim Stanisław Brudziński, Nikola Bartůšek, Waldemar Tomaszewski on behalf of the ECR Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0564_EN.html
+
+---
+
+## AMENDMENTS 007-016 - REPORT with recommendations to the Commission on the future revision of Council Regulation (EU) 2017/1939 of 12 October 2017 implementing enhanced cooperation on the establishment of the European Public Prosecutor’s Office (’the EPPO’) - A10-0317/2026(007-016)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Thu, 10 Dec 2026 08:03:01 GMT
+
+AMENDMENTS 007-016 REPORT with recommendations to the Commission on the future revision of Council Regulation (EU) 2017/1939 of 12 October 2017 implementing enhanced cooperation on the establishment of the European Public Prosecutor’s Office (’the EPPO’) (2026/2125(INL)) Committee on Budgetary Control Committee on Civil Liberties, Justice and Home Affairs Rapporteurs: Gilles Boyer, Raquel García Hermida-Van Der Walle Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0317-AM-007-016_EN.pdf
+
+---
+
+## Kabinet wil stroomnet sneller uitbreiden met stikstofvrijstelling
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Thu, 10 Dec 2026 07:00:00 GMT
+
+De EU-landen hebben vandaag onder meer ingestemd met een stikstofvrijstelling voor de uitbreiding van het stroomnet. Dit heeft de Europese Commissie op voorstel van Nederland opgenomen in het zogenaamde Grids Package, omdat uitbreiding van het...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/kabinet-wil-stroomnet-sneller-uitbreiden-met-stikstofvrijstelling
+
+---
 
 ## Press release - Deal to secure military mobility in the EU
 
@@ -206,18 +926,6 @@ See question(s) : E-003892/2026 Source : © European Union, 2026 - EP
 
 ---
 
-## AMENDMENTS 172-177 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(172-177)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 18:34:42 GMT
-
-AMENDMENTS 172-177 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-172-177_EN.pdf
-
----
-
 ## AMENDMENTS 006-007 - REPORT on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I - A10-0326/2026(006-007)
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -227,18 +935,6 @@ AMENDMENTS 172-177 REPORT on the proposal for a regulation of the European Parli
 AMENDMENTS 006-007 REPORT on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I (COM(2025)1023 - C10-0360/2025 - 2025/0404(COD)) Committee on Public Health Rapporteur: Oliver Schenk Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0326-AM-006-007_EN.pdf
-
----
-
-## AMENDMENTS 128-137 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(128-137)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 18:26:58 GMT
-
-AMENDMENTS 128-137 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-128-137_EN.pdf
 
 ---
 
@@ -386,18 +1082,6 @@ AMENDMENTS 084-092 REPORT on the proposal for a regulation of the European Parli
 
 ---
 
-## AMENDMENTS 168-171 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(168-171)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 17:13:24 GMT
-
-AMENDMENTS 168-171 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-168-171_EN.pdf
-
----
-
 ## AMENDMENTS 108-109 - REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles - A10-0316/2026(108-109)
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -422,18 +1106,6 @@ Question for written answer E-004899/2026/rev.1 to the Vice-President of the Com
 
 ---
 
-## AMENDMENTS 148-157 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(148-157)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 16:53:06 GMT
-
-AMENDMENTS 148-157 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-148-157_EN.pdf
-
----
-
 ## AMENDMENTS 006-006 - REPORT with recommendations to the Commission on the future revision of Council Regulation (EU) 2017/1939 of 12 October 2017 implementing enhanced cooperation on the establishment of the European Public Prosecutor’s Office (’the EPPO’) - A10-0317/2026(006-006)
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -443,18 +1115,6 @@ AMENDMENTS 148-157 REPORT on the proposal for a regulation of the European Parli
 AMENDMENTS 006-006 REPORT with recommendations to the Commission on the future revision of Council Regulation (EU) 2017/1939 of 12 October 2017 implementing enhanced cooperation on the establishment of the European Public Prosecutor’s Office (’the EPPO’) (2026/2125(INL)) Committee on Budgetary Control Committee on Civil Liberties, Justice and Home Affairs Rapporteurs: Gilles Boyer, Raquel García Hermida-Van Der Walle Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0317-AM-006-006_EN.pdf
-
----
-
-## AMENDMENTS 138-147 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(138-147)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 16:13:07 GMT
-
-AMENDMENTS 138-147 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-138-147_EN.pdf
 
 ---
 
@@ -482,90 +1142,6 @@ See question(s) : E-003586/2026 Source : © European Union, 2026 - EP
 
 ---
 
-## AMENDMENTS 001-063 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(001-063)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:53:40 GMT
-
-AMENDMENTS 001-063 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-001-063_EN.pdf
-
----
-
-## AMENDMENTS 093-096 - REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles - A10-0316/2026(093-096)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:53:31 GMT
-
-AMENDMENTS 093-096 REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles (COM(2025)0994 - C10-0357/2025 - 2025/0421(COD)) Committee on the Environment, Climate and Food Safety Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Tiemo Wölken, François Kalfon Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0316-AM-093-096_EN.pdf
-
----
-
-## AMENDMENTS 097-097 - REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles - A10-0316/2026(097-097)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:53:30 GMT
-
-AMENDMENTS 097-097 REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles (COM(2025)0994 - C10-0357/2025 - 2025/0421(COD)) Committee on the Environment, Climate and Food Safety Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Tiemo Wölken, François Kalfon Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0316-AM-097-097_EN.pdf
-
----
-
-## AMENDMENTS 121-126 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(121-126)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:44:28 GMT
-
-AMENDMENTS 121-126 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-121-126_EN.pdf
-
----
-
-## REPORT on the proposal for a directive of the European Parliament and of the Council Laying down minimum rules to prevent and counter the facilitation of unauthorised entry, transit and stay in the Union, and replacing Council Directive 2002/90/EC and Council Framework Decision 2002/946 JHA - A10-0336/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:44:16 GMT
-
-REPORT on the proposal for a directive of the European Parliament and of the Council Laying down minimum rules to prevent and counter the facilitation of unauthorised entry, transit and stay in the Union, and replacing Council Directive 2002/90/EC and Council Framework Decision 2002/946 JHA Committee on Civil Liberties, Justice and Home Affairs Birgit Sippel Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0336_EN.html
-
----
-
-## AMENDMENTS 083-083 - REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles - A10-0316/2026(083-083)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:43:59 GMT
-
-AMENDMENTS 083-083 REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles (COM(2025)0994 - C10-0357/2025 - 2025/0421(COD)) Committee on the Environment, Climate and Food Safety Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Tiemo Wölken, François Kalfon Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0316-AM-083-083_EN.pdf
-
----
-
-## AMENDMENTS 076-085 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council - A10-0303/2026(076-085)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:43:42 GMT
-
-AMENDMENTS 076-085 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council (COM(2025)0993 - C10-0354/2025 - 2025/0422(COD)) Committee on the Environment, Climate and Food Safety Committee on the Internal Market and Consumer Protection Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Michael Bloss, Andreas Schwab, Merja Kyllönen Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0303-AM-076-085_EN.pdf
-
----
-
 ## Written question - Protection of independent creators against compulsory AI training licences imposed by online marketplaces - P-005063/2026
 
 **Bron:** Europees Parlement - Schriftelijke vragen
@@ -590,78 +1166,6 @@ Question for written answer E-004980/2026 to the Commission Rule 144 Nicolás Go
 
 ---
 
-## AMENDMENTS 066-075 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council - A10-0303/2026(066-075)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:38:56 GMT
-
-AMENDMENTS 066-075 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council (COM(2025)0993 - C10-0354/2025 - 2025/0422(COD)) Committee on the Environment, Climate and Food Safety Committee on the Internal Market and Consumer Protection Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Michael Bloss, Andreas Schwab, Merja Kyllönen Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0303-AM-066-075_EN.pdf
-
----
-
-## REPORT on the Council recommendation on the appointment of a Member of the Executive Board of the European Central Bank - A10-0339/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:37:57 GMT
-
-REPORT on the Council recommendation on the appointment of a Member of the Executive Board of the European Central Bank Committee on Economic and Monetary Affairs Aurore Lalucq Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0339_EN.html
-
----
-
-## AMENDMENTS 107-115 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(107-115)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:37:53 GMT
-
-AMENDMENTS 107-115 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-107-115_EN.pdf
-
----
-
-## AMENDMENTS 086-087 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council - A10-0303/2026(086-087)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:37:52 GMT
-
-AMENDMENTS 086-087 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council (COM(2025)0993 - C10-0354/2025 - 2025/0422(COD)) Committee on the Environment, Climate and Food Safety Committee on the Internal Market and Consumer Protection Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Michael Bloss, Andreas Schwab, Merja Kyllönen Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0303-AM-086-087_EN.pdf
-
----
-
-## AMENDMENTS 113-113 - REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden - A10-0329/2026(113-113)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:37:18 GMT
-
-AMENDMENTS 113-113 REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden (COM(2025)0986 - C10-0336/2025 - 2025/0394(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Susana Solís Pérez Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf
-
----
-
-## AMENDMENTS 117-120 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(117-120)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:36:06 GMT
-
-AMENDMENTS 117-120 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-117-120_EN.pdf
-
----
-
 ## Written question - Funding of pro-totalitarian discourse - E-004845/2026
 
 **Bron:** Europees Parlement - Schriftelijke vragen
@@ -683,210 +1187,6 @@ Question for written answer E-004845/2026/rev.1 to the Commission Rule 144 Şerb
 See question(s) : E-004403/2026 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004403-ASW_EN.pdf
-
----
-
-## Answer to a written question - Extension of CBAM to all categories of large household appliances - E-004217/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:13:46 GMT
-
-See question(s) : E-004217/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004217-ASW_EN.pdf
-
----
-
-## Answer to a written question - EU health workforce report - E-004277/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 15:13:20 GMT
-
-See question(s) : E-004277/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004277-ASW_EN.pdf
-
----
-
-## Answer to a written question - Hearing loss - E-004155/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 14:53:17 GMT
-
-See question(s) : E-004155/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004155-ASW_EN.pdf
-
----
-
-## AMENDMENTS 023-023 - REPORT on the proposal for a regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste - A10-0266/2026(023-023)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 14:35:05 GMT
-
-AMENDMENTS 023-023 REPORT on the proposal for a regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste (COM(2025)0982 - C10-0335/2025 - 2025/0395(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Ingeborg Ter Laak Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0266-AM-023-023_EN.pdf
-
----
-
-## AMENDMENTS 001-005 - REPORT with recommendations to the Commission on the future revision of Council Regulation (EU) 2017/1939 of 12 October 2017 implementing enhanced cooperation on the establishment of the European Public Prosecutor’s Office (’the EPPO’) - A10-0317/2026(001-005)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 14:13:30 GMT
-
-AMENDMENTS 001-005 REPORT with recommendations to the Commission on the future revision of Council Regulation (EU) 2017/1939 of 12 October 2017 implementing enhanced cooperation on the establishment of the European Public Prosecutor’s Office (’the EPPO’) (2026/2125(INL)) Committee on Budgetary Control Committee on Civil Liberties, Justice and Home Affairs Rapporteurs: Gilles Boyer, Raquel García Hermida-Van Der Walle Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0317-AM-001-005_EN.pdf
-
----
-
-## AMENDMENTS 004-005 - REPORT on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I - A10-0326/2026(004-005)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 14:13:29 GMT
-
-AMENDMENTS 004-005 REPORT on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I (COM(2025)1023 - C10-0360/2025 - 2025/0404(COD)) Committee on Public Health Rapporteur: Oliver Schenk Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0326-AM-004-005_EN.pdf
-
----
-
-## AMENDMENTS 061-066 - REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles - A10-0316/2026(061-066)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 14:13:24 GMT
-
-AMENDMENTS 061-066 REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles (COM(2025)0994 - C10-0357/2025 - 2025/0421(COD)) Committee on the Environment, Climate and Food Safety Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Tiemo Wölken, François Kalfon Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0316-AM-061-066_EN.pdf
-
----
-
-## REPORT on the Council recommendation on the appointment of a Member of the Executive Board of the European Central Bank - A10-0338/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 14:13:07 GMT
-
-REPORT on the Council recommendation on the appointment of a Member of the Executive Board of the European Central Bank Committee on Economic and Monetary Affairs Aurore Lalucq Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0338_EN.html
-
----
-
-## AMENDMENTS 054-060 - REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles - A10-0316/2026(054-060)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 14:03:29 GMT
-
-AMENDMENTS 054-060 REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles (COM(2025)0994 - C10-0357/2025 - 2025/0421(COD)) Committee on the Environment, Climate and Food Safety Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Tiemo Wölken, François Kalfon Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0316-AM-054-060_EN.pdf
-
----
-
-## REPORT on the Council recommendation on the appointment of the President of the European Central Bank - A10-0337/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 14:03:08 GMT
-
-REPORT on the Council recommendation on the appointment of the President of the European Central Bank Committee on Economic and Monetary Affairs Aurore Lalucq Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0337_EN.html
-
----
-
-## AMENDMENTS 001-001 - REPORT on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I - A10-0326/2026(001-001)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 14:03:06 GMT
-
-AMENDMENTS 001-001 REPORT on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I (COM(2025)1023 - C10-0360/2025 - 2025/0404(COD)) Committee on Public Health Rapporteur: Oliver Schenk Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0326-AM-001-001_EN.pdf
-
----
-
-## AMENDMENTS 064-065 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council - A10-0303/2026(064-065)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 14:03:00 GMT
-
-AMENDMENTS 064-065 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council (COM(2025)0993 - C10-0354/2025 - 2025/0422(COD)) Committee on the Environment, Climate and Food Safety Committee on the Internal Market and Consumer Protection Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Michael Bloss, Andreas Schwab, Merja Kyllönen Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0303-AM-064-065_EN.pdf
-
----
-
-## AMENDMENTS 002-003 - REPORT on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I - A10-0326/2026(002-003)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 13:53:21 GMT
-
-AMENDMENTS 002-003 REPORT on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I (COM(2025)1023 - C10-0360/2025 - 2025/0404(COD)) Committee on Public Health Rapporteur: Oliver Schenk Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0326-AM-002-003_EN.pdf
-
----
-
-## AMENDMENTS 097-106 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(097-106)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 13:53:19 GMT
-
-AMENDMENTS 097-106 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-097-106_EN.pdf
-
----
-
-## AMENDMENTS 087-096 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(087-096)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 13:43:15 GMT
-
-AMENDMENTS 087-096 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-087-096_EN.pdf
-
----
-
-## Answer to a written question - Chios cut off from the skies for four months during implementation of co-financed project - E-004384/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 13:43:14 GMT
-
-See question(s) : E-004384/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004384-ASW_EN.pdf
-
----
-
-## AMENDMENTS 069-069 - REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles - A10-0316/2026(069-069)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 13:43:08 GMT
-
-AMENDMENTS 069-069 REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles (COM(2025)0994 - C10-0357/2025 - 2025/0421(COD)) Committee on the Environment, Climate and Food Safety Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Tiemo Wölken, François Kalfon Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0316-AM-069-069_EN.pdf
 
 ---
 
@@ -950,42 +1250,6 @@ Question for written answer E-004969/2026 to the Commission Rule 144 Bert-Jan Ru
 
 ---
 
-## AMENDMENTS 116-116 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(116-116)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 13:33:02 GMT
-
-AMENDMENTS 116-116 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-116-116_EN.pdf
-
----
-
-## MOTION FOR A RESOLUTION on the draft Commission regulation amending Annexes II and III to Regulation (EC) No 396/2005 of the European Parliament and of the Council as regards maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac in or on certain products - B10-0550/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 13:23:12 GMT
-
-MOTION FOR A RESOLUTION pursuant to Rule 115(2) and (3) and (4)(c) of the Rules of Procedure on the draft Commission regulation amending Annexes II and III to Regulation (EC) No 396/2005 of the European Parliament and of the Council as regards maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac in or on certain products (D117885/02 - 2026/2961(RPS)) Anne-Sophie Frigout on behalf of the PfE Group Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0550_EN.html
-
----
-
-## Answer to a written question - Follow-up on anti-LGBTI propaganda law in Bulgaria - E-003876/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 13:23:06 GMT
-
-See question(s) : E-003876/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003876-ASW_EN.pdf
-
----
-
 ## Written question - Suspension of parliamentary diplomacy between the European Union and Russia - E-004975/2026
 
 **Bron:** Europees Parlement - Schriftelijke vragen
@@ -1007,126 +1271,6 @@ Question for written answer E-004975/2026 to the Vice-President of the Commissio
 Question for written answer E-004965/2026 to the Commission Rule 144 Arkadiusz Mularczyk (ECR) Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004965_EN.html
-
----
-
-## Answer to a written question - Teacher shortages in Greece and the EU - E-004018/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 13:13:02 GMT
-
-See question(s) : E-004018/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004018-ASW_EN.pdf
-
----
-
-## AMENDMENTS 024-024 - REPORT on the proposal for a regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste - A10-0266/2026(024-024)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 13:03:06 GMT
-
-AMENDMENTS 024-024 REPORT on the proposal for a regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste (COM(2025)0982 - C10-0335/2025 - 2025/0395(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Ingeborg Ter Laak Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0266-AM-024-024_EN.pdf
-
----
-
-## AMENDMENTS 001-035 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) 2015/757 and (EU) 2023/1805 to simplify and streamline monitoring, reporting and verification and to align with revisions of the EU Emissions Trading System - A10-0335/2026(001-035)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:53:10 GMT
-
-AMENDMENTS 001-035 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) 2015/757 and (EU) 2023/1805 to simplify and streamline monitoring, reporting and verification and to align with revisions of the EU Emissions Trading System (COM(2026)0620) - C10-0190/2026 - 2026/0210(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Peter Liese Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0335-AM-001-035_EN.pdf
-
----
-
-## AMENDMENTS 086-086 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(086-086)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:33:16 GMT
-
-AMENDMENTS 086-086 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-086-086_EN.pdf
-
----
-
-## AMENDMENTS 077-085 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(077-085)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:33:15 GMT
-
-AMENDMENTS 077-085 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-077-085_EN.pdf
-
----
-
-## AMENDMENTS 026-031 - REPORT on the outcome of the Committee on Petitions’ deliberations during 2025 - A10-0328/2026(026-031)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:20:33 GMT
-
-AMENDMENTS 026-031 REPORT on the outcome of the Committee on Petitions’ deliberations during 2025 (2026/2072(INI)) Committee on Petitions Rapporteur: Nils Ušakovs Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0328-AM-026-031_EN.pdf
-
----
-
-## AMENDMENTS 010-017 - REPORT on the outcome of the Committee on Petitions’ deliberations during 2025 - A10-0328/2026(010-017)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:20:12 GMT
-
-AMENDMENTS 010-017 REPORT on the outcome of the Committee on Petitions’ deliberations during 2025 (2026/2072(INI)) Committee on Petitions Rapporteur: Nils Ušakovs Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0328-AM-010-017_EN.pdf
-
----
-
-## AMENDMENTS 005-007 - REPORT on the outcome of the Committee on Petitions’ deliberations during 2025 - A10-0328/2026(005-007)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:20:11 GMT
-
-AMENDMENTS 005-007 REPORT on the outcome of the Committee on Petitions’ deliberations during 2025 (2026/2072(INI)) Committee on Petitions Rapporteur: Nils Ušakovs Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0328-AM-005-007_EN.pdf
-
----
-
-## ADDENDUM on the proposal for a regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste (COM(2025)0982 ; C10-0335/2025 ; 2025/0395(COD)) - A10-0266/2026(ERR01)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:13:53 GMT
-
-ADDENDUM on the proposal for a regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste (COM(2025)0982 ; C10-0335/2025 ; 2025/0395(COD)) Committee on the Environment, Public Health and Food Safety Ingeborg Ter Laak Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0266-ERR01_EN.pdf
-
----
-
-## AMENDMENTS 001-004 - REPORT on the outcome of the Committee on Petitions’ deliberations during 2025 - A10-0328/2026(001-004)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:13:52 GMT
-
-AMENDMENTS 001-004 REPORT on the outcome of the Committee on Petitions’ deliberations during 2025 (2026/2072(INI)) Committee on Petitions Rapporteur: Nils Ušakovs Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0328-AM-001-004_EN.pdf
 
 ---
 
@@ -1154,210 +1298,6 @@ Question for written answer E-005041/2026 to the Commission Rule 144 Tom Vandend
 
 ---
 
-## Written question - Paks II Aid and the first nuclear power plant (NPP) in Poland - E-004967/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:13:13 GMT
-
-Question for written answer E-004967/2026 to the Commission Rule 144 Thomas Waitz (Verts/ALE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004967_EN.html
-
----
-
-## Written question - EU funding in Eritrea and Asmara’s alleged support of armed groups in Ethiopia - E-004955/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:13:11 GMT
-
-Question for written answer E-004955/2026 to the Vice-President of the Commission / High Representative of the Union for Foreign Affairs and Security Policy Rule 144 Thierry Mariani (PfE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004955_EN.html
-
----
-
-## Written question - Attack in the port of Benghazi and commercial shipping safety in the Mediterranean - E-004964/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:04:09 GMT
-
-Question for written answer E-004964/2026 to the Commission Rule 144 Anna Maria Cisint (PfE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004964_EN.html
-
----
-
-## AMENDMENTS 001-053 - REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles - A10-0316/2026(001-053)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:03:44 GMT
-
-AMENDMENTS 001-053 REPORT on the proposal for a regulation of the European Parliament and of the Council on clean corporate vehicles (COM(2025)0994 - C10-0357/2025 - 2025/0421(COD)) Committee on the Environment, Climate and Food Safety Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Tiemo Wölken, François Kalfon Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0316-AM-001-053_EN.pdf
-
----
-
-## AMENDMENTS 018-025 - REPORT on the outcome of the Committee on Petitions’ deliberations during 2025 - A10-0328/2026(018-025)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:03:44 GMT
-
-AMENDMENTS 018-025 REPORT on the outcome of the Committee on Petitions’ deliberations during 2025 (2026/2072(INI)) Committee on Petitions Rapporteur: Nils Ušakovs Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0328-AM-018-025_EN.pdf
-
----
-
-## Written question - Judgment - E-004963/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:03:17 GMT
-
-Question for written answer E-004963/2026 to the Commission Rule 144 Nicolás González Casares (S&D) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004963_EN.html
-
----
-
-## Written question - Crisis in the European white goods sector, including in Poland, and rising imports from China - E-004966/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:03:13 GMT
-
-Question for written answer E-004966/2026 to the Commission Rule 144 Arkadiusz Mularczyk (ECR) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004966_EN.html
-
----
-
-## AMENDMENTS 001-058 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council - A10-0303/2026(001-058)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 11:03:10 GMT
-
-AMENDMENTS 001-058 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council (COM(2025)0993 - C10-0354/2025 - 2025/0422(COD)) Committee on the Environment, Climate and Food Safety Committee on the Internal Market and Consumer Protection Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Michael Bloss, Andreas Schwab, Merja Kyllönen Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0303-AM-001-058_EN.pdf
-
----
-
-## Written question - Possible change to the use of ERDF-funded cultural facilities in Alicante - E-004968/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:53:11 GMT
-
-Question for written answer E-004968/2026 to the Commission Rule 144 Vicent Marzà Ibáñez (Verts/ALE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004968_EN.html
-
----
-
-## Written question - Sanctions on EU citizens - E-005044/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:53:09 GMT
-
-Question for written answer E-005044/2026 to the Council Rule 144 Lynn Boylan (The Left) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005044_EN.html
-
----
-
-## Written question - Results of evaluation and cost of the EU campaign ‘Protect what matters: our democracy’ (follow-up question to E-002924/2026) - E-004973/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:53:07 GMT
-
-Question for written answer E-004973/2026 to the Commission Rule 144 Martin Sonneborn (NI) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004973_EN.html
-
----
-
-## Written question - Ensuring lasting EU funding for food aid after 2027 - E-004957/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:53:04 GMT
-
-Question for written answer E-004957/2026 to the Commission Rule 144 Marina Mesure (The Left), Anthony Smith (The Left), Damien Carême (The Left), Arash Saeidi (The Left) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004957_EN.html
-
----
-
-## Written question - EU digital legislation: the cost to European tech companies, including Polish SMEs - E-005009/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:53:03 GMT
-
-Question for written answer E-005009/2026 to the Commission Rule 144 Piotr Müller (ECR) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005009_EN.html
-
----
-
-## Written question - Equal treatment of Malta’s designated National Lottery operator under Google’s digital services eligibility policies - E-005021/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:53:02 GMT
-
-Question for written answer E-005021/2026 to the Commission Rule 144 Daniel Attard (S&D) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005021_EN.html
-
----
-
-## Written question - Global Gateway and due diligence regarding human rights in Mexico - E-005024/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:53:02 GMT
-
-Question for written answer E-005024/2026 to the Vice-President of the Commission / High Representative of the Union for Foreign Affairs and Security Policy Rule 144 Diana Riba i Giner (Verts/ALE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005024_EN.html
-
----
-
-## Written question - Recognition in Germany of the digital European firearms pass issued by France - E-004941/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:50:23 GMT
-
-Question for written answer E-004941/2026 to the Commission Rule 144 Céline Imart (PPE), Juan Ignacio Zoido Álvarez (PPE), Emil Radev (PPE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004941_EN.html
-
----
-
-## Answer to a written question - Cyprus’ compliance with EU law on consumer protection and effective judicial redress - P-004069/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:47:48 GMT
-
-See question(s) : P-004069/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004069-ASW_EN.pdf
-
----
-
 ## Minutes - Monday, 30 November 2026 - Tuesday, 1 December 2026 - PE798.722v01-00 - Committee on Agriculture and Rural Development
 
 **Bron:** Europees Parlement - AGRI
@@ -1367,246 +1307,6 @@ See question(s) : P-004069/2026 Source : © European Union, 2026 - EP
 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/AGRI-PV-2026-11-30-1_EN.pdf
-
----
-
-## AMENDMENTS 071-075 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(071-075)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:13:36 GMT
-
-AMENDMENTS 071-075 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-071-075_EN.pdf
-
----
-
-## AMENDMENTS 001-009 - REPORT on the proposal for a Council Decision amending Decision (EU) 2021/991 concerning the dock dues scheme in the French outermost regions - A10-0325/2026(001-009)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:13:32 GMT
-
-AMENDMENTS 001-009 REPORT on the proposal for a Council Decision amending Decision (EU) 2021/991 concerning the dock dues scheme in the French outermost regions (COM(2026)0662 - C10-0253/2026 - 2026/0260(CNS)) Committee on Regional Development Rapporteur: Gabriella Gerzsenyi Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0325-AM-001-009_EN.pdf
-
----
-
-## Answer to a written question - Serbia’s parliamentary elections on 25 October 2026: impartiality of election observers from EU institutions - E-004304/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:13:31 GMT
-
-See question(s) : E-004304/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004304-ASW_EN.pdf
-
----
-
-## AMENDMENTS 059-063 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council - A10-0303/2026(059-063)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:13:17 GMT
-
-AMENDMENTS 059-063 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council (COM(2025)0993 - C10-0354/2025 - 2025/0422(COD)) Committee on the Environment, Climate and Food Safety Committee on the Internal Market and Consumer Protection Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Michael Bloss, Andreas Schwab, Merja Kyllönen Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0303-AM-059-063_EN.pdf
-
----
-
-## AMENDMENTS 099-108 - REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden - A10-0329/2026(099-108)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:03:15 GMT
-
-AMENDMENTS 099-108 REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden (COM(2025)0986 - C10-0336/2025 - 2025/0394(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Susana Solís Pérez Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-099-108_EN.pdf
-
----
-
-## AMENDMENTS 065-070 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(065-070)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 10:03:01 GMT
-
-AMENDMENTS 065-070 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-065-070_EN.pdf
-
----
-
-## Answer to a written question - How much does preparation of Montenegro’s accession cost EU taxpayers? - E-004074/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 09:57:16 GMT
-
-See question(s) : E-004074/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004074-ASW_EN.pdf
-
----
-
-## Answer to a written question - Self-building primary residences on small islands in need of population growth - E-003791/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 09:23:28 GMT
-
-See question(s) : E-003791/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003791-ASW_EN.pdf
-
----
-
-## Answer to a written question - Legal safeguards and limits to restrictions on private property and the internal market in the light of proposal for a regulation 2026/0268 (COD) - E-003803/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 09:23:24 GMT
-
-See question(s) : E-003803/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003803-ASW_EN.pdf
-
----
-
-## Answer to a written question - Checks on imported organic products and protection of Greek organic farmers - E-004477/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 09:23:10 GMT
-
-See question(s) : E-004477/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004477-ASW_EN.pdf
-
----
-
-## Answer to a written question - Lack of resources to combat drug trafficking in southern Spain - E-003840/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 09:23:06 GMT
-
-See question(s) : E-003840/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003840-ASW_EN.pdf
-
----
-
-## Answer to a written question - Level of error in cohesion policy rises to 6.6 % – control system failures and lack of consequences for EU funds - E-004349/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 09:23:03 GMT
-
-See question(s) : E-004349/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004349-ASW_EN.pdf
-
----
-
-## Answer to a written question - Action against illegal, unreported and unregulated fishing: EU-guidance on implementation of  Council Regulation (EC) No 1005/2008 - E-004406/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 09:23:02 GMT
-
-See question(s) : E-004406/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004406-ASW_EN.pdf
-
----
-
-## Answer to a written question - Soaring fuel costs and suffocating CFP framework leave fishers in despair - E-004029/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 09:23:01 GMT
-
-See question(s) : E-004029/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004029-ASW_EN.pdf
-
----
-
-## MOTION FOR A RESOLUTION on the draft Commission regulation amending Annexes II and III to Regulation (EC) No 396/2005 of the European Parliament and of the Council as regards maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac in or on certain products - B10-0555/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 09:13:45 GMT
-
-MOTION FOR A RESOLUTION pursuant to Rule 115(2) and (3) and (4)(c) of the Rules of Procedure on the draft Commission regulation amending Annexes II and III to Regulation (EC) No 396/2005 of the European Parliament and of the Council as regards maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac in or on certain products (D117885/02 - 2026/2961(RPS)) Christophe Clergeau on behalf of the S&D Group Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0555_EN.html
-
----
-
-## Written question - Environmental crime at Lake Koronia: state’s indifference driving lake to extinction despite EUR 18 million in EU funds for its restoration - E-004937/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 09 Dec 2026 08:19:59 GMT
-
-Question for written answer E-004937/2026 to the Commission Rule 144 Afroditi Latinopoulou (PfE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004937_EN.html
-
----
-
-## REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) 2015/757 and (EU) 2023/1805 to simplify and streamline monitoring, reporting and verification and to align with revisions of the EU Emissions Trading System - A10-0335/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 08:13:24 GMT
-
-REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) 2015/757 and (EU) 2023/1805 to simplify and streamline monitoring, reporting and verification and to align with revisions of the EU Emissions Trading System Committee on the Environment, Public Health and Food Safety Peter Liese Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0335_EN.html
-
----
-
-## AMENDMENTS 012-014 - REPORT with recommendations to the Commission on a European Union rare disease action plan - A10-0292/2026(012-014)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 08:13:23 GMT
-
-AMENDMENTS 012-014 REPORT with recommendations to the Commission on a European Union rare disease action plan (2025/2130(INL)) Committee on Public Health Rapporteur: Nicolás González Casares Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0292-AM-012-014_EN.pdf
-
----
-
-## AMENDMENTS 016-024 - REPORT with recommendations to the Commission on a European Union rare disease action plan - A10-0292/2026(016-024)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 08:04:02 GMT
-
-AMENDMENTS 016-024 REPORT with recommendations to the Commission on a European Union rare disease action plan (2025/2130(INL)) Committee on Public Health Rapporteur: Nicolás González Casares Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0292-AM-016-024_EN.pdf
-
----
-
-## AMENDMENTS 064-064 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(064-064)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 07:53:32 GMT
-
-AMENDMENTS 064-064 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-064-064_EN.pdf
 
 ---
 
@@ -1778,18 +1478,6 @@ In Ringe, Landkreis Grafschaft-Bentheim, deelstaat Niedersachsen, net over de gr
 
 ---
 
-## Answer to a written question - Gaza – ongoing ceasefire violations and the Foreign Affairs Council meeting on 12 October 2026 - E-004247/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Tue, 08 Dec 2026 14:33:28 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004247-ASW_EN.pdf
-
----
-
 ## Kabinet komt met maatregelen om kwaliteit van rijonderwijs te verhogen
 
 **Bron:** Rijksoverheid Nieuws
@@ -1802,18 +1490,6 @@ Iedere leerling moet kunnen rekenen op goed rijonderwijs. Toch bestaan er nog al
 
 ---
 
-## Answer to a written question - Protecting Armenian cultural heritage and the International Court of Justice (ICJ) order of 7&nbsp;December 2021 - P-004452/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Tue, 08 Dec 2026 14:13:09 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004452-ASW_EN.pdf
-
----
-
 ## Vanaf 1 januari 2027: deel leveringen gas verduurzaamd
 
 **Bron:** Rijksoverheid Nieuws
@@ -1823,30 +1499,6 @@ Source : © European Union, 2026 - EP
 Een deel van het fossiele aardgas dat Nederlandse huishoudens ontvangen, wordt vanaf 1 januari 2027 vervangen door duurzaam, groen gas. Dit maakt Nederland minder afhankelijk van geïmporteerd gas uit het buitenland en het verlaagt de CO2-uitstoot....
 
 **Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/08/vanaf-1-januari-2027-deel-leveringen-gas-verduurzaamd
-
----
-
-## Answer to a written question - Accounting for the efforts of Member States in the solidarity mechanism - P-004426/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Tue, 08 Dec 2026 11:38:36 GMT
-
-See question(s) : P-004426/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004426-ASW_EN.pdf
-
----
-
-## Answer to a written question - Greece ranks first in the European Union for inability to afford leisure activities - E-004256/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Tue, 08 Dec 2026 11:28:27 GMT
-
-See question(s) : E-004256/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004256-ASW_EN.pdf
 
 ---
 
@@ -2282,66 +1934,6 @@ De grensbedragen voor inkomens en huurprijzen bij woningtoewijzing door woningco
 
 ---
 
-## Kabinet stuurt wet voor online informatievergaring bij ernstige ordeverstoringen naar Tweede Kamer
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 04 Dec 2026 13:22:00 GMT
-
-Het kabinet stuurt het wetsvoorstel Wet gegevensvergaring openbare orde naar de Tweede Kamer. Met deze wet kan de politie onder gezag van de burgemeester online informatie verzamelen bij (aanwijzingen voor) een ernstige verstoring van de openbare...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-stuurt-wet-voor-online-informatievergaring-bij-ernstige-ordeverstoringen-naar-tweede-kamer
-
----
-
-## Ruimte voor de rivier om overstromingen te voorkomen
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 04 Dec 2026 12:30:00 GMT
-
-Het kabinet maakt bekend in welke gebieden het noodzakelijk is om in de toekomst ruimte vrij te houden voor water. Uitgangspunt is dat hoogwater veilig kan worden afgevoerd, zodat mensen ook in de toekomst veilig blijven voor overstromingen.
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/ruimte-voor-de-rivier-om-overstromingen-te-voorkomen
-
----
-
-## Aparte categorie voor fatbikes maakt minimumleeftijd en fatbikevrije zones mogelijk
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 04 Dec 2026 12:30:00 GMT
-
-Minister Karremans (Infrastructuur en Waterstaat) gaat een aparte categorie maken van fatbikes op basis van banddikte, gewicht en zadelkenmerken. Uitgangspunt is dat een voertuig als fatbike wordt aangemerkt als het aan twee van de drie eisen...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/aparte-categorie-voor-fatbikes-maakt-minimumleeftijd-en-fatbikevrije-zones-mogelijk
-
----
-
-## Benoeming nieuwe voorzitter en lid Raad voor de rechtspraak
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 04 Dec 2026 12:30:00 GMT
-
-De ministerraad heeft op voorstel van staatssecretaris Van Bruggen van Justitie en Veiligheid ingestemd met de voordracht voor benoeming van mr. J. (Julia) Mendlik voor de positie van voorzitter en lid van de Raad voor de rechtspraak. De benoeming...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/benoeming-nieuwe-voorzitter-en-lid-raad-voor-de-rechtspraak
-
----
-
-## Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 04 Dec 2026 12:30:00 GMT
-
-Meedoen is geen gunst maar een recht voor iedereen. Dat onderstreept het VN-Verdrag Handicap dat Nederland 10 jaar geleden ratificeerde. Met de Nationale strategie VN-Verdrag Handicap wil het kabinet ervoor zorgen dat Nederland in 2040 volledig...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030
-
----
-
 ## Press release - 2026 Sakharov Prize: seminar and interviews with laureates and finalists
 
 **Bron:** Europees Parlement - Persberichten
@@ -2594,18 +2186,6 @@ On Thursday, Parliament adopted three resolutions on the human rights situation 
 
 ---
 
-## Press release - European Parliament press kit for the special European Council of 26-27 November 2026
-
-**Bron:** Europees Parlement - Persberichten
-
-**Gepubliceerd:** Thu, 26 Nov 2026 08:53:05 GMT
-
-This press kit includes a selection of European Parliament press releases outlining MEPs’ key priorities for the EU’s 2028-2034 long-term budget. Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261125IPR49099/
-
----
-
 ## Draft agenda - Monday, 30 November 2026 - Tuesday, 1 December 2026 - PE798.580v01-00 - Committee on Agriculture and Rural Development
 
 **Bron:** Europees Parlement - AGRI
@@ -2762,6 +2342,30 @@ Source : © European Union, 2026 - EP
 
 ---
 
+## Food innovation : building public trust and outreach : Eurobarometer summary
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Tue, 27 Oct 2026 23:00:00 GMT
+
+Europe's food systems are facing a growing range of challenges. Climate change, biodiversity loss, pressure on natural resources, changing consumer expectations, global supply chain disruptions and the need to ensure long-term food security are increasingly shaping discussions about the future of food systems. At the same time, the European Union is seeking to strengthen the sustainability, resilience and competitiveness of its agri-food sector while continuing to ensure high standards of food safety and consumer protection. In this context, food innovation is receiving growing attention from policymakers, researchers, farmers, food producers and consumers. New technologies and production methods are being developed to help address challenges such as climate change, resource scarcity, pests and plant diseases, while supporting sustainable food production and expanding consumer choice. Food innovation may also contribute to broader European objectives related to food security, environmental sustainability, economic growth and scientific leadership.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/1f54451b-d7fd-11f1-8501-01aa75ed71a1/language-en
+
+---
+
+## Food innovation : building public trust and outreach : Eurobarometer report
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Tue, 27 Oct 2026 23:00:00 GMT
+
+Europe's food systems are facing a growing range of challenges. Climate change, biodiversity loss, pressure on natural resources, changing consumer expectations, global supply chain disruptions and the need to ensure long-term food security are increasingly shaping discussions about the future of food systems. At the same time, the European Union is seeking to strengthen the sustainability, resilience and competitiveness of its agri-food sector while continuing to ensure high standards of food safety and consumer protection. In this context, food innovation is receiving growing attention from policymakers, researchers, farmers, food producers and consumers. New technologies and production methods are being developed to help address challenges such as climate change, resource scarcity, pests and plant diseases, while supporting sustainable food production and expanding consumer choice. Food innovation may also contribute to broader European objectives related to food security, environmental sustainability, economic growth and scientific leadership.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/43151a21-d7fd-11f1-8501-01aa75ed71a1/language-en
+
+---
+
 ## Highlights - Votes: generational renewal, Indonesia, Canada and organics  - Committee on Agriculture and Rural Development
 
 **Bron:** Europees Parlement - AGRI
@@ -2783,6 +2387,202 @@ On 4 November 2026, the AGRI Committee will adopt its report on generational ren
 On 5 November 2026, AGRI Members and Commissioner  Christophe Hansen will explore ways to appropriately fund the EU promotion policy, while the Commission's draft budget for 2027 proposes significant cuts thereto. Furthermore, in light of the second EC Annual Report on Simplification, Implementation and Enforcement, the Commissioner will take stock of past achievements, such as the CAP simplification package, and the next steps exemplified by the Food and Feed Omnibus. Agenda and documents for the meeting of 4-5 November 2026 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/committees/en/product/product-details/20261027CAN79809
+
+---
+
+## Food and veterinary audits : programme 2027
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Mon, 12 Oct 2026 22:00:00 GMT
+
+This document provides the programme of audits and other controls on food and feed safety, animal health and welfare, plant health and import controls for 2027.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/434fb607-c77e-11f1-a77b-01aa75ed71a1/language-en
+
+---
+
+## Monitoring the nutrition quality of Europe’s food offer : insights on gaps and opportunities for food reformulation
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Mon, 05 Oct 2026 22:00:00 GMT
+
+Food reformulation policies for healthier food and beverage products available to consumers are considered among the most cost-effective actions to reduce unhealthy diets. Through different EU-funded programs (EUREMO, and Joint Actions Best-ReMaP and JANPA), several European countries were able to access funding and share best practices to support the harmonized collection of data from packaged foods and beverages. This harmonised data is hosted in the Food and Beverages Labels Explorer (FABLE), created by the Joint Research Centre, and is displayed in an interactive and intuitive way for policy makers, researchers, and the public. This report presents the results of the analysis of the European food-offer across five priority categories (breakfast cereals, bread products, fresh dairy & desserts, delicatessen meats and soft drinks) across 21 European countries. Our findings show that reformulation is both possible and urgently needed, with wide country-to-country variations in nutrient content and many sub-categories displaying large distributions of sugars, fats, salt and fibre. The evidence directly supports EU policy levers - targeted reformulation incentives, updated nutrient benchmarks, and enhanced FABLE-based monitoring - to accelerate healthier product portfolios and reduce diet-related disease burden.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/d737205f-c14e-11f1-988f-01aa75ed71a1/language-en
+
+---
+
+## The food and beverage market entry handbook Canada : a practical guide to the market in Canada for European agri-food products
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Sun, 13 Sep 2026 22:00:00 GMT
+
+This Handbook is intended to act as a reference for those agri-food producers planning for, or in the process of entering, the Canadian market. This Handbook provides step by-step guides on entering the agri-food market in Canada including relevant information such as analysis of the Canadian market for different product categories, market access and market entry procedures, IP protection, referrals to professional buyers and a signposting and referral system providing useful contacts and ways to penetrate the Canadian market.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/73a80c36-b0dd-11f1-b9e5-01aa75ed71a1/language-en
+
+---
+
+## The food and beverage market entry handbook Mexico : a practical guide to the market in Mexico for European agri-food products
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Wed, 02 Sep 2026 22:00:00 GMT
+
+This Handbook is intended to act as a reference for those agri-food producers planning for, or in the process of entering, the Mexican market. This Handbook provides step-by step guides on entering the agri-food market in Mexico including relevant information such as analysis of the Mexican market for different product categories, market access and market entry procedures, IP protection, referrals to professional buyers and a signposting and referral system providing useful contacts and ways to penetrate the Mexican market.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/9f23593d-a806-11f1-b25c-01aa75ed71a1/language-en
+
+---
+
+## Building FOOD 2040 stakeholder input for the new EU R&I strategic agenda for food systems : analysis and synthesis of the results from the open consultation survey
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Wed, 08 Jul 2026 22:00:00 GMT
+
+The report summarises input from 631 survey respondents and 63 written submissions to inform Food 2040, the new EU Strategic R&I Agenda for Food Systems. Stakeholders value the systems-thinking approach introduced by Food 2030 and see Food 2040 as an opportunity to build on it by strengthening implementation, impact, deployment and uptake. Key priorities include environmental impact, healthier diets, resilience, strategic autonomy, circularity, protein diversification, short supply chains and the scale-up of food-system innovation.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/388df32b-7cce-11f1-bf5e-01aa75ed71a1/language-en
+
+---
+
+## The food and beverage market entry handbook Thailand : a practical guide to the market in Thailand for European agri-food products
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Tue, 05 May 2026 22:00:00 GMT
+
+This Handbook is intended to act as a reference for those agri-food producers planning for, or in the process of entering, the Thai market. This Handbook provides step-by-step guides on entering the agri-food market in Thailand including relevant information such as analysis of the Thai market for different product categories, market access and market entry procedures, IP protection, referrals to professional buyers and a signposting and referral system providing useful contacts and ways to penetrate the Thai market.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/b192dd99-49bb-11f1-8095-01aa75ed71a1/language-en
+
+---
+
+## Food hygiene rules in the EU : consistent safety across the food chain
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Wed, 04 Feb 2026 23:00:00 GMT
+
+All food businesses operating in the EU — regardless of their size or type — must comply with basic hygiene requirements. Since 2006, the EU has applied a harmonised food hygiene policy known as the “Hygiene Package”, which sets a single framework of rules for all food and food businesses across Member States
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/7cf66af3-03d4-11f1-825d-01aa75ed71a1/language-en
+
+---
+
+## Literature review on the economics of food waste and losses in the food supply chain : evaluation of food waste interventions
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Thu, 22 Jan 2026 23:00:00 GMT
+
+his study presents a systematic literature review of food waste and loss interventions across the entire food supply chain, which is an area often underrepresented in existing research, where the focus is given to consumer level actions. Using the PRISMA method, we screened and selected 45 articles, including 21 review papers and 24 non-review studies. The selected articles were evaluated using the comprehensive criteria proposed by Caldeira et al. (2019), allowing us to map how interventions are planned, assessed, and reported across different supply chain stages and methodologies. Our review is the first to systematically apply these criteria to interventions discussed in research papers, identifying key gaps and strengths. The study concludes with actionable recommendations for improving intervention planning, such as defining clear objectives, ensuring long-term sustainability, and enhancing transferability. This review offers valuable insights for policymakers, businesses, and researchers aiming to design, evaluate, and implement more effective food waste interventions
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/27b2f556-f8d4-11f0-b9bc-01aa75ed71a1/language-en
+
+---
+
+## Remarks by Kyriakos Pierrakakis following the Eurogroup meeting of 10 December 2026
+
+**Bron:** Raad van de EU - Persberichten
+
+Remarks by Eurogroup President Kyriakos Pierrakakis on the geopolitical and economic outlook, fiscal discipline and draft budgetary plans for 2027, as well as energy security and artificial intelligence.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/
+
+---
+
+## Media advisory - Environment Council of 11 December 2026
+
+**Bron:** Raad van de EU - Persberichten
+
+Main agenda items, approximate timing, public sessions and press opportunities.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/media-advisory-environment-council-of-11-december-2026/
+
+---
+
+## Eurogroup statement on the draft budgetary plans for 2027
+
+**Bron:** Raad van de EU - Persberichten
+
+The Eurogroup issued a statement on the draft budgetary plans for 2027. The statement reiterated that economic activity in 2026 exceeded expectations, supported by sustained consumption, public investment, exports and strong labour markets. It also highlighted that prudent fiscal policies are necessary and that all member states need to ensure compliance with the Stability and Growth Pact.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/
+
+---
+
+## Macroeconomic dialogue with the social partners on 10 December 2026
+
+**Bron:** Raad van de EU - Persberichten
+
+The Council presidency, the European Central Bank, the European Commission met with European social partners on 10 December 2026 to discuss recent developments of the economic situation, as well as a thematic topic chosen by the Irish Presidency: “Adapting Europe’s Economy to Demographic Change: Labour Markets, Productivity and Fiscal Sustainability”.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/macroeconomic-dialogue-with-the-social-partners-on-10-december-2026/
+
+---
+
+## Press briefing - Foreign Affairs Council of 14 December 2026
+
+**Bron:** Raad van de EU - Persberichten
+
+Press briefing ahead of the upcoming Foreign Affairs Council will take place on Friday, 11 December 2026 at 16.15.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/press-briefing-foreign-affairs-council-of-14-december-2026/
+
+---
+
+## 17-18 December European Council: Statement by the spokesperson for the President of the European Council
+
+**Bron:** Raad van de EU - Persberichten
+
+Statement by the spokesperson for the President of the European Council.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/
+
+---
+
+## Affordable electricity: Council agrees position on network charges
+
+**Bron:** Raad van de EU - Persberichten
+
+The Council agreed its negotiating position on the proposed regulation on network charges, intended to reduce system costs and foster electrification and digitalisation.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/
+
+---
+
+## Organic farming: Council adopts updated rules to simplify requirements and support EU producers
+
+**Bron:** Raad van de EU - Persberichten
+
+The Council adopts updated rules for the production, labelling, certification and trade of organic products. The aim is to support the competitiveness of the EU’s organic sector while maintaining high standards and consumer trust.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/
+
+---
+
+## Methane regulation: Council greenlights updated import rules to safeguard security of supply
+
+**Bron:** Raad van de EU - Persberichten
+
+Methane regulation: Councils greenlights updated import rules to safeguard security of supply.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/
+
+---
+
+## Statement by Eurogroup President Kyriakos Pierrakakis on the political agreement on the Single Currency Package
+
+**Bron:** Raad van de EU - Persberichten
+
+Eurogroup President issued a statement welcoming the political agreement on the Single Currency Package.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/statement-by-eurogroup-president-kyriakos-pierrakakis-on-the-political-agreement-on-the-single-currency-package/
 
 ---
 
@@ -2823,16 +2623,6 @@ The Council has authorised the signature and provisional application of the EU-I
 Main agenda items, approximate timing, public sessions and press opportunities.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/media-advisory-eurogroup-meeting-of-10-december-and-economic-and-financial-affairs-council-of-11-december-2026/
-
----
-
-## Press briefing - European Council meeting of 17-18 December 2026
-
-**Bron:** Raad van de EU - Persberichten
-
-The press briefing will take place on Friday, 11 December 2026 at 15.00.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/press-briefing-european-council-meeting-of-17-18-december-2026/
 
 ---
 
@@ -2893,96 +2683,6 @@ Main agenda items, approximate timing, public sessions and press opportunities.
 The Council has agreed its mandate on a decision that aims to strengthen the European Capitals of Culture initiative and ensure its continuation beyond 2033.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/european-capitals-of-culture-council-sets-out-its-vision-for-the-next-generation-of-cultural-capitals/
-
----
-
-## Press briefing - General Affairs Council of 15 December 2026
-
-**Bron:** Raad van de EU - Persberichten
-
-Press briefing ahead of the upcoming General Affairs Council will take place on Thursday, 10 December 2026 at 15.30.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/press-briefing-general-affairs-council-of-15-december-2026/
-
----
-
-## Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of Russia’s destabilising activities
-
-**Bron:** Raad van de EU - Persberichten
-
-Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2556 of 16 November 2026 amending Decision (CFSP) 2014/2643 concerning restrictive measures in view of Russia’s destabilising activities.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/
-
----
-
-## Statement by the High Representative on behalf of the EU on the alignment of certain  countries concerning restrictive measures in view of Türkiye’s unauthorised drilling activities in the Eastern Mediterranean
-
-**Bron:** Raad van de EU - Persberichten
-
-Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2621 of 23 November 2026 amending Decision (CFSP) 2019/1894 concerning restrictive measures in view of Türkiye’s unauthorised drilling activities in the Eastern Mediterranean.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-turkiye-s-unauthorised-drilling-activities-in-the-eastern-mediterranean/
-
----
-
-## Statement by the High Representative on behalf of the EU on the alignment of certain countries on restrictive measures to combat terrorism
-
-**Bron:** Raad van de EU - Persberichten
-
-Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2605 of 23 November 2026 amending Decision (CFSP) 2026/455 on restrictive measures to combat terrorism.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-on-restrictive-measures-to-combat-terrorism/
-
----
-
-## Court of Justice of the EU: Member states’ representatives appoint four judges to the Court of Justice
-
-**Bron:** Raad van de EU - Persberichten
-
-Member States’ representatives appoint four judges to the Court of Justice of the European Union.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/court-of-justice-of-the-eu-member-states-representatives-appoint-four-judges-to-the-court-of-justice/
-
----
-
-## Council agrees targeted changes to simplify fisheries and aquaculture funding and support fleet modernisation
-
-**Bron:** Raad van de EU - Persberichten
-
-Today, member states agreed the Council’s negotiating position on a set of targeted amendments to the European Maritime, Fisheries and Aquaculture Fund (EMFAF) regulation.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/council-agrees-targeted-changes-to-simplify-fisheries-and-aquaculture-funding-and-support-fleet-modernisation/
-
----
-
-## Council backs simpler EU rules for medical devices while safeguarding patient safety
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council has agreed its position on the proposed revision of the regulations on medical devices and in vitro diagnostic devices, which aims to streamline the current regulatory framework to foster availability of devices, competitiveness of EU manufacturers and innovation, whilst retaining a high level of safety.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/council-backs-simpler-eu-rules-for-medical-devices-while-safeguarding-patient-safety/
-
----
-
-## Press briefing - Agriculture and Fisheries Council of 14 and 15 December 2026
-
-**Bron:** Raad van de EU - Persberichten
-
-Press briefing ahead of the upcoming Agriculture and Fisheries Council will take place on 10 December 2026 at 13:30.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/press-briefing-agriculture-and-fisheries-council-of-14-and-15-december-2026/
-
----
-
-## Council recommends regular health checks to prevent deaths from heart disease
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council has adopted a recommendation that aims to reduce the number of deaths caused by heart disease in Europe by improving early detection and screening of key risk factors.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/08/council-recommends-regular-health-checks-to-prevent-deaths-from-heart-disease/
 
 ---
 
