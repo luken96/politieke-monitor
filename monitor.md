@@ -1,6 +1,42 @@
 # Politieke monitor
 
-Laatste update: 2026-12-12T03:47:54.441713+00:00
+Laatste update: 2026-12-12T19:00:01.721672+00:00
+
+## AMENDMENTS 148-157 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(148-157)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Sat, 12 Dec 2026 13:53:05 GMT
+
+AMENDMENTS 148-157 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-148-157_EN.pdf
+
+---
+
+## AMENDMENTS 113-113 - REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden - A10-0329/2026(113-113)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Sat, 12 Dec 2026 11:03:01 GMT
+
+AMENDMENTS 113-113 REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden (COM(2025)0986 - C10-0336/2025 - 2025/0394(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Susana Solís Pérez Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf
+
+---
+
+## AMENDMENTS 096-096 - REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden - A10-0329/2026(096-096)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Sat, 12 Dec 2026 07:03:01 GMT
+
+AMENDMENTS 096-096 REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden (COM(2025)0986 - C10-0336/2025 - 2025/0394(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Susana Solís Pérez Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-096-096_EN.pdf
+
+---
 
 ## AMENDMENTS 172-177 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(172-177)/REV1
 
@@ -146,18 +182,6 @@ AMENDMENTS 009-016 JOINT MOTION FOR A RESOLUTION pursuant to Rule 136(2) and (4)
 
 ---
 
-## AMENDMENTS 096-096 - REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden - A10-0329/2026(096-096)/REV1
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 17:23:10 GMT
-
-AMENDMENTS 096-096 REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden (COM(2025)0986 - C10-0336/2025 - 2025/0394(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Susana Solís Pérez Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-096-096_EN.pdf
-
----
-
 ## AMENDMENTS 127-127 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(127-127)/REV1
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -215,18 +239,6 @@ AMENDMENTS 138-147 REPORT on the proposal for a regulation of the European Parli
 AMENDMENTS 168-171 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-168-171_EN.pdf
-
----
-
-## AMENDMENTS 113-113 - REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden - A10-0329/2026(113-113)/REV1
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 16:53:09 GMT
-
-AMENDMENTS 113-113 REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden (COM(2025)0986 - C10-0336/2025 - 2025/0394(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Susana Solís Pérez Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf
 
 ---
 
@@ -443,18 +455,6 @@ See question(s) : E-004039/2026 Source : © European Union, 2026 - EP
 Minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties laat onderzoeken hoe het volmachtstelsel ook in de toekomst betrouwbaar en toegankelijk blijft. Dat schrijft hij vandaag in een brief aan de Tweede Kamer.
 
 **Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/onderzoek-naar-toekomstbestendig-volmachtstelsel
-
----
-
-## AMENDMENTS 148-157 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(148-157)/REV1
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 15:59:37 GMT
-
-AMENDMENTS 148-157 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-148-157_EN.pdf
 
 ---
 
@@ -806,18 +806,6 @@ Question for written answer E-005039/2026 to the Commission Rule 144 Tineke Stri
 
 ---
 
-## Written question - Polish fishers on the margins of the EU’s food security - E-005033/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 11:53:45 GMT
-
-Question for written answer E-005033/2026 to the Commission Rule 144 Magdalena Adamowicz (PPE), Hanna Gronkiewicz-Waltz (PPE), Borys Budka (PPE), Bartosz Arłukowicz (PPE), Andrzej Buła (PPE), Marta Wcisło (PPE), Ewa Kopacz (PPE), Janusz Lewandowski (PPE), Jagna Marczułajtis-Walczak (PPE), Łukasz Kohut (PPE), Elżbieta Katarzyna Łukacijewska (PPE), Michał Wawrykiewicz (PPE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005033_EN.html
-
----
-
 ## REPORT on the proposal for a regulation of the European Parliament and of the Council on settlement finality and repealing Directive 98/26/EC and amending Directive 2002/47/EC on financial collateral arrangements - A10-0345/2026
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -923,42 +911,6 @@ See question(s) : E-004015/2026 Source : © European Union, 2026 - EP
 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004340-ASW_EN.pdf
-
----
-
-## Written question - Possible personal gain for InnoEnergy directors from EU-funded resources - E-005022/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 09:33:11 GMT
-
-Question for written answer E-005022/2026/rev.1 to the Commission Rule 144 Marieke Ehlers (PfE), Ton Diepeveen (PfE), Auke Zijlstra (PfE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005022_EN.html
-
----
-
-## Written question - Enforcement of the ban on nudifier apps - P-005075/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 09:04:43 GMT
-
-Priority question for written answer P-005075/2026 to the Commission Rule 144 Erik Marquardt (Verts/ALE), Mario Furore (The Left), Veronika Cifrová Ostrihoňová (Renew), Barry Andrews (Renew), Lucia Yar (Renew), Rudi Kennes (The Left), Elena Kountoura (The Left), Nikola Minchev (Renew), Lena Schilling (Verts/ALE), Birgit Sippel (S&D), Elisabeth Grossmann (S&D), Martin Schirdewan (The Left), Lukas Sieper (Renew), Robert Gabel (The Left), Sergey Lagodinsky (Verts/ALE), Marko Vešligaj (S&D), Katrin Langensiepen (Verts/ALE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-005075_EN.html
-
----
-
-## Written question - Timeline of specific measures against Türkiye following the resolution on the illegal Turkish-Libyan memorandum of understanding - E-004974/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 09:04:38 GMT
-
-Question for written answer E-004974/2026 to the Vice-President of the Commission / High Representative of the Union for Foreign Affairs and Security Policy Rule 144 Emmanouil Fragkos (ECR) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004974_EN.html
 
 ---
 
