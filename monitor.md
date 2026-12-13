@@ -1,6 +1,18 @@
 # Politieke monitor
 
-Laatste update: 2026-12-12T19:00:01.721672+00:00
+Laatste update: 2026-12-13T08:14:27.898359+00:00
+
+## Vogelgriep vastgesteld in Beuningen
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Sun, 13 Dec 2026 07:06:00 GMT
+
+In Beuningen (provincie Gelderland) is vogelgriep vastgesteld op een dierenweide. Om verspreiding van het virus te voorkomen, heeft het ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur (LVVN) besloten de circa 75 vogels op de locatie...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/13/vogelgriep-vastgesteld-in-beuningen
+
+---
 
 ## AMENDMENTS 148-157 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(148-157)/REV1
 
@@ -1919,18 +1931,6 @@ Leraren weten hoe ze technologie in de klas goed kunnen benutten. Leerlingen geb
 Het ministerie van Sociale Zaken en Werkgelegenheid stelt tot 2029 € 93 miljoen beschikbaar aan gemeenten voor de uitvoering van inburgeringstaken. Dit is een tijdelijke aanvulling op bestaande middelen. Dit is het ministerie met de Vereniging van...
 
 **Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/07/gemeenten-krijgen-tijdelijke-aanvulling-op-budget-voor-inburgering
-
----
-
-## Bijdrage van € 350 miljoen voor Oekraïne
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Mon, 07 Dec 2026 14:52:00 GMT
-
-Nederland doneert € 350 miljoen extra aan het zogeheten Prioritised Ukraine Requirements List (PURL) initiatief voor Oekraïne. Hiermee draagt Nederland eraan bij dat Oekraïne hoogtechnologische wapens uit Amerikaanse voorraad krijgt die het land...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/07/bijdrage-van-euro-350-miljoen-voor-oekraine
 
 ---
 
