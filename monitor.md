@@ -1,6 +1,66 @@
 # Politieke monitor
 
-Laatste update: 2026-12-13T08:14:27.898359+00:00
+Laatste update: 2026-12-14T00:13:29.564109+00:00
+
+## AMENDMENTS 128-137 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(128-137)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Sun, 13 Dec 2026 21:43:03 GMT
+
+AMENDMENTS 128-137 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-128-137_EN.pdf
+
+---
+
+## AMENDMENTS 158-167 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(158-167)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Sun, 13 Dec 2026 20:13:26 GMT
+
+AMENDMENTS 158-167 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-158-167_EN.pdf
+
+---
+
+## AMENDMENTS 127-127 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(127-127)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Sun, 13 Dec 2026 20:03:09 GMT
+
+AMENDMENTS 127-127 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-127-127_EN.pdf
+
+---
+
+## AMENDMENTS 138-147 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(138-147)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Sun, 13 Dec 2026 20:03:04 GMT
+
+AMENDMENTS 138-147 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-138-147_EN.pdf
+
+---
+
+## AMENDMENTS 096-096 - REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden - A10-0329/2026(096-096)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Sun, 13 Dec 2026 11:33:01 GMT
+
+AMENDMENTS 096-096 REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden (COM(2025)0986 - C10-0336/2025 - 2025/0394(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Susana Solís Pérez Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-096-096_EN.pdf
+
+---
 
 ## Vogelgriep vastgesteld in Beuningen
 
@@ -35,18 +95,6 @@ AMENDMENTS 148-157 REPORT on the proposal for a regulation of the European Parli
 AMENDMENTS 113-113 REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden (COM(2025)0986 - C10-0336/2025 - 2025/0394(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Susana Solís Pérez Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-113-113_EN.pdf
-
----
-
-## AMENDMENTS 096-096 - REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden - A10-0329/2026(096-096)/REV1
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Sat, 12 Dec 2026 07:03:01 GMT
-
-AMENDMENTS 096-096 REPORT on the proposal for a directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden (COM(2025)0986 - C10-0336/2025 - 2025/0394(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Susana Solís Pérez Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0329-AM-096-096_EN.pdf
 
 ---
 
@@ -158,18 +206,6 @@ AMENDMENTS 003-011 MOTION FOR A RESOLUTION to wind up the debate on the statemen
 
 ---
 
-## AMENDMENTS 128-137 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(128-137)/REV1
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 18:33:04 GMT
-
-AMENDMENTS 128-137 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-128-137_EN.pdf
-
----
-
 ## JOINT MOTION FOR A RESOLUTION on the International Court of Justice’s judgment on Myanmar - RC-B10-0553/2026
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -194,18 +230,6 @@ AMENDMENTS 009-016 JOINT MOTION FOR A RESOLUTION pursuant to Rule 136(2) and (4)
 
 ---
 
-## AMENDMENTS 127-127 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(127-127)/REV1
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 17:03:22 GMT
-
-AMENDMENTS 127-127 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-127-127_EN.pdf
-
----
-
 ## AMENDMENTS 022-023 - JOINT MOTION FOR A RESOLUTION on the restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) - RC-B10-0551/2026(022-023)
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -215,30 +239,6 @@ AMENDMENTS 127-127 REPORT on the proposal for a regulation of the European Parli
 AMENDMENTS 022-023 JOINT MOTION FOR A RESOLUTION pursuant to Rule 136(2) and (4) of the Rules of Procedure replacing the following motions: B10-0551/2026 (PPE) B10-0560/2026 (Renew, Verts/ALE, The Left) on the restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections) (2026/2946(RSP)) Lena Düpont, Jeroen Lenaers, Tomas Tobé, Sabine Verheyen, Michał Wawrykiewicz on behalf of the PPE Group Sophie Wilmès, Fabienne Keller, Veronika Cifrová Ostrihoňová, Moritz Körner, Raquel García Hermida-Van Der Walle, Irena Joveva, Ana Vasconcelos, on behalf of the Renew Group Tineke Strik on behalf of the Verts/ALE Group Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0551-AM-022-023_EN.pdf
-
----
-
-## AMENDMENTS 158-167 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(158-167)/REV1
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 16:53:43 GMT
-
-AMENDMENTS 158-167 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-158-167_EN.pdf
-
----
-
-## AMENDMENTS 138-147 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(138-147)/REV1
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 16:53:40 GMT
-
-AMENDMENTS 138-147 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-138-147_EN.pdf
 
 ---
 
