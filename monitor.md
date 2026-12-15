@@ -1,16 +1,448 @@
 # Politieke monitor
 
-Laatste update: 2026-12-14T14:57:34.432474+00:00
+Laatste update: 2026-12-15T12:16:44.536947+00:00
+
+## Answer to a written question - Illegal Turkish-Libyan maritime deal, violation of international law and allocation of EU funds to Libya - E-004322/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 11:43:05 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004322-ASW_EN.pdf
+
+---
+
+## AMENDMENTS 001-004 - JOINT MOTION FOR A RESOLUTION on the International Court of Justice’s judgment on Myanmar - RC-B10-0553/2026(001-004)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Tue, 15 Dec 2026 11:41:17 GMT
+
+AMENDMENTS 001-004 JOINT MOTION FOR A RESOLUTION pursuant to Rule 136(2) and (4) of the Rules of Procedure replacing the following motions: B10-0553 (S&D) B10-0554/2026 (The Left) B10-0557/2026 (Verts/ALE) B10-0558/2026 (Renew) B10-0563/2026 (PPE) on the International Court of Justice’s judgment on Myanmar (2026/3002(RSP)) Michael Gahler, Wouter Beke, Sebastião Bugalho, Andrzej Halicki, David McAllister, Isabel Wiseler-Lima on behalf of the PPE Group Yannis Maniatis, Nacho Sánchez Amor, Evin Incir on behalf of the S&D Group Urmas Paet, Petras Auštrevičius, Dan Barna, Veronika Cifrová Ostrihoňová, Svenja Hahn, Martin Hojsík, Karin Karlsbro, Ľubica Karvašová, Ilhan Kyuchyuk, Pina Picierno, Hilde Vautmans, Lucia Yar, Dainius Žalimas on behalf of the Renew Group Catarina Vieira on behalf of the Verts/ALE Group Rima Hassan, Lynn Boylan on behalf of The Left Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0553-AM-001-004_EN.pdf
+
+---
+
+## Answer to a written question - The interpretation of Article 61 of the EU Financial Regulation (conflict of interest rule) and possible use of blind trusts to resolve conflicts of interest - E-003979/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 11:15:42 GMT
+
+See question(s) : E-003979/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003979-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Taking action against the violent groups involved in recent riots in France - P-004273/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 11:15:40 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004273-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Consistency of EU standards for the protection of living victims of international crimes - E-004270/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 11:15:37 GMT
+
+See question(s) : E-004270/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004270-ASW_EN.pdf
+
+---
+
+## Answer to a written question - European funding for Türkiye and Libya after the ratification of the illegal Turkish-Libyan maritime deal - E-004393/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 11:13:31 GMT
+
+See question(s) : E-004393/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004393-ASW_EN.pdf
+
+---
+
+## Minutes - Monday, 14 December 2026 - Strasbourg - Results of votes - Final edition
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Tue, 15 Dec 2026 10:43:17 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-14-VOT_EN.pdf
+
+---
+
+## Minutes - Monday, 14 December 2026 - Strasbourg - Roll-call votes - Final edition
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Tue, 15 Dec 2026 10:42:11 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-14-RCV_EN.pdf
+
+---
+
+## Written question - Relations between the Commission and feminist associations - E-005006/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 10:36:20 GMT
+
+Question for written answer E-005006/2026 to the Commission Rule 144 Catherine Griset (PfE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005006_EN.html
+
+---
+
+## Minutes - Monday, 14 December 2026 - Strasbourg - Final edition
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Tue, 15 Dec 2026 10:33:11 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-14_EN.html
+
+---
+
+## Answer to a written question - Interception of the Global Sumud Flotilla and international law - P-001797/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 10:13:15 GMT
+
+See question(s) : P-001797/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-001797-ASW_EN.pdf
+
+---
+
+## Written question - EIB Group lending policies, financing for defence or dual-use sectors - E-004992/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 09:53:47 GMT
+
+Question for written answer E-004992/2026 to the Commission Rule 144 Jan Farský (PPE), Danuše Nerudová (PPE), Markéta Gregorová (Verts/ALE), Sebastian Tynkkynen (ECR), Pekka Toveri (PPE), Liudas Mažylis (PPE), Rihards Kols (ECR), Alice Teodorescu Måwe (PPE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004992_EN.html
+
+---
+
+## Written question - Future of European cohesion funding in regions undergoing industrial structural change - E-005099/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 09:53:44 GMT
+
+Question for written answer E-005099/2026 to the Commission Rule 144 David McAllister (PPE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005099_EN.html
+
+---
+
+## Written question - Does Eurojust have the means required for responding in time to requests for assistance from French judges in cross-border investigations? - E-004993/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 09:53:08 GMT
+
+Question for written answer E-004993/2026 to the Commission Rule 144 Jean-Paul Garraud (PfE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004993_EN.html
+
+---
+
+## Written question - Distinguishing between naturally occurring and added sugars on food labels in the EU - E-004981/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 09:23:18 GMT
+
+Question for written answer E-004981/2026 to the Commission Rule 144 Piotr Müller (ECR) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004981_EN.html
+
+---
+
+## Written question - TikTok’s recommender system and the exposure of teenage boys to harmful content - E-005025/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 09:03:29 GMT
+
+Question for written answer E-005025/2026/rev.1 to the Commission Rule 144 Veronika Cifrová Ostrihoňová (Renew) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005025_EN.html
+
+---
+
+## Written question - The dangerous activities of so-called NGOs shielded with immunity by the EU, governments and corporate groups - E-004883/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 15 Dec 2026 08:43:22 GMT
+
+Question for written answer E-004883/2026/rev.1 to the Commission Rule 144 Lefteris Nikolaou-Alavanos (NI) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004883_EN.html
+
+---
+
+## Other events - EP’s third Disability Rights Week - from 1 to 5 December 2025 - with events - 01-12-2025 - Committee on Employment and Social Affairs - Committee on Culture and Education - Special Committee on the Housing Crisis in the European Union - Committee on Public Health - Committee on Agriculture and Rural Development - Committee on Development - Committee on Women’s Rights and Gender Equality - Committee on Petitions - Committee on the Internal Market and Consumer Protection - Committee on Civil Liberties, Justice and Home Affairs - Committee on Legal Affairs - Committee on Industry, Research and Energy - Subcommittee on Human Rights - Committee on Transport and Tourism
+
+**Bron:** Europees Parlement - AGRI
+
+**Gepubliceerd:** Tue, 15 Dec 2026 08:29:51 GMT
+
+The third Disability Rights Week in the European Parliament took place from 1 to 5 December 2025. On the initiative of the EMPL Committee, all Committees, Policy Departments, Vice-Presidents, Quaestors and Directorates General are invited to organise hearings and other types of activities focusing on the rights of persons with disabilities in their respective policy and administrative areas. The rights of persons with disabilities have been high on the agenda in the past mandate and the EU and its institutions have been very active in that respect. Many flagship initiatives stemming from the Commission's Disability Strategy 2021 to 2030 have been put in place but we are still awaiting an update on its second half. The UN CRPD Committee put forward a report on the EU in Spring this year, containing recommendations how the EU and its institutions can better comply with the UN CRPD and thus gave us homework. The forthcoming Disability Rights Week is an excellent opportunity to discuss these issues with, and to learn from persons with disabilities and their representative organisations. Disclaimer: Committee events and workshops, publically webstreamed, are listed below. For further information, please check the DRW 2025 programme. Location : Brussels President Metsola’s video for the Disability Rights Week 2025 Disability Rights Job Interview from Chair Programme EP research publications in the area of disability rights Research for EMPL Committee - Independent living of persons with disabilities in the European Union Events taking place during the 3rd Disability Rights Week 1 December, 15:00-16:00 - AGRI Exchange of Views: "Promoting the inclusion of persons with disabilities in the agricultural sector : The example of La Canopée in Belgium" Webstreaming AGRI highlight (with programme) 1 December, 16:00-17:30 - HOUS/EMPL Joint Public Hearing: “Inclusive Housing for All: Accessibility, Disability Rights, Vulnerable Groups and social inclusion in EU Housing Policy” Hearing event Webstreaming 1 December, 16:00-18:30 - SANT Exchange of Views on several topics: "Disabilities following cancer", "Harmonizing newborn screenings for early detection and disability support", Study Presentation on Rare Diseases Event highlight 2 December, 9:00-16:30 - Quaestors Ms Lexmann and Mr Angel & DG ITEC: "Digital Accessibility Day event" Programme 2 December, 10:30-11:10, TRAN Exchange of Views: "From ‘Mobility-Restricted’ to "Mobility Redefined" TRAN highlight 2 December, 11:00-12:30 - MEP Jagna Marczulajtis-Walczak's Conference: "Why is independent living so important for persons with disabilities?" MEP Profile for Jagna Marczulajtis-Walczak 2 December, 14:30-15:15 - CULT Exchange of Views: “Using sport as a tool for empowerment” Webstreaming CULT highlight 2 December, 14.30-16.00 - Policy Department/DG IUST (for PETI): Annual Workshop on 'The UN CRPD Concluding Observations on the EU report, from the perspective of petitions received" Webstreaming PETI highlight 2 December, 16:00-17:00 - FEMM Exchange of Views with EUROFOUND: "Integration of Women with Disabilities in the Labour Market" Webstreaming 2 December, 16:15-17:00 - DEVE Exchange of Views: 'Global Partnerships for inclusive employment and ending segregation of persons with disabilities' Webstreaming 3 December, 9:00 - 10:00, DROI exchange of views: 'Towards a Disability Action Plan in EU External Action: a state of play' Webstreaming 3 December, 9:30-10:00 - IMCO Exchange of Views: Accessibility – state-of-play and way forward in light of UN CRPD recommendations Webstreaming 3 December, 14:30-15:15 - ITRE Exchange of views with the European Commission's DG JUST: European accessibility Act, assistive technologies and interoperability Webstreaming 3 December, 14:30-16:00 - EMPL Public Hearing: “Quality support for persons with disabilities and carers of persons with disabilities at the workplace and in the community” Webstreaming 3 December, 16:15-17:45 - Policy Department/EMPL/DG CASP - EMPL Workshop: Independent living of persons with disabilities in the European Union - Implementation of Article 19 of the UN Convention on the Rights of Persons with Disabilities Webstreaming 3 December, 18:30 (Open to public on registration) - DG COMM/Civil Outreach Unit - Movie “Deaf /Sorda”, nominated for the 2026 LUX audience award Registration 4 December, 10:30-11:30 - JURI Public Hearing: “Legal capacity and supported decision-making mechanisms of adults”: Discussion around the 2023 proposal for a regulation on the protection of adults" Hearing event 4 December, 10:30 - 16:00, Quaestor M. Lexmann & DG COMM/ Dir for visitors - Workshop : “Disability and Accessibility to Art – A workshop on how to engage with persons with disabilities through art” with Belgian partner organsiation Zonnelied Registration 4 December, 11:45-12:45 - LIBE Exchange of Views: “The rights, freedoms and remaining gaps in the protection of persons with disabilities in the EU” LIBE highlight 4-5 December (Charlemagne) - European Commission with European Disability Forum: European Disability Day (Registration required) More information Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/committees/en/product/product-details/20241115EOT08542
+
+---
+
+## Other events - European Parliament’s second Disability Rights Week - from 2 to 6 December 2024 - 02-12-2024 - Committee on Employment and Social Affairs - Committee on Petitions - Committee on the Internal Market and Consumer Protection - Committee on Agriculture and Rural Development - Committee on Culture and Education - Committee on Industry, Research and Energy - Committee on Women’s Rights and Gender Equality - Committee on Regional Development - Committee on Transport and Tourism - Subcommittee on Human Rights - Committee on International Trade - Subcommittee on Tax Matters
+
+**Bron:** Europees Parlement - AGRI
+
+**Gepubliceerd:** Tue, 15 Dec 2026 08:27:07 GMT
+
+The European Parliament is committed to ensure that all persons with disabilities can live an independent life and be fully integrated into society. In the wake of a renewed European Disability Strategy 2025-2030 and the next Report of the UNCRPD Committee on the European Union, Parliament held its second Disability Rights Week from 2 to 6 December 2024 , mainstreaming disability rights throughout all policy fields. EP committees, across all policy fields, as well as lead Members of the European Parliament debated and held events regarding existing and future policies that should be designed to empower persons with disabilities to live on an equal footing and realise their full potential. Location : Brussels Welcome to the Disability Rights Week: video statement by President Roberta Metsola Programme Events taking place during the 2nd Disability Rights Week 2 December, 15:00-16:30 - PETI Workshop - The European Disability Strategy 2021-2030: State of Play 2 December, at 15:00 - INTA joint debate on gender and disability rights in trade policies 2 December, 17:00-19:00 - EMPL Workshop: Deinstitutionalisation and independent living of persons with disabilities 3 December, at 9:00 - Exchange of views with the Company La Serre Outil: "Travail et insertion sociale à des personnes en situation d'handicap encadrés par des professionnels de l'horticulture et du jardinage" 3 December, in the morning - IMCO Exchange of views - Artificial Intelligence and persons with disabilities: fighting algorithm discrimination and removing barriers 3 December, 11:15-12:30 - REGI Exchange of views: The role of ERDF in supporting people with disabilities, presentation by the Commission 3 December, 12:30-14:00 - DG PERS with VP Ewa Kopacz - Conference: “Workplace Accessibility in the European Parliament” 3 December, 14:30-15:15 - CULT Exchange of views: Debate with DG EAC on Accessibility in the Erasmus+ and European Solidarity Corps programmes 3 December, 14:30-17:00 - EMPL Public Hearing: Fostering employment for Persons with Disabilities 3 December, 15:30-16:45 - FISC Public Hearing: National Tax Measures to Support People with Disabilities in the EU 3 December, 17:25-18:10 - ITRE Exchange of views, with a representative from the European Disability Forum: Digitalisation of public and essential services 4 December, 10:00-10:45 - TRAN Exchange of views: The existing barriers in the field of transport for people with disabilities 4 December, 10:30-12:30 - FEMM Public Hearing: Addressing the challenges faced by women with disabilities in healthcare, employment, societal participation 4 December, 12:30-14:00 - Questor Marc ANGEL with DG ITEC - Presentation: One year after the Digital Accessibility Roadmap launch. Achievements and next steps 4 December, 15:00-17:00 - Bureau High-Level Group on Gender Equality and Diversity - Event: Inclusion of People with Intellectual Disabilities in the EU 4 December, 15:00-17:00 - Programme event "Inclusion of People with Intellectual Disabilities in the EU" 4 December, 16:45-17:30 - DROI Exchange of views: The need to develop and implement a Disability Action Plan in EU External Action 5 December, at 9:00 - EESC - International Day of Persons with Disabilities and celebration of the Olympic spirit 5 December, at 9:00 - Draft Agenda EESC Plenary Session - International Day of Persons with Disabilities and celebration of the Olympic spirit 28-29 November - European Commission with European Disability Forum - European Day of Persons with Disabilities 2024 Background Information EMPL study "Comparability of statistical data on persons with disabilities across the EU" - Nov. 2024 EMPL background paper "The state of play of independent living and deinstitutionalisation for persons with disabilities in the EU" PETI briefing "The EU Strategy for the Rights of Persons with Disabilities 2021-2030 - Achievements and perspectives" - Nov 2024 EPRS-IPOL 'Topical Digest' Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/committees/en/product/product-details/20241017EOT08483
+
+---
+
+## RECOMMENDATION on the draft Council decision on the conclusion of the Comprehensive Economic Partnership Agreement between European Union and the Republic of Indonesia - A10-0350/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Tue, 15 Dec 2026 08:16:14 GMT
+
+RECOMMENDATION on the draft Council decision on the conclusion of the Comprehensive Economic Partnership Agreement between European Union and the Republic of Indonesia Committee on International Trade Iuliu Winkler Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0350_EN.html
+
+---
+
+## RECOMMENDATION on the draft Council decision on the conclusion of the Investment Protection Agreement between European Union and the Republic of Indonesia - A10-0351/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Tue, 15 Dec 2026 08:11:00 GMT
+
+RECOMMENDATION on the draft Council decision on the conclusion of the Investment Protection Agreement between European Union and the Republic of Indonesia Committee on International Trade Iuliu Winkler Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0351_EN.html
+
+---
+
+## Offensief voor mensen in energiearmoede: € 10 miljoen extra
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Tue, 15 Dec 2026 08:00:00 GMT
+
+Minister Hans Vijlbrief van Sociale Zaken en Werkgelegenheid wil meer doen om mensen die in verborgen energiearmoede leven te bereiken. Hij trekt daar komend jaar € 10 miljoen voor uit. Gemeenten kunnen dan langs gaan bij mensen thuis en hen...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/15/offensief-voor-mensen-in-energiearmoede-10-miljoen-extra
+
+---
+
+## Press release - EP TODAY
+
+**Bron:** Europees Parlement - Persberichten
+
+**Gepubliceerd:** Tue, 15 Dec 2026 07:33:00 GMT
+
+Tuesday 15 December 2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322/
+
+---
+
+## Nieuw onderzoek naar mediaopvoeding: helft kinderen van 7 tot 9 jaar dagelijks op sociale media
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Tue, 15 Dec 2026 05:00:00 GMT
+
+De helft van de kinderen tussen de 7 en 9 jaar gebruikt dagelijks sociale media, schermtijd is de grootste zorg van ouders en er is breed draagvlak voor aanvullende Europese regels om kinderen online te beschermen. Dat blijkt uit de nieuwe Monitor...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/14/nieuw-onderzoek-naar-mediaopvoeding-helft-kinderen-van-7-tot-9-jaar-dagelijks-op-sociale-media
+
+---
+
+## Nieuwe overheidscampagne voor veilige seks: gebruik van condooms moet weer normaal worden
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Tue, 15 Dec 2026 05:00:00 GMT
+
+Slechts een derde van de jongeren gebruikt altijd een condoom bij seks met een nieuwe sekspartner, terwijl het aantal soa’s in Nederland toeneemt. Om ervoor te zorgen dat jongeren het weer normaal gaan vinden om condooms te gebruiken, start het...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/15/nieuwe-overheidscampagne-voor-veilige-seks-gebruik-van-condooms-moet-weer-normaal-worden
+
+---
+
+## REPORT on the proposal for a regulation of the European Parliament and of the Council establishing a framework of measures for the acceleration of industrial capacity and decarbonisation in strategic sectors and amending Regulations (EU) 2018/1724, (EU) 2024/1735 and (EU) 2024/3110 - A10-0349/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Mon, 14 Dec 2026 21:53:03 GMT
+
+REPORT on the proposal for a regulation of the European Parliament and of the Council establishing a framework of measures for the acceleration of industrial capacity and decarbonisation in strategic sectors and amending Regulations (EU) 2018/1724, (EU) 2024/1735 and (EU) 2024/3110 Committee on the Internal Market and Consumer Protection Committee on International Trade Committee on Industry, Research and Energy Pierre Jouvet, Anna Cavazzini, Christophe Grudler Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0349_EN.html
+
+---
+
+## Press release - Fisheries Committee insists on future EU budget support for small-scale fishing
+
+**Bron:** Europees Parlement - Persberichten
+
+**Gepubliceerd:** Mon, 14 Dec 2026 18:53:01 GMT
+
+Fisheries Committee MEPs vote to retain the European Maritime Fisheries and Aquaculture Fund in its current form, ahead of negotiations with EU governments on its future structure. Committee on Fisheries Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261123IPR49036/
+
+---
+
+## Press release - Made in EU: MEPs propose changes to landmark EU industry protection law
+
+**Bron:** Europees Parlement - Persberichten
+
+**Gepubliceerd:** Mon, 14 Dec 2026 18:33:00 GMT
+
+The Internal Market, Industry and Trade committees have adopted their negotiating position on the Industrial Accelerator Act to help the European strategic manufacturing industry. Committee on the Internal Market and Consumer Protection Committee on International Trade Committee on Industry, Research and Energy Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384/
+
+---
+
+## Press release - Industrial Accelerator Act: quotes from key MEPs
+
+**Bron:** Europees Parlement - Persberichten
+
+**Gepubliceerd:** Mon, 14 Dec 2026 18:33:00 GMT
+
+Statements by Parliament’s co-rapporteurs after the joint committee’s approval of Parliament’s position on the EU’s landmark industry protection law. Committee on the Internal Market and Consumer Protection Committee on International Trade Committee on Industry, Research and Energy Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261214IPR49398/
+
+---
+
+## Press release - Opening: 14-17 December plenary session
+
+**Bron:** Europees Parlement - Persberichten
+
+**Gepubliceerd:** Mon, 14 Dec 2026 17:53:00 GMT
+
+The 14-17 December plenary session in Strasbourg began with an expression of sadness at the loss of life following the explosion in Serbia and the sudden death of a Hungarian MEP. Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261210IPR49326/
+
+---
+
+## Agenda - Tuesday, 15 December 2026 - Strasbourg
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Mon, 14 Dec 2026 17:35:38 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_EN.html
+
+---
+
+## Agenda - Wednesday, 16 December 2026 - Strasbourg
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Mon, 14 Dec 2026 17:35:29 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_EN.html
+
+---
+
+## Agenda - Thursday, 17 December 2026 - Strasbourg
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Mon, 14 Dec 2026 17:35:22 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_EN.html
+
+---
+
+## Agenda - Monday, 14 December 2026 - Strasbourg
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Mon, 14 Dec 2026 17:34:27 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-14_EN.html
+
+---
+
+## Press release - Sakharov Prize 2026: press conference on Tuesday at 11.15
+
+**Bron:** Europees Parlement - Persberichten
+
+**Gepubliceerd:** Mon, 14 Dec 2026 17:06:24 GMT
+
+European Parliament Vice-President Sophie Wilmès will hold a press conference with representatives of the 2026 Sakharov Prize laureates on 15 December at 11.15 CET in Strasbourg. Committee on Foreign Affairs Committee on Development Subcommittee on Human Rights Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261214IPR49389/
+
+---
 
 ## AMENDMENTS 148-157 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(148-157)/REV1
 
 **Bron:** Europees Parlement - Plenaire vergadering
 
-**Gepubliceerd:** Mon, 14 Dec 2026 14:46:18 GMT
+**Gepubliceerd:** Mon, 14 Dec 2026 16:21:30 GMT
 
 AMENDMENTS 148-157 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-148-157_EN.pdf
+
+---
+
+## AMENDMENTS 128-137 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(128-137)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Mon, 14 Dec 2026 14:52:02 GMT
+
+AMENDMENTS 128-137 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-128-137_EN.pdf
 
 ---
 
@@ -107,18 +539,6 @@ Monday 14 December 2026 Source : © European Union, 2026 - EP
 Priority question for written answer P-005123/2026 to the Commission Rule 144 Şerban Dimitrie Sturdza (ECR) Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-005123_EN.html
-
----
-
-## AMENDMENTS 128-137 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC - A10-0315/2026(128-137)/REV1
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Mon, 14 Dec 2026 13:52:19 GMT
-
-AMENDMENTS 128-137 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC (COM(2025)0995 - C10-0355/2025 - 2025/0420(COD)) Committee on the Environment, Climate and Food Safety Rapporteur: Massimiliano Salini Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0315-AM-128-137_EN.pdf
 
 ---
 
@@ -525,30 +945,6 @@ Priority question for written answer P-005113/2026 to the Commission Rule 144 Ma
 
 ---
 
-## Answer to a written question - Accountability for atrocities and possible genocide in the Democratic Republic of the Congo - E-004097/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Mon, 14 Dec 2026 08:55:08 GMT
-
-See question(s) : E-004097/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004097-ASW_EN.pdf
-
----
-
-## Answer to a written question - Communist pressure from the PRC and the Commission’s withdrawal from the Ventotene Conference on Freedom and Democracy - P-003751/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Mon, 14 Dec 2026 08:53:23 GMT
-
-See question(s) : P-003751/2026 , E-003900/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-003751-ASW_EN.pdf
-
----
-
 ## Written question - PCI status of Kemijoki Oy’s Ailangantunturi pumped-storage power plant project and environmental protection in the light of new information - E-005045/2026
 
 **Bron:** Europees Parlement - Schriftelijke vragen
@@ -570,54 +966,6 @@ Question for written answer E-005045/2026 to the Commission Rule 144 Maria Ohisa
 Question for written answer E-005046/2026 to the Commission Rule 144 Michele Picaro (ECR), Francesco Ventola (ECR) Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005046_EN.html
-
----
-
-## Answer to a written question - Practical issues in classifying, protecting and managing habitat types under the Habitats Directive in agriculture and forestry - P-004301/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Mon, 14 Dec 2026 07:13:01 GMT
-
-See question(s) : P-004301/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004301-ASW_EN.pdf
-
----
-
-## Answer to a written question - The cumulative impact of EU rules on European peat production - E-003403/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Mon, 14 Dec 2026 07:03:03 GMT
-
-See question(s) : E-003403/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003403-ASW_EN.pdf
-
----
-
-## Answer to a written question - Supporting Greek livestock farming and protecting PDO feta from price increases - E-004171/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Mon, 14 Dec 2026 07:03:02 GMT
-
-See question(s) : E-004171/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004171-ASW_EN.pdf
-
----
-
-## Answer to a written question - Food security as critical infrastructure: the Commission’s response to cyberattacks on the food supply chain and cooperation with Member States - E-004363/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Mon, 14 Dec 2026 07:03:01 GMT
-
-See question(s) : E-004363/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004363-ASW_EN.pdf
 
 ---
 
@@ -690,6 +1038,18 @@ Europe’s AI debate is moving into a new phase. With AI already used in many Eu
 In 2025, EU companies increased R&D investments in seven out of 11 sectors. The largest sector, automotive, reduced spending.
 
 **Originele publicatie:** https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/health-energy-and-software-keep-eu-corporate-rd-growing-2026-12-14_en
+
+---
+
+## EU-Mercosur: Commission's first monitoring report finds no disruptive market developments on sensitive products
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Mon, 14 Dec 2026 00:00:00 +0100
+
+First monitoring report on the implementation of the bilateral safeguard clauses of the EU-Mercosur Partnership Agreement.
+
+**Originele publicatie:** https://agriculture.ec.europa.eu/media/news/eu-mercosur-commissions-first-monitoring-report-finds-no-disruptive-market-developments-sensitive-2026-12-14_en
 
 ---
 
@@ -861,54 +1221,6 @@ AMENDMENTS 017-017 JOINT MOTION FOR A RESOLUTION pursuant to Rule 136(2) and (4)
 
 ---
 
-## Final draft agenda - Monday, 14 December 2026 - Strasbourg
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 16:34:27 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-14_EN.html
-
----
-
-## Final draft agenda - Tuesday, 15 December 2026 - Strasbourg
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 16:34:21 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-15_EN.html
-
----
-
-## Final draft agenda - Wednesday, 16 December 2026 - Strasbourg
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 16:34:21 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-16_EN.html
-
----
-
-## Final draft agenda - Thursday, 17 December 2026 - Strasbourg
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Fri, 11 Dec 2026 16:33:50 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_EN.html
-
----
-
 ## Written question - Tackling rising fertiliser costs and boosting European production - E-005003/2026
 
 **Bron:** Europees Parlement - Schriftelijke vragen
@@ -1005,30 +1317,6 @@ Question for written answer E-005026/2026 to the Commission Rule 144 Marcin Sypn
 
 ---
 
-## Written question - Availability of corrective recall measures free of charge under Article 53(8) of Regulation (EU) 2018/858 for vehicles whose manufacturer has gone out of business - E-005008/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 16:15:55 GMT
-
-Question for written answer E-005008/2026 to the Commission Rule 144 Michalis Hadjipantela (PPE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005008_EN.html
-
----
-
-## Written question - Freezing of  Sailing Yacht A : costs to be borne by the Italian State, compliance with the principles of proportionality and effectiveness of restrictive measures - E-005037/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 16:15:53 GMT
-
-Question for written answer E-005037/2026 to the Commission Rule 144 Anna Maria Cisint (PfE), Isabella Tovaglieri (PfE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005037_EN.html
-
----
-
 ## Onderzoek naar toekomstbestendig volmachtstelsel
 
 **Bron:** Rijksoverheid Nieuws
@@ -1101,30 +1389,6 @@ Minister Elanor Boekholt-O’Sullivan van Volkshuisvesting en Ruimtelijke Ordeni
 
 ---
 
-## Written question - Continuation of pre-accession funding for Türkiye - E-004858/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 15:17:26 GMT
-
-Question for written answer E-004858/2026/rev.1 to the Commission Rule 144 Christophe Bay (PfE), Pierre Pimpie (PfE), Pascale Piera (PfE), Fernand Kartheiser (NI), Mieke Andriese (PfE), Geadis Geadi (ECR), Gilles Pennelle (PfE), Nikola Bartůšek (ECR), Julien Leonardelli (PfE), Petr Bystron (ESN), Christophe Gomart (PPE), Fidias Panayiotou (NI), France Jamet (PfE), Julie Rechagneux (PfE), Aleksandar Nikolic (PfE), André Rougé (PfE), Nicolas Bay (ECR), Alexandre Varaut (PfE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004858_EN.html
-
----
-
-## Written question - Urgent diplomatic and consular extraction of 23 Palestinian Stipendium Hungaricum scholarship holders trapped in Gaza - E-004868/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 15:03:48 GMT
-
-Question for written answer E-004868/2026/rev.1 to the Vice-President of the Commission / High Representative of the Union for Foreign Affairs and Security Policy Rule 144 Oihane Agirregoitia Martínez (Renew) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004868_EN.html
-
----
-
 ## Benoeming buitengewone leden Kiesraad
 
 **Bron:** Rijksoverheid Nieuws
@@ -1185,42 +1449,6 @@ Sandor Gaastra wordt secretaris-generaal bij het ministerie van Binnenlandse Zak
 
 ---
 
-## Written question - Fraud involving asylum applications through fabricated criminal proceedings in Turkey - E-005023/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 13:03:03 GMT
-
-Question for written answer E-005023/2026 to the Commission Rule 144 Marieke Ehlers (PfE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005023_EN.html
-
----
-
-## Written question - Impact of artificial intelligence on the need for labour migration - E-005042/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 12:53:39 GMT
-
-Question for written answer E-005042/2026 to the Commission Rule 144 Tom Vandendriessche (PfE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005042_EN.html
-
----
-
-## Written question - Threat of the death penalty and torture facing Egyptian Christian convert Said Mansour Rezk Abdelrazek - P-005065/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Fri, 11 Dec 2026 12:53:39 GMT
-
-Priority question for written answer P-005065/2026 to the Vice-President of the Commission / High Representative of the Union for Foreign Affairs and Security Policy Rule 144 Sander Smit (ECR), Mariusz Kamiński (ECR), Michał Dworczyk (ECR), Zsuzsanna Borvendég (ESN), Petr Bystron (ESN), Alvise Pérez (NI) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-005065_EN.html
-
----
-
 ## REPORT on the proposal for a regulation of the European Parliament and of the Council on settlement finality and repealing Directive 98/26/EC and amending Directive 2002/47/EC on financial collateral arrangements - A10-0345/2026
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -1266,6 +1494,18 @@ REPORT on the proposal for a directive of the European Parliament and of the Cou
 RECOMMENDATION FOR A DECISION pursuant to Rule 114(6) of the Rules of Procedure to raise no objections to the Commission delegated regulation of 25 November 2026 supplementing Regulation (EU) 2023/956 of the European Parliament and of the Council by further specifying the timing, administration, structure and level of fees and other aspects related to the management of the sale and repurchase of CBAM certificates, as well as the organisation and use of the common central platform, including the fees to cover the costs of the operation and management of the platform (C(2026)8367 - 2026/3004(DEA)) Pierfrancesco Maran on behalf of the Committee on the Environment, Climate and Food Safety Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0567_EN.html
+
+---
+
+## Commission and EU countries launch work to break the cycle of child poverty
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 11 Dec 2026 00:00:00 +0100
+
+The Commission has brought together national coordinators of the European Child Guarantee (ECG) and the Youth Guarantee (YG) for the first time, to explore how the two instruments can work together more closely.
+
+**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/commission-and-eu-countries-launch-work-break-cycle-child-poverty-2026-12-11_en
 
 ---
 
@@ -1401,18 +1641,6 @@ EU countries have had until 11 December 2026 to transpose the EU Ambient Air Qua
 
 ---
 
-## Commission and EU countries launch work to break the cycle of child poverty
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 11 Dec 2026 00:00:00 +0100
-
-The Commission has brought together national coordinators of the European Child Guarantee (ECG) and the Youth Guarantee (YG) for the first time, to explore how the two instruments can work together more closely.
-
-**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/commission-and-eu-countries-launch-work-break-cycle-child-poverty-2026-12-11_en
-
----
-
 ## Minister-president Jetten neemt deel aan de G20 in Miami
 
 **Bron:** Rijksoverheid Nieuws
@@ -1494,18 +1722,6 @@ MOTION FOR A RESOLUTION to wind up the debate on the statement by the Commission
 AMENDMENTS 094-102 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council (COM(2025)0993 - C10-0354/2025 - 2025/0422(COD)) Committee on the Environment, Climate and Food Safety Committee on the Internal Market and Consumer Protection Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Michael Bloss, Andreas Schwab, Merja Kyllönen Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0303-AM-094-102_EN.pdf
-
----
-
-## Rijk trekt miljoenen uit voor extra rustplaatsen vrachtwagenchauffeurs
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 10 Dec 2026 12:00:00 GMT
-
-Met de aanleg van nieuwe parkeerplaatsen en efficiënter gebruik van bestaande ruimte moet het tekort aan parkeerplekken voor vrachtwagens de komende jaren worden teruggedrongen. Hiervoor maken het Rijk, regionale overheden en de private sector...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/rijk-trekt-miljoenen-uit-voor-extra-rustplaatsen-vrachtwagenchauffeurs
 
 ---
 
@@ -1605,66 +1821,6 @@ MOTION FOR A RESOLUTION to wind up the debate on the statement by the Commission
 
 ---
 
-## MOTION FOR A RESOLUTION on the International Court of Justice’s judgment on Myanmar - B10-0562/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Thu, 10 Dec 2026 09:54:59 GMT
-
-MOTION FOR A RESOLUTION to wind up the debate on the statement by the Commission pursuant to Rule 136(2) of the Rules of Procedure on the International Court of Justice’s judgment on Myanmar (2026/3002(RSP)) Alexander Sell, Tomasz Froelich on behalf of the ESN Group Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0562_EN.html
-
----
-
-## AMENDMENTS 088-093 - REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council - A10-0303/2026(088-093)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Thu, 10 Dec 2026 09:49:12 GMT
-
-AMENDMENTS 088-093 REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council (COM(2025)0993 - C10-0354/2025 - 2025/0422(COD)) Committee on the Environment, Climate and Food Safety Committee on the Internal Market and Consumer Protection Committee on Transport and Tourism (Joint committee procedure - Rule 59 of the Rules of Procedure) Rapporteurs: Michael Bloss, Andreas Schwab, Merja Kyllönen Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0303-AM-088-093_EN.pdf
-
----
-
-## MOTION FOR A RESOLUTION on the International Court of Justice’s judgment on Myanmar - B10-0564/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Thu, 10 Dec 2026 08:28:35 GMT
-
-MOTION FOR A RESOLUTION to wind up the debate on the statement by the Commission pursuant to Rule 136(2) of the Rules of Procedure on the International Court of Justice’s judgment on Myanmar (2026/3002(RSP)) Adam Bielan, Daniele Polato, Nora Junco García, Alexandr Vondra, Marlena Maląg, Tobiasz Bocheński, Joachim Stanisław Brudziński, Nikola Bartůšek, Waldemar Tomaszewski on behalf of the ECR Group Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0564_EN.html
-
----
-
-## AMENDMENTS 007-016 - REPORT with recommendations to the Commission on the future revision of Council Regulation (EU) 2017/1939 of 12 October 2017 implementing enhanced cooperation on the establishment of the European Public Prosecutor’s Office (’the EPPO’) - A10-0317/2026(007-016)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Thu, 10 Dec 2026 08:03:01 GMT
-
-AMENDMENTS 007-016 REPORT with recommendations to the Commission on the future revision of Council Regulation (EU) 2017/1939 of 12 October 2017 implementing enhanced cooperation on the establishment of the European Public Prosecutor’s Office (’the EPPO’) (2026/2125(INL)) Committee on Budgetary Control Committee on Civil Liberties, Justice and Home Affairs Rapporteurs: Gilles Boyer, Raquel García Hermida-Van Der Walle Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0317-AM-007-016_EN.pdf
-
----
-
-## Kabinet wil stroomnet sneller uitbreiden met stikstofvrijstelling
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 10 Dec 2026 07:00:00 GMT
-
-De EU-landen hebben vandaag onder meer ingestemd met een stikstofvrijstelling voor de uitbreiding van het stroomnet. Dit heeft de Europese Commissie op voorstel van Nederland opgenomen in het zogenaamde Grids Package, omdat uitbreiding van het...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/kabinet-wil-stroomnet-sneller-uitbreiden-met-stikstofvrijstelling
-
----
-
 ## Press release - Deal to secure military mobility in the EU
 
 **Bron:** Europees Parlement - Persberichten
@@ -1686,6 +1842,90 @@ MEPs and Council negotiators have agreed on plans to create a new system for the
 Parliament and Council have agreed on the legal framework of the digital euro, giving citizens and businesses a safe and innovative way to pay and reducing reliance on non-EU providers. Committee on Economic and Monetary Affairs Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/
+
+---
+
+## The EU, the UK and Norway agree on fishing opportunities in the North Sea for 2027
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
+
+On 10 December, the EU concluded an agreement with the UK and Norway on jointly managed fish stocks in the North Sea for 2027. The agreement secures valuable fishing opportunities and provides predictability for the fleets and operators of the three parties.
+
+**Originele publicatie:** https://oceans-and-fisheries.ec.europa.eu/news/eu-uk-and-norway-agree-fishing-opportunities-north-sea-2027-2026-12-10_en
+
+---
+
+## Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
+
+On Monday 7 December 2026, a signing ceremony marked an important step towards the extension of the Carbon Border Adjustment Mechanism (CBAM) to the European Economic Area (EEA).
+
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en
+
+---
+
+## Commission proposes new European Product Act to strengthen product safety, simplify rules, and support refurbishment
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
+
+Today, the European Commission adopted its proposal for a European Product Act. The Act will strengthen enforcement to prevent ......
+
+**Originele publicatie:** https://energy-efficient-products.ec.europa.eu/news/commission-proposes-new-european-product-act-strengthen-product-safety-simplify-rules-and-support-2026-12-10_en
+
+---
+
+## Warmer forests have more diverse communities of insect pests, finds Europe-wide study
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
+
+Europe’s insect diversity has sharply declined in past decades. A study explores the diversity of insect pests over different spatial scales in European forests, identifying temperature as the factor that most influences their makeup.
+
+**Originele publicatie:** https://environment.ec.europa.eu/news/warmer-forests-have-more-diverse-communities-insect-pests-finds-europe-wide-study-2026-12-10_en
+
+---
+
+## Research finds opportunities for Europe-wide restoration of freshwater ecosystems
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
+
+A study models how the EU’s Habitat and Water Framework Directives align to support the coordinated restoration of EU freshwater habitats. It finds high potential for such restoration across Europe – but actions will differ with geographical context.
+
+**Originele publicatie:** https://environment.ec.europa.eu/news/research-finds-opportunities-europe-wide-restoration-freshwater-ecosystems-2026-12-10_en
+
+---
+
+## Validation and recognition of trainings in the spotlight at Lifelong Learning Week
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
+
+From 30 November to 4 December 2026, Lifelong Learning Week (LLLWeek) explored how Europe can better recognise skills and knowledge acquired throughout life, whether through formal education, work, volunteering or other non-formal and informal learning experiences.
+
+**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/validation-and-recognition-trainings-spotlight-lifelong-learning-week-2026-12-10_en
+
+---
+
+## Creating corridors for birds, lizards and flying squirrels – Finnish study looks at planning urban green space to support habitat connectivity
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
+
+By modelling how different species traverse the landscape between patches of habitat in Helsinki, a new study offers insights for biodiversity-friendly city planning. Importantly, dispersal corridors should offer functional connectivity.
+
+**Originele publicatie:** https://environment.ec.europa.eu/news/creating-corridors-birds-lizards-and-flying-squirrels-finnish-study-looks-planning-urban-green-space-2026-12-10_en
 
 ---
 
@@ -1749,138 +1989,6 @@ The European Union and Mauritius have signed a new Sustainable Fisheries Partner
 
 ---
 
-## Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
-
-On Monday 7 December 2026, a signing ceremony marked an important step towards the extension of the Carbon Border Adjustment Mechanism (CBAM) to the European Economic Area (EEA).
-
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en
-
----
-
-## Commission proposes new European Product Act to strengthen product safety, simplify rules, and support refurbishment
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
-
-Today, the European Commission adopted its proposal for a European Product Act. The Act will strengthen enforcement to prevent ......
-
-**Originele publicatie:** https://energy-efficient-products.ec.europa.eu/news/commission-proposes-new-european-product-act-strengthen-product-safety-simplify-rules-and-support-2026-12-10_en
-
----
-
-## The EU, the UK and Norway agree on fishing opportunities in the North Sea for 2027
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
-
-On 10 December, the EU concluded an agreement with the UK and Norway on jointly managed fish stocks in the North Sea for 2027. The agreement secures valuable fishing opportunities and provides predictability for the fleets and operators of the three parties.
-
-**Originele publicatie:** https://oceans-and-fisheries.ec.europa.eu/news/eu-uk-and-norway-agree-fishing-opportunities-north-sea-2027-2026-12-10_en
-
----
-
-## European Innovation Council seeks next Board President
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
-
-he European Commission has opened a call for expressions of interest for the next President of the European Innovation Council (EIC) Board.
-
-**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/european-innovation-council-seeks-next-board-president-2026-12-10_en
-
----
-
-## Copernicus: November 2026 is the first month on record to exceed 2°C above pre-industrial levels
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
-
-November 2026 was the first month on record with a global average temperature more than 2°C above pre-industrial levels, at 2.05°C above the 1850-1900 November average.
-
-**Originele publicatie:** https://defence-industry-space.ec.europa.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels-2026-12-10_en
-
----
-
-## Commission adopts revised guidelines for temporary protection of displaced persons from Ukraine
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
-
-On 10 December, the European Commission adopted revised guidelines on temporary protection for the Member States. The guidelines contain a section on the new eligibility criteria for the temporary protection of people displaced from Ukraine, which only apply to newcomers.
-
-**Originele publicatie:** https://home-affairs.ec.europa.eu/news/commission-adopts-revised-guidelines-temporary-protection-displaced-persons-ukraine-2026-12-10_en
-
----
-
-## Warmer forests have more diverse communities of insect pests, finds Europe-wide study
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
-
-Europe’s insect diversity has sharply declined in past decades. A study explores the diversity of insect pests over different spatial scales in European forests, identifying temperature as the factor that most influences their makeup.
-
-**Originele publicatie:** https://environment.ec.europa.eu/news/warmer-forests-have-more-diverse-communities-insect-pests-finds-europe-wide-study-2026-12-10_en
-
----
-
-## Research finds opportunities for Europe-wide restoration of freshwater ecosystems
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 10 Dec 2026 00:00:00 +0100
-
-A study models how the EU’s Habitat and Water Framework Directives align to support the coordinated restoration of EU freshwater habitats. It finds high potential for such restoration across Europe – but actions will differ with geographical context.
-
-**Originele publicatie:** https://environment.ec.europa.eu/news/research-finds-opportunities-europe-wide-restoration-freshwater-ecosystems-2026-12-10_en
-
----
-
-## AMENDMENTS 015-024 - REPORT on a European Parliament recommendation to the Council concerning the EU priorities for the 71st session of the UN Commission on the Status of Women - A10-0330/2026(015-024)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 20:03:00 GMT
-
-AMENDMENTS 015-024 REPORT on a European Parliament recommendation to the Council concerning the EU priorities for the 71st session of the UN Commission on the Status of Women (2026/2124(INI)) Committee on Women’s Rights and Gender Equality Rapporteur: Giusi Princi Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0330-AM-015-024_EN.pdf
-
----
-
-## AMENDMENTS 001-006 - REPORT containing a motion for a non-legislative resolution on the draft Council decision on the conclusion of the Agreement on Digital Trade between the European Union and the Republic of Korea - A10-0324/2026(001-006)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 19:53:01 GMT
-
-AMENDMENTS 001-006 REPORT containing a motion for a non-legislative resolution on the draft Council decision on the conclusion of the Agreement on Digital Trade between the European Union and the Republic of Korea (13083/2025 - C10-0143/2026 - 2025/0273M(NLE)) Committee on International Trade Rapporteur: Lina Gálvez Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0324-AM-001-006_EN.pdf
-
----
-
-## AMENDMENTS 007-007 - REPORT on strategic political relations with Australia – potential for deeper ties in the face of a volatile international order - A10-0307/2026(007-007)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 09 Dec 2026 19:43:11 GMT
-
-AMENDMENTS 007-007 REPORT on strategic political relations with Australia – potential for deeper ties in the face of a volatile international order (2026/2034(INI)) Željana Zovko Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0307-AM-007-007_EN.pdf
-
----
-
 ## Minutes - Monday, 30 November 2026 - Tuesday, 1 December 2026 - PE798.722v01-00 - Committee on Agriculture and Rural Development
 
 **Bron:** Europees Parlement - AGRI
@@ -1914,18 +2022,6 @@ EU-wide survey data suggest that amid growing economic concerns, citizens are co
 On International Human Rights Day, the Subcommittee on Human Rights will host an event promoting global partnerships and protection for human rights defenders. Subcommittee on Human Rights Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261208IPR49301/
-
----
-
-## Vogelgriep vastgesteld in grensgebied Duitsland
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Tue, 08 Dec 2026 15:34:00 GMT
-
-In Ringe, Landkreis Grafschaft-Bentheim, deelstaat Niedersachsen, net over de grens in Duitsland, is vogelgriep vastgesteld op een leghennenbedrijf. Duitsland heeft een beperkingsgebied ingesteld dat deels in Nederland valt. Daarom wordt door het...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/08/vogelgriep-vastgesteld-in-grensgebied-duitsland
 
 ---
 
@@ -2025,18 +2121,6 @@ On Wednesday night, EU co-legislators reached a provisional agreement on updatin
 
 ---
 
-## Press release - Deal on new EU energy infrastructure rules to lower energy prices
-
-**Bron:** Europees Parlement - Persberichten
-
-**Gepubliceerd:** Wed, 02 Dec 2026 01:03:01 GMT
-
-The update of the TEN-E regulation is intended to boost security of energy supply, help lower prices for households and businesses, and contribute to the EU’s climate neutrality goals. Committee on Industry, Research and Energy Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261130IPR49177/
-
----
-
 ## Video of a committee meeting - Tuesday, 1 December 2026 - 16:00 - Committee on Agriculture and Rural Development
 
 **Bron:** Europees Parlement - AGRI
@@ -2058,18 +2142,6 @@ Length of video : 120' Disclaimer : The interpretation of debates serves to faci
 Opinion on the draft Council decision on the conclusion of the Comprehensive Economic Partnership Agreement between the European Union and Indonesia Committee on Agriculture and Rural Development Veronika Vrecionová Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/AGRI-AL-798621_EN.pdf
-
----
-
-## Press release - EP President and group leaders in Vilnius ahead of Lithuania’s presidency
-
-**Bron:** Europees Parlement - Persberichten
-
-**Gepubliceerd:** Tue, 01 Dec 2026 14:31:26 GMT
-
-In Vilnius, President Metsola and political group leaders discussed priorities and laid the groundwork for strong cooperation ahead of Lithuania’s Council presidency. Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261130IPR49182/
 
 ---
 
@@ -2097,18 +2169,6 @@ Length of video : 135' Disclaimer : The interpretation of debates serves to faci
 
 ---
 
-## Press release - Digital deal with South Korea: MEPs back easier online shopping, cloud services
-
-**Bron:** Europees Parlement - Persberichten
-
-**Gepubliceerd:** Tue, 01 Dec 2026 09:18:49 GMT
-
-On Tuesday, Trade Committee MEPs backed a new digital trade agreement with South Korea, aiming to make online trade easier, safer and more predictable. Committee on International Trade Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261130IPR49180/
-
----
-
 ## Video of a committee meeting - Monday, 30 November 2026 - 17:00 - Committee on Agriculture and Rural Development
 
 **Bron:** Europees Parlement - AGRI
@@ -2118,30 +2178,6 @@ On Tuesday, Trade Committee MEPs backed a new digital trade agreement with South
 Length of video : 90' Disclaimer : The interpretation of debates serves to facilitate communication and does not constitute an authentic record of proceedings. Only the original speech or the revised written translation is authentic. Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://multimedia.europarl.europa.eu/en/committees_20261130-1700-COMMITTEE-AGRI-TRAN_vd
-
----
-
-## Press release - EU Parliament leaders to discuss Lithuanian presidency priorities in Vilnius
-
-**Bron:** Europees Parlement - Persberichten
-
-**Gepubliceerd:** Mon, 30 Nov 2026 08:13:01 GMT
-
-EP President Roberta Metsola and the political group leaders are going to Vilnius to prepare for the upcoming Lithuanian presidency of the Council of the EU. Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/
-
----
-
-## Press release - Disability Rights Week 2026: advancing inclusion and independent living
-
-**Bron:** Europees Parlement - Persberichten
-
-**Gepubliceerd:** Fri, 27 Nov 2026 10:29:15 GMT
-
-From 30 November to 7 December 2026, Parliament hosts the fourth edition of Disability Rights Week, reaffirming its commitment to advancing disability rights throughout all policy fields. Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261119IPR48956/
 
 ---
 
@@ -2190,18 +2226,6 @@ In the framework of the Disability Rights Week, the AGRI Members will exchange o
 AGRI Newsletter 4-5 November 2026 AGRI Newsletter 30 November - 1 December 2026 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/committees/en/product/product-details/20261027CNW21534
-
----
-
-## Press release - Metsola: The next MFF must be Europe’s investment plan in the future
-
-**Bron:** Europees Parlement - Persberichten
-
-**Gepubliceerd:** Thu, 26 Nov 2026 14:33:00 GMT
-
-At the European Council, President Metsola underlined, that Parliament wants to reach an agreement on the EU’s next long-term budget and it must be focused, effective and simple. Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261126IPR49117/
 
 ---
 
@@ -2349,18 +2373,6 @@ Length of video : 150' Disclaimer : The interpretation of debates serves to faci
 
 ---
 
-## Minutes - Monday, 5 October 2026 - PE796.364v02-00 - Committee on Agriculture and Rural Development
-
-**Bron:** Europees Parlement - AGRI
-
-**Gepubliceerd:** Wed, 28 Oct 2026 14:45:26 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/AGRI-PV-2026-10-05-1_EN.pdf
-
----
-
 ## Food innovation : building public trust and outreach : Eurobarometer summary
 
 **Bron:** EU Publications Office - opgeslagen zoekopdracht
@@ -2382,18 +2394,6 @@ Europe's food systems are facing a growing range of challenges. Climate change, 
 Europe's food systems are facing a growing range of challenges. Climate change, biodiversity loss, pressure on natural resources, changing consumer expectations, global supply chain disruptions and the need to ensure long-term food security are increasingly shaping discussions about the future of food systems. At the same time, the European Union is seeking to strengthen the sustainability, resilience and competitiveness of its agri-food sector while continuing to ensure high standards of food safety and consumer protection. In this context, food innovation is receiving growing attention from policymakers, researchers, farmers, food producers and consumers. New technologies and production methods are being developed to help address challenges such as climate change, resource scarcity, pests and plant diseases, while supporting sustainable food production and expanding consumer choice. Food innovation may also contribute to broader European objectives related to food security, environmental sustainability, economic growth and scientific leadership.
 
 **Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/43151a21-d7fd-11f1-8501-01aa75ed71a1/language-en
-
----
-
-## Highlights - Votes: generational renewal, Indonesia, Canada and organics  - Committee on Agriculture and Rural Development
-
-**Bron:** Europees Parlement - AGRI
-
-**Gepubliceerd:** Tue, 27 Oct 2026 13:50:30 GMT
-
-On 4 November 2026, the AGRI Committee will adopt its report on generational renewal in agriculture and its opinions on the Partnership Agreement with Indonesia, and the agreement on WTO tariff-rate quotas with Canada. The Committee will also vote on the provisional interinstitutional agreement on Organic Legislation. Agenda and documents for the meeting of 4-5 November 2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/committees/en/product/product-details/20261027CAN79810
 
 ---
 
@@ -2490,6 +2490,86 @@ All food businesses operating in the EU — regardless of their size or type —
 his study presents a systematic literature review of food waste and loss interventions across the entire food supply chain, which is an area often underrepresented in existing research, where the focus is given to consumer level actions. Using the PRISMA method, we screened and selected 45 articles, including 21 review papers and 24 non-review studies. The selected articles were evaluated using the comprehensive criteria proposed by Caldeira et al. (2019), allowing us to map how interventions are planned, assessed, and reported across different supply chain stages and methodologies. Our review is the first to systematically apply these criteria to interventions discussed in research papers, identifying key gaps and strengths. The study concludes with actionable recommendations for improving intervention planning, such as defining clear objectives, ensuring long-term sustainability, and enhancing transferability. This review offers valuable insights for policymakers, businesses, and researchers aiming to design, evaluate, and implement more effective food waste interventions
 
 **Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/27b2f556-f8d4-11f0-b9bc-01aa75ed71a1/language-en
+
+---
+
+## Council reaffirms importance of EU’s maritime security strategy
+
+**Bron:** Raad van de EU - Persberichten
+
+The Council approved today conclusions on the implementation of the EU maritime security strategy.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/council-reaffirms-importance-of-eu-s-maritime-security-strategy/
+
+---
+
+## Sahel: Council establishes a new EU security and defence initiative in Mauritania and Chad to support their security needs
+
+**Bron:** Raad van de EU - Persberichten
+
+The Council has established a European Union Security and Defence Initiative in support of Sahel countries (EUSDI Sahel) in Mauritania and Chad to strengthen their security and defence capacities, helping them build their capacities to address terrorism, organised crime and irregular migration.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/sahel-council-establishes-a-new-eu-security-and-defence-initiative-in-mauritania-and-chad-to-support-their-security-needs/
+
+---
+
+## Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy
+
+**Bron:** Raad van de EU - Persberichten
+
+The EU and Montenegro provisionally closed accession negotiations on financial services (chapter 9) and transport policy (chapter 14).
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy/
+
+---
+
+## European Peace Facility: Council adopts assistance measures for Bosnia and Herzegovina, Ghana and Montenegro worth €95 million
+
+**Bron:** Raad van de EU - Persberichten
+
+The Council adopted today assistance measures to support the armed forces of Montenegro, Ghana and Bosnia and Herzegovina worth €95 million in total under the European Peace Facility
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/european-peace-facility-council-adopts-assistance-measures-for-bosnia-and-herzegovina-ghana-and-montenegro-worth-95-million/
+
+---
+
+## Enlargement: EU and Albania provisionally close negotiations on intellectual property law, and fisheries and aquaculture
+
+**Bron:** Raad van de EU - Persberichten
+
+The EU and Albania provisionally closed accession negotiations on intellectual property law (chapter 7), and fisheries and aquaculture (chapter 13).
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-albania-provisionally-close-negotiations-on-intellectual-property-law-and-fisheries-and-aquaculture/
+
+---
+
+## Remarks by President Costa at the beginning of the meeting with Prime Minister of Canada, Mark Carney, and President of the European Commission, Ursula von der Leyen
+
+**Bron:** Raad van de EU - Persberichten
+
+In the sidelines of the G20 Summit of 14-15 December 2026 in Miami, the President of the European Council, António Costa, met with Prime Minister of Canada, Mark Carney, and President of the European Commission, Ursula von der Leyen. The President delivered remarks at the beginning of the meeting.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/remarks-by-president-costa-at-the-beginning-of-the-meeting-with-prime-minister-of-canada-mark-carney-and-president-of-the-european-commission-ursula-von-der-leyen/
+
+---
+
+## European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council
+
+**Bron:** Raad van de EU - Persberichten
+
+European Council President António Costa invited leaders to the meeting of 16 December 2026 in Brussels, during which they will discuss Ukraine and review progress of the “One Europe, One Market” agenda.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/
+
+---
+
+## Media advisory - General Affairs Council and accession conferences with Albania and Montenegro of 15 December 2026
+
+**Bron:** Raad van de EU - Persberichten
+
+Main agenda items, approximate timing, public sessions and press opportunities.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/media-advisory-general-affairs-council-and-accession-conferences-with-albania-and-montenegro-of-15-december-2026/
 
 ---
 
@@ -2613,96 +2693,6 @@ The Council adopted decisions establishing that Bulgaria and Hungary have not ta
 
 ---
 
-## Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council approved a payment of just under €3 billion to Kyiv under the Ukraine Facility, following the successful completion of several target steps under the Ukraine Plan.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/
-
----
-
-## Taxation: Council agrees to strengthen and simplify tax cooperation between EU member states
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council has agreed to strengthen and simplify EU rules on tax cooperation and the exchange of information between member states, whilst preserving the objective of preventing tax fraud, evasion and avoidance.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/
-
----
-
-## Taxation: Council agrees new rules for tobacco and nicotine products
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council agreed on new taxation rules for tobacco and nicotine products. The reform will make taxation rates more consistent across the EU and supports the goal of a tobacco-free generation by 2040.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-new-rules-for-tobacco-and-nicotine-products/
-
----
-
-## Simplification: Council greenlights new laws to support growing businesses and fast-track digitalisation
-
-**Bron:** Raad van de EU - Persberichten
-
-Simplification: Council gives final green light on new laws regarding small mid-cap companies, as well as digitalisation and common specifications.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/
-
----
-
-## Critical medicines act: Council adopts new rules to tackle shortages
-
-**Bron:** Raad van de EU - Persberichten
-
-The EU Council has adopted the critical medicines act, a new regulation that seeks to strengthen the EU’s resilience in addressing ongoing challenges to security of supply of critical medicines in Europe.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/
-
----
-
-## European Business Wallets: Council and Parliament strike deal on digital tools to simplify interactions with public authorities
-
-**Bron:** Raad van de EU - Persberichten
-
-Council and Parliament today provisionally agreed on European Business Wallets, simplifying how businesses deal with public authorities and one another.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/
-
----
-
-## Remarks by Kyriakos Pierrakakis following the Eurogroup meeting of 10 December 2026
-
-**Bron:** Raad van de EU - Persberichten
-
-Remarks by Eurogroup President Kyriakos Pierrakakis on the geopolitical and economic outlook, fiscal discipline and draft budgetary plans for 2027, as well as energy security and artificial intelligence.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/
-
----
-
-## Media advisory - Environment Council of 11 December 2026
-
-**Bron:** Raad van de EU - Persberichten
-
-Main agenda items, approximate timing, public sessions and press opportunities.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/media-advisory-environment-council-of-11-december-2026/
-
----
-
-## Agriculture and Fisheries Council
-
-**Bron:** Raad van de EU - Landbouw en Visserij
-
-Agriculture ministers discussed farm safety, health and wellbeing, focusing in particular on the findings of the SafeHabitus project.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/
-
----
-
 ## Agriculture and Fisheries Council
 
 **Bron:** Raad van de EU - Landbouw en Visserij
@@ -2732,6 +2722,16 @@ Agriculture ministers discussed farm safety, health and wellbeing, focusing in p
 **Bron:** Raad van de EU - Landbouw en Visserij
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/meetings/agrifish/2027/06/21/
+
+---
+
+## Agriculture and Fisheries Council
+
+**Bron:** Raad van de EU - Landbouw en Visserij
+
+​On the first day of the Council, agriculture ministers discussed farm safety, health and wellbeing, focusing in particular on the findings of the SafeHabitus project.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/meetings/agrifish/2026/12/14-15/
 
 ---
 
@@ -3172,6 +3172,14 @@ Ministers focused on the agricultural aspects of the directive on soil health, a
 Agriculture and fisheries ministers met in Brussels on 25 July. They heard from the Spanish presidency regarding its priorities and work programme for agriculture and fisheries this semester, and discussed the market situation in light of Russia’s invasion of Ukraine. Ministers also exchanged views on the Commission’s study complementing the impact assessment of the proposal for a regulation on the sustainable use of pesticides, and on the recent proposal on new genomic techniques.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/meetings/agrifish/2023/07/25/
+
+---
+
+## Informal meeting of agriculture and fisheries ministers
+
+**Bron:** Raad van de EU - Landbouw en Visserij
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/meetings/agrifish/2023/07/17-18/
 
 ---
 
