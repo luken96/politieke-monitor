@@ -1,6 +1,138 @@
 # Politieke monitor
 
-Laatste update: 2026-12-16T17:37:59.273041+00:00
+Laatste update: 2026-12-16T23:36:24.939606+00:00
+
+## AMENDMENTS 020-021 - JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026(020-021)/REV1
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Wed, 16 Dec 2026 23:21:07 GMT
+
+AMENDMENTS 020-021 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules of Procedure replacing the following motions: B10-0579/2026 (S&D) B10-0580/2026 (Verts/ALE) B10-0581/2026 (Renew) B10-0583/2026 (PPE) on Israeli settler attacks on churches in the West Bank and violations of freedom of religion (2026/3031(RSP)) Ingeborg Ter Laak, Michael Gahler, Isabel Wiseler-Lima, Željana Zovko, Sebastião Bugalho, Tomas Tobé, Reinhold Lopatka, Lukas Mandl, Jan Farský, Wouter Beke, Tomáš Zdechovský, Danuše Nerudová, Łukasz Kohut, Matej Tonin, Davor Ivo Stier, Luděk Niedermayer, Bogdan Andrzej Zdrojewski, Elżbieta Katarzyna Łukacijewska, Mirosława Nykiel, Michał Szczerba, Inese Vaidere on behalf of the PPE Group Evin Incir, Yannis Maniatis, Francisco Assis on behalf of the S&D Group Nathalie Loiseau, Karin Karlsbro, Ľubica Karvašová, Dan Barna, Hilde Vautmans, Veronika Cifrová Ostrihoňová, Engin Eroglu, Yvan Verougstraete, Lucia Yar, Helmut Brandstätter, Anna Stürgkh on behalf of the Renew Group Villy Søvndal on behalf of the Verts/ALE Group Nicolas Bay, Paolo Inselvini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0579-AM-020-021_EN.pdf
+
+---
+
+## Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”
+
+**Bron:** Europees Parlement - Persberichten
+
+**Gepubliceerd:** Wed, 16 Dec 2026 22:33:00 GMT
+
+At the European Council, President Roberta Metsola outlined the legislation that Parliament delivered as part of the One Europe, One Market roadmap. Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438/
+
+---
+
+## Press release - EU priorities for 2027: competitiveness, resilience and affordability
+
+**Bron:** Europees Parlement - Persberichten
+
+**Gepubliceerd:** Wed, 16 Dec 2026 21:33:00 GMT
+
+The Presidents of the EU institutions signed a new Joint Declaration today on their shared priorities: strengthening Europe's competitiveness, security, and social model by end of 2027. Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261214IPR49385/
+
+---
+
+## Debates - Tuesday, 15 December 2026 - Strasbourg - Revised edition
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Wed, 16 Dec 2026 18:13:01 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/CRE-10-2026-12-15_EN.html
+
+---
+
+## AMENDMENTS 017-019 - JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026(017-019)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Wed, 16 Dec 2026 18:06:16 GMT
+
+AMENDMENTS 017-019 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules of Procedure replacing the following motions: B10-0579/2026 (S&D) B10-0580/2026 (Verts/ALE) B10-0581/2026 (Renew) B10-0583/2026 (PPE) on Israeli settler attacks on churches in the West Bank and violations of freedom of religion (2026/3031(RSP)) Ingeborg Ter Laak, Michael Gahler, Isabel Wiseler-Lima, Željana Zovko, Sebastião Bugalho, Tomas Tobé, Reinhold Lopatka, Lukas Mandl, Jan Farský, Wouter Beke, Tomáš Zdechovský, Danuše Nerudová, Łukasz Kohut, Matej Tonin, Davor Ivo Stier, Luděk Niedermayer, Bogdan Andrzej Zdrojewski, Elżbieta Katarzyna Łukacijewska, Mirosława Nykiel, Michał Szczerba, Inese Vaidere on behalf of the PPE Group Evin Incir, Yannis Maniatis, Francisco Assis on behalf of the S&D Group Nathalie Loiseau, Karin Karlsbro, Ľubica Karvašová, Dan Barna, Hilde Vautmans, Veronika Cifrová Ostrihoňová, Engin Eroglu, Yvan Verougstraete, Lucia Yar, Helmut Brandstätter, Anna Stürgkh on behalf of the Renew Group Villy Søvndal on behalf of the Verts/ALE Group Nicolas Bay, Paolo Inselvini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0579-AM-017-019_EN.pdf
+
+---
+
+## AMENDMENTS 006-011 - JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026(006-011)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Wed, 16 Dec 2026 17:51:11 GMT
+
+AMENDMENTS 006-011 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules of Procedure replacing the following motions: B10-0579/2026 (S&D) B10-0580/2026 (Verts/ALE) B10-0581/2026 (Renew) B10-0583/2026 (PPE) on Israeli settler attacks on churches in the West Bank and violations of freedom of religion (2026/3031(RSP)) Ingeborg Ter Laak, Michael Gahler, Isabel Wiseler-Lima, Željana Zovko, Sebastião Bugalho, Tomas Tobé, Reinhold Lopatka, Lukas Mandl, Jan Farský, Wouter Beke, Tomáš Zdechovský, Danuše Nerudová, Łukasz Kohut, Matej Tonin, Davor Ivo Stier, Luděk Niedermayer, Bogdan Andrzej Zdrojewski, Elżbieta Katarzyna Łukacijewska, Mirosława Nykiel, Michał Szczerba, Inese Vaidere on behalf of the PPE Group Evin Incir, Yannis Maniatis, Francisco Assis on behalf of the S&D Group Nathalie Loiseau, Karin Karlsbro, Ľubica Karvašová, Dan Barna, Hilde Vautmans, Veronika Cifrová Ostrihoňová, Engin Eroglu, Yvan Verougstraete, Lucia Yar, Helmut Brandstätter, Anna Stürgkh on behalf of the Renew Group Villy Søvndal on behalf of the Verts/ALE Group Nicolas Bay, Paolo Inselvini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0579-AM-006-011_EN.pdf
+
+---
+
+## AMENDMENTS 012-012 - JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026(012-012)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Wed, 16 Dec 2026 17:51:11 GMT
+
+AMENDMENTS 012-012 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules of Procedure replacing the following motions: B10-0579/2026 (S&D) B10-0580/2026 (Verts/ALE) B10-0581/2026 (Renew) B10-0583/2026 (PPE) on Israeli settler attacks on churches in the West Bank and violations of freedom of religion (2026/3031(RSP)) Ingeborg Ter Laak, Michael Gahler, Isabel Wiseler-Lima, Željana Zovko, Sebastião Bugalho, Tomas Tobé, Reinhold Lopatka, Lukas Mandl, Jan Farský, Wouter Beke, Tomáš Zdechovský, Danuše Nerudová, Łukasz Kohut, Matej Tonin, Davor Ivo Stier, Luděk Niedermayer, Bogdan Andrzej Zdrojewski, Elżbieta Katarzyna Łukacijewska, Mirosława Nykiel, Michał Szczerba, Inese Vaidere on behalf of the PPE Group Evin Incir, Yannis Maniatis, Francisco Assis on behalf of the S&D Group Nathalie Loiseau, Karin Karlsbro, Ľubica Karvašová, Dan Barna, Hilde Vautmans, Veronika Cifrová Ostrihoňová, Engin Eroglu, Yvan Verougstraete, Lucia Yar, Helmut Brandstätter, Anna Stürgkh on behalf of the Renew Group Villy Søvndal on behalf of the Verts/ALE Group Nicolas Bay, Paolo Inselvini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0579-AM-012-012_EN.pdf
+
+---
+
+## AMENDMENTS 005-005 - JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026(005-005)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Wed, 16 Dec 2026 17:51:09 GMT
+
+AMENDMENTS 005-005 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules of Procedure replacing the following motions: B10-0579/2026 (S&D) B10-0580/2026 (Verts/ALE) B10-0581/2026 (Renew) B10-0583/2026 (PPE) on Israeli settler attacks on churches in the West Bank and violations of freedom of religion (2026/3031(RSP)) Ingeborg Ter Laak, Michael Gahler, Isabel Wiseler-Lima, Željana Zovko, Sebastião Bugalho, Tomas Tobé, Reinhold Lopatka, Lukas Mandl, Jan Farský, Wouter Beke, Tomáš Zdechovský, Danuše Nerudová, Łukasz Kohut, Matej Tonin, Davor Ivo Stier, Luděk Niedermayer, Bogdan Andrzej Zdrojewski, Elżbieta Katarzyna Łukacijewska, Mirosława Nykiel, Michał Szczerba, Inese Vaidere on behalf of the PPE Group Evin Incir, Yannis Maniatis, Francisco Assis on behalf of the S&D Group Nathalie Loiseau, Karin Karlsbro, Ľubica Karvašová, Dan Barna, Hilde Vautmans, Veronika Cifrová Ostrihoňová, Engin Eroglu, Yvan Verougstraete, Lucia Yar, Helmut Brandstätter, Anna Stürgkh on behalf of the Renew Group Villy Søvndal on behalf of the Verts/ALE Group Nicolas Bay, Paolo Inselvini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0579-AM-005-005_EN.pdf
+
+---
+
+## AMENDMENTS 013-016 - JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026(013-016)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Wed, 16 Dec 2026 17:51:08 GMT
+
+AMENDMENTS 013-016 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules of Procedure replacing the following motions: B10-0579/2026 (S&D) B10-0580/2026 (Verts/ALE) B10-0581/2026 (Renew) B10-0583/2026 (PPE) on Israeli settler attacks on churches in the West Bank and violations of freedom of religion (2026/3031(RSP)) Ingeborg Ter Laak, Michael Gahler, Isabel Wiseler-Lima, Željana Zovko, Sebastião Bugalho, Tomas Tobé, Reinhold Lopatka, Lukas Mandl, Jan Farský, Wouter Beke, Tomáš Zdechovský, Danuše Nerudová, Łukasz Kohut, Matej Tonin, Davor Ivo Stier, Luděk Niedermayer, Bogdan Andrzej Zdrojewski, Elżbieta Katarzyna Łukacijewska, Mirosława Nykiel, Michał Szczerba, Inese Vaidere on behalf of the PPE Group Evin Incir, Yannis Maniatis, Francisco Assis on behalf of the S&D Group Nathalie Loiseau, Karin Karlsbro, Ľubica Karvašová, Dan Barna, Hilde Vautmans, Veronika Cifrová Ostrihoňová, Engin Eroglu, Yvan Verougstraete, Lucia Yar, Helmut Brandstätter, Anna Stürgkh on behalf of the Renew Group Villy Søvndal on behalf of the Verts/ALE Group Nicolas Bay, Paolo Inselvini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0579-AM-013-016_EN.pdf
+
+---
+
+## AMENDMENTS 001-004 - JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026(001-004)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Wed, 16 Dec 2026 17:46:04 GMT
+
+AMENDMENTS 001-004 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules of Procedure replacing the following motions: B10-0579/2026 (S&D) B10-0580/2026 (Verts/ALE) B10-0581/2026 (Renew) B10-0583/2026 (PPE) on Israeli settler attacks on churches in the West Bank and violations of freedom of religion (2026/3031(RSP)) Ingeborg Ter Laak, Michael Gahler, Isabel Wiseler-Lima, Željana Zovko, Sebastião Bugalho, Tomas Tobé, Reinhold Lopatka, Lukas Mandl, Jan Farský, Wouter Beke, Tomáš Zdechovský, Danuše Nerudová, Łukasz Kohut, Matej Tonin, Davor Ivo Stier, Luděk Niedermayer, Bogdan Andrzej Zdrojewski, Elżbieta Katarzyna Łukacijewska, Mirosława Nykiel, Michał Szczerba, Inese Vaidere on behalf of the PPE Group Evin Incir, Yannis Maniatis, Francisco Assis on behalf of the S&D Group Nathalie Loiseau, Karin Karlsbro, Ľubica Karvašová, Dan Barna, Hilde Vautmans, Veronika Cifrová Ostrihoňová, Engin Eroglu, Yvan Verougstraete, Lucia Yar, Helmut Brandstätter, Anna Stürgkh on behalf of the Renew Group Villy Søvndal on behalf of the Verts/ALE Group Nicolas Bay, Paolo Inselvini Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0579-AM-001-004_EN.pdf
+
+---
+
+## AMENDMENTS 003-004 - JOINT MOTION FOR A RESOLUTION on the continued restriction of women’s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 - RC-B10-0585/2026(003-004)
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Wed, 16 Dec 2026 17:26:13 GMT
+
+AMENDMENTS 003-004 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules of Procedure replacing the following motions: B10-0585/2026 (The Left) B10-0586/2026 (Verts/ALE) B10-0587/2026 (S&D) B10-0589/2026 (Renew) B10-0591/2026 (PPE) B10-0592/2026 (ECR) on the continued restriction of women’s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 (2026/3032(RSP)) Ingeborg Ter Laak, Ana Miguel Pedro, Michael Gahler, Isabel Wiseler-Lima, David McAllister, Željana Zovko, Danuše Nerudová, Sebastião Bugalho, Tomas Tobé, Loucas Fourlas, Rosa Estaràs Ferragut, Reinhold Lopatka, Lukas Mandl, Andrey Kovatchev, Jan Farský, Wouter Beke, Liudas Mažylis, Łukasz Kohut, Tomáš Zdechovský, Dirk Gotink, Matej Tonin, Davor Ivo Stier, Luděk Niedermayer, Bogdan Andrzej Zdrojewski, Elżbieta Katarzyna Łukacijewska, Kamila Gasiuk-Pihowicz, Mirosława Nykiel, Michał Szczerba, Inese Vaidere, Vangelis Meimarakis on behalf of the PPE Group Yannis Maniatis, Francisco Assis, Leire Pajín on behalf of the S&D Group Adam Bielan, Sebastian Tynkkynen, Małgorzata Gosiewska, Geadis Geadi, Rihards Kols, Aurelijus Veryga, Waldemar Tomaszewski, Nikola Bartůšek, Marlena Maląg, Joachim Stanisław Brudziński on behalf of the ECR Group Raquel García Hermida-Van Der Walle, Karin Karlsbro, Dainius Žalimas, Urmas Paet, Ľubica Karvašová, Oihane Agirregoitia Martínez, Ilhan Kyuchyuk, Benoit Cassart, João Cotrim De Figueiredo, Ana Vasconcelos, Dan Barna, Hilde Vautmans, Petras Auštrevičius, Veronika Cifrová Ostrihoňová, Engin Eroglu, Helmut Brandstätter, Anna Stürgkh, Svenja Hahn, Marie-Agnes Strack-Zimmermann, Jan-Christoph Oetjen, Lucia Yar on behalf of the Renew Group Hannah Neumann on behalf of the Verts/ALE Group Isabel Serra Sánchez on behalf of The Left Group Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0585-AM-003-004_EN.pdf
+
+---
 
 ## AMENDMENTS 005-005 - JOINT MOTION FOR A RESOLUTION on the continued restriction of women’s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 - RC-B10-0585/2026(005-005)
 
@@ -1490,114 +1622,6 @@ Source : © European Union, 2026 - EP
 
 ---
 
-## MOTION FOR A RESOLUTION The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi - B10-0575/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Tue, 15 Dec 2026 16:08:25 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0575_EN.html
-
----
-
-## MOTION FOR A RESOLUTION on the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi - B10-0574/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Tue, 15 Dec 2026 16:08:24 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0574_EN.html
-
----
-
-## MOTION FOR A RESOLUTION On the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi - B10-0573/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Tue, 15 Dec 2026 16:08:23 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0573_EN.html
-
----
-
-## MOTION FOR A RESOLUTION on the crackdown on press freedom and freedom of expression in Tunisia,  particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi - B10-0570/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Tue, 15 Dec 2026 16:07:48 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0570_EN.html
-
----
-
-## MOTION FOR A RESOLUTION The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi - B10-0572/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Tue, 15 Dec 2026 16:07:46 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0572_EN.html
-
----
-
-## MOTION FOR A RESOLUTION on crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi - B10-0571/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Tue, 15 Dec 2026 16:07:45 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0571_EN.html
-
----
-
-## MOTION FOR A RESOLUTION on the continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 - B10-0591/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Tue, 15 Dec 2026 16:07:26 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0591_EN.html
-
----
-
-## MOTION FOR A RESOLUTION The continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 - B10-0592/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Tue, 15 Dec 2026 16:07:25 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0592_EN.html
-
----
-
-## MOTION FOR A RESOLUTION on the continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 - B10-0587/2026
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Tue, 15 Dec 2026 16:06:53 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0587_EN.html
-
----
-
 ## Wachttijd bij arbeidsongeschiktheid verder opgelopen
 
 **Bron:** Rijksoverheid Nieuws
@@ -2260,30 +2284,6 @@ The European Environment Agency released its annual assessment of progress towa
 
 ---
 
-## Press release - Press briefing on next week’s plenary session
-
-**Bron:** Europees Parlement - Persberichten
-
-**Gepubliceerd:** Thu, 10 Dec 2026 14:03:01 GMT
-
-Spokespersons for Parliament and for the political groups will hold a briefing on the 14 – 17 December plenary session, on Friday at 11.00 in Parliament’s Anna Politkovskaya press room. Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261210IPR49319/
-
----
-
-## Press release - Deal to secure military mobility in the EU
-
-**Bron:** Europees Parlement - Persberichten
-
-**Gepubliceerd:** Thu, 10 Dec 2026 03:23:01 GMT
-
-MEPs and Council negotiators have agreed on plans to create a new system for the rapid transport of military troops, equipment, and assets across the EU to strengthen defence readiness. Committee on Security and Defence Committee on Transport and Tourism Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261204IPR49241/
-
----
-
 ## Minutes - Monday, 30 November 2026 - Tuesday, 1 December 2026 - PE798.722v01-00 - Committee on Agriculture and Rural Development
 
 **Bron:** Europees Parlement - AGRI
@@ -2692,6 +2692,56 @@ his study presents a systematic literature review of food waste and loss interve
 
 ---
 
+## Remarks by President António Costa at the press conference following the European Council meeting of 16 December 2026
+
+**Bron:** Raad van de EU - Persberichten
+
+During the press conference held after at the end of the European Council meeting of 16 December 2026, President António Costa presented the main results of the discussions on Ukraine and the progress review of the “One Europe, One Market” agenda.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/
+
+---
+
+## European Council conclusions, 16 December 2026
+
+**Bron:** Raad van de EU - Persberichten
+
+On 16 December, the European Council adopted conclusions on Ukraine, the Republic of Moldova and enlargement.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/european-council-conclusions-16-december-2026/
+
+---
+
+## Pablo Hernández de Cos appointed President of the European Central Bank
+
+**Bron:** Raad van de EU - Persberichten
+
+The European Council appointed Pablo Hernández de Cos as the next President of the ECB. Laurence Boone and Markus Brunnermeier were appointed members of the ECB’s executive board.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/
+
+---
+
+## EU priorities for 2027: competitiveness, resilience and affordability
+
+**Bron:** Raad van de EU - Persberichten
+
+The Presidents of the EU institutions signed a new Joint Declaration today on their shared legislative priorities: strengthening Europe's competitiveness, security, and social model by end of 2027.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/eu-priorities-for-2027-competitiveness-resilience-and-affordability/
+
+---
+
+## Joint press release following the EU-India Leaders' meeting
+
+**Bron:** Raad van de EU - Persberichten
+
+The President of the European Council, António Costa, the President of the European Commission, Ursula von der Leyen, and the Prime Minister of India, Narendra Modi, met in Brussels on 16 December 2026.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/
+
+---
+
 ## Press remarks by President António Costa ahead of the EU-India Leaders’ meeting
 
 **Bron:** Raad van de EU - Persberichten
@@ -2839,56 +2889,6 @@ In the sidelines of the G20 Summit of 14-15 December 2026 in Miami, the Presiden
 European Council President António Costa invited leaders to the meeting of 16 December 2026 in Brussels, during which they will discuss Ukraine and review progress of the “One Europe, One Market” agenda.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/
-
----
-
-## Cyber-attacks: Council lists three Iranian individuals and one entity over recent hacks against France and the EU
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council imposed restrictive measures on three individuals and one entity responsible for recent significant cyber-attacks carried out against France’s  food supply chain.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/
-
----
-
-## Human rights and democracy: Council endorses EU Action Plan for 2028-2034
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council endorsement of EU action plan on human rights and democracy for the years 2028-2034, stressing importance of protecting and respecting human rights and international law.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/human-rights-and-democracy-council-endorses-eu-action-plan-for-2028-2034/
-
----
-
-## Statement by the High Representative on behalf of the EU on Russia’s intensifying hybrid activity against the EU and its member states
-
-**Bron:** Raad van de EU - Persberichten
-
-Statement by the High Representative on behalf of the EU on Russia’s intensifying hybrid activity against the EU and its member states.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/
-
----
-
-## Russian hybrid threats: EU lists eight individuals and three entities over foreign information manipulation and interference (FIMI)
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council imposed restrictive measures on eight individuals and three entities responsible for Russian hybrid activities, including foreign information manipulation and interference.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/
-
----
-
-## Council establishes new sanctions regime to combat human trafficking, migrant smuggling, drug trafficking and other actions originating outside the EU that pose a security threat to the EU
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council established a new sanctions framework targeting individuals and entities involved in criminal actions originating outside the EU which pose a serious threat to the values and security of the EU and its member states.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/
 
 ---
 
