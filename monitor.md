@@ -1,6 +1,18 @@
 # Politieke monitor
 
-Laatste update: 2026-12-17T16:58:20.009839+00:00
+Laatste update: 2026-12-17T21:32:08.802435+00:00
+
+## Wetsvoorstel inkomens- en vermogensafhankelijke eigen bijdrage Wmo 2015 aangenomen
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Thu, 17 Dec 2026 21:25:00 GMT
+
+De Tweede Kamer heeft vandaag ingestemd met het voorstel voor een inkomens- en vermogensafhankelijke eigen bijdrage voor maatwerkvoorzieningen in de Wet maatschappelijke ondersteuning 2015 (Wmo 2015). Die vervangt het huidige abonnementstarief,...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/wetsvoorstel-inkomens-en-vermogensafhankelijke-eigen-bijdrage-wmo-2015-aangenomen
+
+---
 
 ## Fundación Sergio Urrego ontvangt Mensenrechtentulp 2026
 
@@ -1094,27 +1106,15 @@ Op 16 oktober 2026 is de Terugkeerverordening in werking getreden. Daarmee wordt
 
 ---
 
-## Commission adopts guidance to help EU countries monitor soil health
+## Briefing - 2027 Commission work programme - PE 797.090 - Committee on Legal Affairs - Committee on Civil Liberties, Justice and Home Affairs - Committee on Agriculture and Rural Development - Committee on Employment and Social Affairs - Committee on Culture and Education - Committee on Budgets - Committee on Foreign Affairs - Committee on Transport and Tourism - Committee on Budgetary Control - Committee on Development - Committee on Petitions - Committee on Constitutional Affairs - Committee on International Trade - Committee on the Internal Market and Consumer Protection - Committee on Public Health - Committee on Regional Development - Committee on Security and Defence - Committee on the Environment, Public Health and Food Safety - Committee on Industry, Research and Energy - Committee on Economic and Monetary Affairs - Committee on Women’s Rights and Gender Equality - Committee on Fisheries
 
-**Bron:** Europese Commissie
+**Bron:** Europees Parlement - AGRI
 
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+**Gepubliceerd:** Wed, 16 Dec 2026 23:00:00 GMT
 
-It aims to ensure soil health data are comparable across the EU while allowing Member States to account for their specific circumstances.
+On 4 November 2026, the European Commission adopted its 2027 work programme, setting out key initiatives across seven headline priorities: over a third target competitiveness and economic security, alongside defence, social policy, the environment and democracy. Regulatory simplification, implementation and enforcement remain central horizontal priorities, supported by the 2026 annual overview report and urgency around pending proposals, including the One Europe, One Market roadmap. Annex I lists 24 major new initiatives – far fewer than last year – to be prepared under the revised Better Regulation framework. Up to 17 are legislative, mostly revising or simplifying existing rules, including five simplification packages (banking, digital transformation, road transport, energy, housing). At least nine will be supported by impact assessments. Notably, evaluations are absent, with no annual evaluations and fitness checks listed in an annex. Source : © European Union, 2026 - EP
 
-**Originele publicatie:** https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en
-
----
-
-## Europol supports international operations against human trafficking
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Europol-supported operations have uncovered various cases of exploitation and identified victims. In June 2026, Operation Global Chain led to the identification of 2,070 potential victims and 1,024 arrests. The September 2026 action week focused on human trafficking for labour exploitation.
-
-**Originele publicatie:** https://home-affairs.ec.europa.eu/news/europol-supports-international-operations-against-human-trafficking-2026-12-17_en
+**Originele publicatie:** https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/797090/EPRS_BRI(2026)797090_EN.pdf
 
 ---
 
@@ -1139,6 +1139,42 @@ The EU and Ukraine have agreed to extend their current road transport agreement 
 On 15 December 2026, the European Commission held a Policy Dialogue in Zagreb on road transport decarbonisation and electrification in Croatia.
 
 **Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en
+
+---
+
+## Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.
+
+**Originele publicatie:** https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en
+
+---
+
+## Commission presents Council with landmark EU-Australia trade agreement
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).
+
+**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en
+
+---
+
+## DGT podcast – Episode 16: Creating trust through clear language and human connection
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Listen to episode 16 of the DGT podcast: Languages and Technology.
+
+**Originele publicatie:** https://translation.ec.europa.eu/news-and-events/news/dgt-podcast-episode-16-creating-trust-through-clear-language-and-human-connection-2026-12-17_en
 
 ---
 
@@ -1190,39 +1226,15 @@ The European Commission, in cooperation with the European Social Fund Agency (ES
 
 ---
 
-## Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments
+## Europol supports international operations against human trafficking
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.
+Europol-supported operations have uncovered various cases of exploitation and identified victims. In June 2026, Operation Global Chain led to the identification of 2,070 potential victims and 1,024 arrests. The September 2026 action week focused on human trafficking for labour exploitation.
 
-**Originele publicatie:** https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en
-
----
-
-## Commission presents Council with landmark EU-Australia trade agreement
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).
-
-**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en
-
----
-
-## DGT podcast – Episode 16: Creating trust through clear language and human connection
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Listen to episode 16 of the DGT podcast: Languages and Technology.
-
-**Originele publicatie:** https://translation.ec.europa.eu/news-and-events/news/dgt-podcast-episode-16-creating-trust-through-clear-language-and-human-connection-2026-12-17_en
+**Originele publicatie:** https://home-affairs.ec.europa.eu/news/europol-supports-international-operations-against-human-trafficking-2026-12-17_en
 
 ---
 
@@ -1316,9 +1328,45 @@ Alongside its proposal for the EU's 22nd sanctions package, the Commission adopt
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
+President of the European Commission Ursula von der Leyen and President of Ukraine Volodymyr Zelenskyy also signed a Memorandum of Understanding (MoU) on the EU-Ukraine Strategic Defence Industrial Partnership. Commission also disbursed €2.9 billion to Ukraine the same day.
+
+**Originele publicatie:** https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en
+
+---
+
+## Commission adopts guidance to help EU countries monitor soil health
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+It aims to ensure soil health data are comparable across the EU while allowing Member States to account for their specific circumstances.
+
+**Originele publicatie:** https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en
+
+---
+
+## Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
 Today, the European Commission has disbursed €2.9 billion to Ukraine to address financing needs and maintain the functioning of the country's public administration, as it continues to defend itself against Russia's war of aggression.
 
 **Originele publicatie:** https://enlargement.ec.europa.eu/news/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en
+
+---
+
+## EU adopts 22nd package of sanctions against Russia
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+The Commission welcomes the Council's adoption of the 22nd Russia sanctions package, that further restricts Russia's ability to fund its illegal war and to carry out attacks on Ukrainian civilians and civilian infrastructure.
+
+**Originele publicatie:** https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en
 
 ---
 
@@ -1451,114 +1499,6 @@ AMENDMENTS 005-005 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 13
 Question for written answer E-005066/2026 to the Commission Rule 144 Irmhild Boßdorf (ESN) Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005066_EN.html
-
----
-
-## Written question - Advancing the zero-tolerance ban on asbestos fibres in toys ahead of 2030 - E-005050/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 16 Dec 2026 17:18:12 GMT
-
-Question for written answer E-005050/2026 to the Commission Rule 144 Dirk Gotink (PPE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005050_EN.html
-
----
-
-## Written question - Extending the zero-tolerance ban on asbestos to all consumer products and mandating pre-import testing of sand from China - E-005051/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 16 Dec 2026 17:16:34 GMT
-
-Question for written answer E-005051/2026 to the Commission Rule 144 Dirk Gotink (PPE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005051_EN.html
-
----
-
-## Written question - Publication of roadmaps on the EU’s strategic partnerships on raw materials and notification to Parliament - E-005067/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 16 Dec 2026 17:15:49 GMT
-
-Question for written answer E-005067/2026 to the Commission Rule 144 Martin Schirdewan (The Left) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005067_EN.html
-
----
-
-## Written question - Support for breweries by the Enterprise Europe Network - E-005078/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 16 Dec 2026 17:15:49 GMT
-
-Question for written answer E-005078/2026 to the Commission Rule 144 Martin Sonneborn (NI) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005078_EN.html
-
----
-
-## Written question - Energy Efficiency Directive (EU) 2023/1791 reporting requirements - E-005059/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 16 Dec 2026 17:04:47 GMT
-
-Question for written answer E-005059/2026 to the Commission Rule 144 Ciaran Mullooly (Renew) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005059_EN.html
-
----
-
-## Written question - EU KIDS ACT placing restrictions on adults - E-005128/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 16 Dec 2026 17:04:44 GMT
-
-Question for written answer E-005128/2026 to the Commission Rule 144 Sibylle Berg (NI) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005128_EN.html
-
----
-
-## Written question - EU emergency support and early warning systems for the Azores after severe weather on São Miguel - E-005052/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 16 Dec 2026 17:04:28 GMT
-
-Question for written answer E-005052/2026 to the Commission Rule 144 Catarina Martins (The Left) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005052_EN.html
-
----
-
-## Written question - Participation of Member States and gender representation at the July LIBE briefings - E-005071/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 16 Dec 2026 17:04:26 GMT
-
-Question for written answer E-005071/2026 to the Commission Rule 144 Cynthia Ní Mhurchú (Renew) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005071_EN.html
-
----
-
-## Written question - Bovine Tuberculosis eradication strategies - E-005060/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 16 Dec 2026 17:04:25 GMT
-
-Question for written answer E-005060/2026 to the Commission Rule 144 Ciaran Mullooly (Renew) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005060_EN.html
 
 ---
 
@@ -1802,18 +1742,6 @@ Minister Letschert trekt de voorlopige erkenning van Ongehoord Nederland (ON!) p
 
 ---
 
-## Verdeelbesluiten genomen voor tweede cyclus Spreidingswet
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Wed, 16 Dec 2026 12:00:00 GMT
-
-De minister van Asiel en Migratie, Bart van den Brink, heeft vandaag de nieuwe verdeelbesluiten vastgesteld en bekendgemaakt. Gemeenten weten nu welke opgave zij toebedeeld hebben gekregen voor de opvang van asielzoekers in het kader van de...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/verdeelbesluiten-genomen-voor-tweede-cyclus-spreidingswet
-
----
-
 ## Press release - More trade with Indonesia, less dependence on China
 
 **Bron:** Europees Parlement - Persberichten
@@ -1898,30 +1826,6 @@ Wednesday 16 December 2026 Source : © European Union, 2026 - EP
 
 ---
 
-## H-Gaza: Safeguarding research capacity and reconnecting Gaza's scientific community
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-EU-funded H-Gaza safeguards Gaza's research capacity, reconnects Palestinian researchers and strengthens opportunities for international scientific cooperation.
-
-**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/h-gaza-safeguarding-research-capacity-and-reconnecting-gazas-scientific-community-2026-12-16_en
-
----
-
-## Commission welcomes agreement on modernising EU rules on weights and dimensions of heavy-duty vehicles
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-The European Commission welcomes the political agreement reached by the European Parliament and the Council of the EU on revising EU rules governing the weights and dimensions of heavy-duty vehicles.
-
-**Originele publicatie:** https://transport.ec.europa.eu/news-events/news/commission-welcomes-agreement-modernising-eu-rules-weights-and-dimensions-heavy-duty-vehicles-2026-12-16_en
-
----
-
 ## December infringements package: key decisions on energy
 
 **Bron:** Europese Commissie
@@ -1982,51 +1886,51 @@ The European Commission has adopted a new General Block Exemption Regulation (GB
 
 ---
 
-## Commission publishes new study on cybersecurity of the gas, oil and hydrogen sectors
+## EU-trained detection dogs support demining in Ukraine
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
 
-The Commission has released the results of a new study on the cybersecurity vulnerabilities in the gas, oil and hydrogen sectors.
+Through a Commission project, 50 dogs have been trained to help find mines and unexploded ordnance left by Russia's war of aggression in Ukraine. Since 2022, the EU has committed more than EUR 500 million to demining, with another 15 million announced to strengthen Ukraine's own capacity to demine.
 
-**Originele publicatie:** https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en
+**Originele publicatie:** https://home-affairs.ec.europa.eu/news/eu-trained-detection-dogs-support-demining-ukraine-2026-12-16_en
 
 ---
 
-## Ship recycling: Updated list includes first facilities located in non-OECD country
+## EU and India sign new Partnership Platform for Climate Support
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
 
-For the first time, the updated European List includes two installations in India.
+Today, Commissioner for Climate, Net Zero and Clean Growth Wopke Hoekstra and India’s Minister of Commerce and Industry Piyush Goyal signed a Memorandum of Understanding to establish a new EU-India Partnership Platform for Climate Support.
 
-**Originele publicatie:** https://environment.ec.europa.eu/news/new-ship-recycling-list-includes-first-non-oecd-facilities-2026-12-16_en
+**Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/eu-and-india-sign-new-partnership-platform-climate-support-2026-12-16_en
 
 ---
 
-## EU and India sign landmark Free Trade Agreement
+## Revised 2027 EU ETS2 auction calendars published
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
 
-Today, the EU and India signed their historic free trade agreement (FTA) at the EU-India leaders' meeting in Brussels, marking a major step forward for one of the EU's most important strategic partnerships.
+Today, the European Energy Exchange (EEX) published the revised 2027 EU ETS2 auction calendars.
 
-**Originele publicatie:** https://policy.trade.ec.europa.eu/news/eu-and-india-sign-landmark-free-trade-agreement-2026-12-16_en
+**Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/revised-2027-eu-ets2-auction-calendars-published-2026-12-16_en
 
 ---
 
-## President von der Leyen and Commissioner Kos to visit Serbia following explosion in Barič
+## Commission presents fairer and simpler VAT rules for travel agents and passenger transport*
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
 
-Tomorrow, President Ursula von der Leyen will travel to Serbia to express solidarity and discuss recovery needs with those affected by the tragic explosion in Barič, their families and the people of Serbia. She will be accompanied by Commissioner for Enlargement Marta Kos.
+Today, the Commission proposes a reform of the EU VAT rules for travel agents and passenger transport services. The reform modernises these rules to be fit for the digitalised economy, increased global competition and growing cross-border passenger mobility.
 
-**Originele publicatie:** https://enlargement.ec.europa.eu/news/president-von-der-leyen-and-commissioner-kos-visit-serbia-following-explosion-baric-2026-12-16_en
+**Originele publicatie:** https://transport.ec.europa.eu/news-events/news/commission-presents-fairer-and-simpler-vat-rules-travel-agents-and-passenger-transport-2026-12-16_en
 
 ---
 
@@ -2459,18 +2363,6 @@ Opinion on the conclusion of the Comprehensive Economic Partnership Agreement be
 Length of video : 150' Disclaimer : The interpretation of debates serves to facilitate communication and does not constitute an authentic record of proceedings. Only the original speech or the revised written translation is authentic. Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://multimedia.europarl.europa.eu/en/committees_20261104-0900-COMMITTEE-AGRI_vd
-
----
-
-## Minutes - Monday, 5 October 2026 - PE796.364v02-00 - Committee on Agriculture and Rural Development
-
-**Bron:** Europees Parlement - AGRI
-
-**Gepubliceerd:** Wed, 28 Oct 2026 14:45:26 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/AGRI-PV-2026-10-05-1_EN.pdf
 
 ---
 
