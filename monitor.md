@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-16T23:36:24.939606+00:00
+Laatste update: 2026-12-17T03:34:32.466009+00:00
 
 ## AMENDMENTS 020-021 - JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026(020-021)/REV1
 
@@ -2812,16 +2812,6 @@ European Council President, António Costa, delivered his remarks at the Session
 
 ---
 
-## Media advisory - EU-India Leaders' meeting and European Council meeting of 16 December 2026
-
-**Bron:** Raad van de EU - Persberichten
-
-Approximate timing and press opportunities.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/media-advisory-eu-india-leaders-meeting-and-european-council-meeting-of-16-december-2026/
-
----
-
 ## Council reaffirms importance of EU’s maritime security strategy
 
 **Bron:** Raad van de EU - Persberichten
@@ -2889,6 +2879,16 @@ In the sidelines of the G20 Summit of 14-15 December 2026 in Miami, the Presiden
 European Council President António Costa invited leaders to the meeting of 16 December 2026 in Brussels, during which they will discuss Ukraine and review progress of the “One Europe, One Market” agenda.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/
+
+---
+
+## Cyber-attacks: Council lists three Iranian individuals and one entity over recent hacks against France and the EU
+
+**Bron:** Raad van de EU - Persberichten
+
+The Council imposed restrictive measures on three individuals and one entity responsible for recent significant cyber-attacks carried out against France’s  food supply chain.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/
 
 ---
 
