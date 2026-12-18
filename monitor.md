@@ -1,6 +1,90 @@
 # Politieke monitor
 
-Laatste update: 2026-12-18T19:20:29.881379+00:00
+Laatste update: 2026-12-18T23:10:58.153244+00:00
+
+## Answer to a written question - Energy security, electricity prices and the role of the European Union Agency for the Cooperation of Energy Regulators in Romania - E-003535/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 21:03:03 GMT
+
+See question(s) : E-003535/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003535-ASW_EN.pdf
+
+---
+
+## Answer to a written question - IACS 2026: Risk of delays in agricultural payments due to malfunctions in the Greek system for submitting applications - E-004408/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 21:03:02 GMT
+
+See question(s) : E-004408/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004408-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Recognition of ‘catastrophic circumstances’ under the EU Organic Regulation - P-004789/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 21:03:01 GMT
+
+See question(s) : P-004789/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004789-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Addressing inequalities in access to healthcare in rural and regional communities such as Cape Clear in the West of Ireland - E-004189/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 20:43:01 GMT
+
+See question(s) : E-004189/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004189-ASW_EN.pdf
+
+---
+
+## Answer to a written question - A stronger focus on obesity in European guidelines on cardiovascular prevention - E-004207/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 20:43:01 GMT
+
+See question(s) : E-004207/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004207-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Data centres in Greece and the strain on the country's power grid - E-004379/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 20:33:02 GMT
+
+See question(s) : E-004379/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004379-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Protecting patients from medical procedures performed by clinics lacking the required license - P-003629/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 20:33:01 GMT
+
+See question(s) : P-003629/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-003629-ASW_EN.pdf
+
+---
 
 ## Answer to a written question - Compatibility of Catalan regulations on tourist accommodation with proposed Regulation 2026/0268 (COD) (Affordable Housing Act) - E-003805/2026(ASW)
 
@@ -758,30 +842,6 @@ See question(s) : E-003804/2026 Source : © European Union, 2026 - EP
 
 ---
 
-## Sharing knowledge and innovation: the European Commission conference explores AI in customs education
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-On 10 December 2026, DG TAXUD- the Directorate General for Taxation and Customs Union- held its 3rd online conference organised by the Project Group on the EU Customs Certificate of Recognition.
-
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en
-
----
-
-## CBAM: A conversation on the carbon price deduction
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-The European Commission has released the fifth in a series of online information sessions on the implementation of the EU’s Carbon Border Adjustment Mechanism (CBAM).
-
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en
-
----
-
 ## EDF: Results of the two calls for proposals addressing hypersonic threats
 
 **Bron:** Europese Commissie
@@ -815,6 +875,30 @@ The deadline for contributions is 14 January 2027.
 The European Commission published today a new implementing act updating the distribution of steel tariff quotas to the EU's trading partners defined in an implementing act adopted in June 2026.
 
 **Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-updates-eu-steel-tariff-quota-distribution-2026-12-18_en
+
+---
+
+## Sharing knowledge and innovation: the European Commission conference explores AI in customs education
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+On 10 December 2026, DG TAXUD- the Directorate General for Taxation and Customs Union- held its 3rd online conference organised by the Project Group on the EU Customs Certificate of Recognition.
+
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en
+
+---
+
+## CBAM: A conversation on the carbon price deduction
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+The European Commission has released the fifth in a series of online information sessions on the implementation of the EU’s Carbon Border Adjustment Mechanism (CBAM).
+
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en
 
 ---
 
@@ -854,15 +938,15 @@ When a devastating explosion ripped through Conakry’s main fuel depot in Decem
 
 ---
 
-## Sharing good practices, shaping better apprenticeships: Highlights from the 11th EAfA–ETF Seminar in Brussels
+## CBAM Operator’s Emissions Report template is now available
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
 
-On 9–10 December, the European Alliance for Apprenticeships (EAfA) and European Training Foundation (ETF) held the 11th joint seminar for Partner Countries in Brussels, bringing together 34 countries to share how they deliver quality apprenticeships.
+On 18 December 2026, the European Commission published the CBAM Operator’s Emissions Report template.
 
-**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/sharing-good-practices-shaping-better-apprenticeships-highlights-11th-eafa-etf-seminar-brussels-2026-12-18_en
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en
 
 ---
 
@@ -875,18 +959,6 @@ On 9–10 December, the European Alliance for Apprenticeships (EAfA) and Europea
 European Commission, Member States and Eastern Partnership countries discussed R&I cooperation, researchers’ mobility, AI in science and research security.
 
 **Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/8th-eastern-partnership-informal-working-group-meeting-research-and-innovation-meeting-slovenia-2026-12-18_en
-
----
-
-## CBAM Operator’s Emissions Report template is now available
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-On 18 December 2026, the European Commission published the CBAM Operator’s Emissions Report template.
-
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en
 
 ---
 
@@ -950,18 +1022,6 @@ The European Commission has approved, under the EU Merger Regulation, the propos
 
 ---
 
-## EU steps up climate cooperation with India with €500 million support package
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-The EU is stepping up its partnership with India to accelerate its clean transition through a €500 million climate and industrial decarbonisation measure. Learn more about where the funding will go to.
-
-**Originele publicatie:** https://international-partnerships.ec.europa.eu/news-and-events/news/eu-steps-climate-cooperation-india-eur500-million-support-package-2026-12-18_en
-
----
-
 ## EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers
 
 **Bron:** Europese Commissie
@@ -971,6 +1031,30 @@ The EU is stepping up its partnership with India to accelerate its clean transit
 The European Union and the United Kingdom have reached an agreement securing fishing opportunities for the EU fleet of around 337,248 tonnes, with an estimated value of more than €1.55 billion based on EU wholesale prices.
 
 **Originele publicatie:** https://oceans-and-fisheries.ec.europa.eu/news/eu-and-united-kingdom-agree-2027-fishing-opportunities-worth-more-eur155-billion-eu-fishers-2026-12-18_en
+
+---
+
+## Sharing good practices, shaping better apprenticeships: highlights from the 11th EAfA–ETF Seminar in Brussels
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+On 9–10 December, the European Alliance for Apprenticeships (EAfA) and European Training Foundation (ETF) held the 11th joint seminar for Partner Countries in Brussels, bringing together 34 countries to share how they deliver quality apprenticeships.
+
+**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/sharing-good-practices-shaping-better-apprenticeships-highlights-11th-eafa-etf-seminar-brussels-2026-12-18_en
+
+---
+
+## EU steps up climate cooperation with India with €500 million support package
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+The EU is stepping up its partnership with India to accelerate its clean transition through a €500 million climate and industrial decarbonisation measure. Learn more about where the funding will go to.
+
+**Originele publicatie:** https://international-partnerships.ec.europa.eu/news-and-events/news/eu-steps-climate-cooperation-india-eur500-million-support-package-2026-12-18_en
 
 ---
 
@@ -1010,30 +1094,6 @@ AMENDMENTS 012-012 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 13
 
 ---
 
-## Answer to a written question - Exclusion of farmers in the Azores and Madeira from extraordinary State aid in 2023 and possible remedies - P-004668/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 15:53:23 GMT
-
-See question(s) : P-004668/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004668-ASW_EN.pdf
-
----
-
-## Answer to a written question - Safeguarding independent journalism, media pluralism and fair remuneration in the age of AI - E-004050/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 15:53:19 GMT
-
-See question(s) : E-004050/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004050-ASW_EN.pdf
-
----
-
 ## Written question - Weekly newspaper ‘Nius’ dropped following public and party-political pressure - P-005120/2026
 
 **Bron:** Europees Parlement - Schriftelijke vragen
@@ -1046,18 +1106,6 @@ Priority question for written answer P-005120/2026/rev.1 to the Commission Rule 
 
 ---
 
-## Answer to a written question - The state of media and press freedom - P-004388/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 15:53:01 GMT
-
-See question(s) : P-004388/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004388-ASW_EN.pdf
-
----
-
 ## Startups en scale-ups kunnen werknemers fiscaal voordeliger belonen met aandelenopties
 
 **Bron:** Rijksoverheid Nieuws
@@ -1067,18 +1115,6 @@ See question(s) : P-004388/2026 Source : © European Union, 2026 - EP
 Vanaf 1 januari 2027 voert Nederland een nieuwe fiscale regeling in voor medewerkersparticipatie via aandelenopties, specifiek gericht op start-ups en scale-ups. Met deze regeling wil het kabinet innovatieve ondernemingen ondersteunen bij het...
 
 **Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/startups-en-scale-ups-kunnen-werknemers-fiscaal-voordeliger-belonen-met-aandelenopties
-
----
-
-## Answer to a written question - Common security and defence policy mission to Lebanon - E-003673/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 15:23:42 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003673-ASW_EN.pdf
 
 ---
 
@@ -1514,30 +1550,6 @@ On 4 November 2026, the European Commission adopted its 2027 work programme, set
 
 ---
 
-## Sustainability certification for renewables: Commission launches call for feedback on revision of rules
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-The European Commission has published a call for feedback on draft rules updating the sustainability certification of renewable fuels.
-
-**Originele publicatie:** https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en
-
----
-
-## In Zagreb, EU and Croatian stakeholders discuss how to speed up road transport electrification
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-On 15 December 2026, the European Commission held a Policy Dialogue in Zagreb on road transport decarbonisation and electrification in Croatia.
-
-**Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en
-
----
-
 ## EU and Ukraine extend road transport agreement until March 2029
 
 **Bron:** Europese Commissie
@@ -1547,6 +1559,42 @@ On 15 December 2026, the European Commission held a Policy Dialogue in Zagreb on
 The EU and Ukraine have agreed to extend their current road transport agreement by two years, until 31 March 2029.
 
 **Originele publicatie:** https://transport.ec.europa.eu/news-events/news/eu-and-ukraine-extend-road-transport-agreement-until-march-2029-2026-12-17_en
+
+---
+
+## Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.
+
+**Originele publicatie:** https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en
+
+---
+
+## Commission presents Council with landmark EU-Australia trade agreement
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).
+
+**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en
+
+---
+
+## DGT podcast – Episode 16: Creating trust through clear language and human connection
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Listen to episode 16 of the DGT podcast: Languages and Technology.
+
+**Originele publicatie:** https://translation.ec.europa.eu/news-and-events/news/dgt-podcast-episode-16-creating-trust-through-clear-language-and-human-connection-2026-12-17_en
 
 ---
 
@@ -1598,63 +1646,51 @@ The European Commission, in cooperation with the European Social Fund Agency (ES
 
 ---
 
-## Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments
+## Europol supports international operations against human trafficking
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.
+Europol-supported operations have uncovered various cases of exploitation and identified victims. In June 2026, Operation Global Chain led to the identification of 2,070 potential victims and 1,024 arrests. The September 2026 action week focused on human trafficking for labour exploitation.
 
-**Originele publicatie:** https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en
+**Originele publicatie:** https://home-affairs.ec.europa.eu/news/europol-supports-international-operations-against-human-trafficking-2026-12-17_en
 
 ---
 
-## Commission presents Council with landmark EU-Australia trade agreement
+## New cross-border exchanges will support clean energy innovation policy across Europe
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).
+How can governments decide which clean energy technologies to support, help bring them to market and assess whether their policies are effective? Experts will explore these questions through the newly launched exercise.
 
-**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en
+**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/new-cross-border-exchanges-will-support-clean-energy-innovation-policy-across-europe-2026-12-17_en
 
 ---
 
-## Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership
+## Portugal sets out to strengthen its Research and Technology Infrastructures
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-President of the European Commission Ursula von der Leyen and President of Ukraine Volodymyr Zelenskyy also signed a Memorandum of Understanding (MoU) on the EU-Ukraine Strategic Defence Industrial Partnership. Commission also disbursed €2.9 billion to Ukraine the same day.
+The new PSF Country exercise will explore how Portugal can connect its diverse infrastructure landscape to help the translation of research results into products and processes.
 
-**Originele publicatie:** https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en
+**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/portugal-sets-out-strengthen-its-research-and-technology-infrastructures-2026-12-17_en
 
 ---
 
-## Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership
+## EU–Ukraine Export and Defence Cooperation Knowledge Hub
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-Today, the European Commission has disbursed €2.9 billion to Ukraine to address financing needs and maintain the functioning of the country's public administration, as it continues to defend itself against Russia's war of aggression.
+Following the signature of the EU–Ukraine Defence Industrial Partnership on 17/12, the European Commission has launched the “Export and Defence Industrial Cooperation Knowledge Hub.”
 
-**Originele publicatie:** https://enlargement.ec.europa.eu/news/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en
-
----
-
-## EU adopts 22nd package of sanctions against Russia
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-The Commission welcomes the Council's adoption of the 22nd Russia sanctions package, that further restricts Russia's ability to fund its illegal war and to carry out attacks on Ukrainian civilians and civilian infrastructure.
-
-**Originele publicatie:** https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en
+**Originele publicatie:** https://defence-industry-space.ec.europa.eu/eu-ukraine-export-and-defence-cooperation-knowledge-hub-2026-12-17_en
 
 ---
 
