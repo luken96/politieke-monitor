@@ -1,6 +1,534 @@
 # Politieke monitor
 
-Laatste update: 2026-12-18T07:23:02.653180+00:00
+Laatste update: 2026-12-18T14:27:36.537535+00:00
+
+## Nederland wil duidelijkere maatregelen en versterking van toezicht op platforms en hostingbedrijven
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 13:17:00 GMT
+
+Hostingbedrijven en online platforms moeten meer doen om te voorkomen dat hun diensten worden misbruikt. Nederland wil daarom duidelijkere regels en versterking van het toezicht. Ook wil Nederland dat onderzoekers meer inzicht krijgen in wat er op...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/nederland-wil-duidelijkere-maatregelen-en-versterking-van-toezicht-op-platforms-en-hostingbedrijven
+
+---
+
+## Debates - Thursday, 17 December 2026 - Strasbourg - Revised edition
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Fri, 18 Dec 2026 13:13:01 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/CRE-10-2026-12-17_EN.html
+
+---
+
+## Overheden en publieke dienstverleners gaan deals sluiten om digitalisering te versnellen
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners hebben besloten om samen tot deals te komen waarmee zij digitalisering binnen de overheid versnellen. De eerste 3 digitale deals richten zich op een soevereine...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/overheden-en-publieke-dienstverleners-gaan-deals-sluiten-om-digitalisering-te-versnellen
+
+---
+
+## Benoeming raadsleden Nederlandse Sportraad
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+Anke Nizet en Jacco Vonhof worden raadsleden van de Nederlandse Sportraad. De ministerraad heeft ingestemd met deze voordracht. De benoemingen gaan in op 1 januari 2027 voor een periode van 4 jaar.
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoeming-raadsleden-nederlandse-sportraad
+
+---
+
+## Benoeming hoofdofficier van het Landelijk Parket
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+J.A.C. (Jeroen) van Berkel wordt benoemd tot hoofdofficier van justitie van het Landelijk Parket. De ministerraad heeft op voorstel van minister Van Weel van Justitie en Veiligheid ingestemd met de benoeming van mr. Van Berkel. De benoeming gaat...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoeming-hoofdofficier-van-het-landelijk-parket
+
+---
+
+## Kabinet aan de slag met Moluks erkenningstraject
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+Het kabinet gaat op een gepaste wijze erkenning geven aan datgene dat de Molukse gemeenschappen in Nederland is overkomen. De ministerraad heeft daarmee ingestemd op voorstel van minister Sterk van Langdurige Zorg, Jeugd en Sport.
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-aan-de-slag-met-moluks-erkenningstraject
+
+---
+
+## Benoemingen bij Gemeenschappelijk Hof van Justitie
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De rijksministerraad heeft op voorstel van staatssecretaris Van Bruggen van Justitie en Veiligheid ingestemd met enkele voordrachten voor benoeming bij het Gemeenschappelijk Hof van Justitie. Het betreft de benoeming van 3 plaatsvervangende leden...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoemingen-bij-gemeenschappelijk-hof-van-justitie
+
+---
+
+## Kabinet zet stap richting 1 landelijke organisatie tegen discriminatie
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De ministerraad heeft op voorstel van minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties ingestemd met het wetsvoorstel Preventie van en bijstand bij discriminatie. Met dit wetsvoorstel komt er straks 1 landelijke organisatie voor de...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-zet-stap-richting-1-landelijke-organisatie-tegen-discriminatie
+
+---
+
+## Gerichter arbeidsmigratiebeleid: vakkrachten aantrekken, aangescherpte regels voor kennismigratie
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+Het kabinet start een pilot voor de werving van vakkrachten van buiten de Europese Unie. De pilot is bedoeld voor specifieke tekorten in cruciale sectoren, zoals technisch personeel voor de energietransitie. De pilot duurt naar verwachting 3 jaar....
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/gerichter-arbeidsmigratiebeleid-vakkrachten-aantrekken-aangescherpte-regels-voor-kennismigratie
+
+---
+
+## Kabinet geeft richting aan betere regionale samenwerking
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+Het kabinet wil scherpere keuzes maken over regionale samenwerking en een fundamenteel gesprek starten over de toekomst van de regio in het openbaar bestuur. Minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties heeft hiervoor een ‘Visie...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-geeft-richting-aan-betere-regionale-samenwerking
+
+---
+
+## Kabinet zet in op toekomstperspectief Groningen en Noord-Drenthe
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De ministerraad heeft op voorstel van minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties het eerste Uitvoeringsprogramma Rijk voor Groningen en Noord-Drenthe (2026–2030) vastgesteld. In dit programma staan de maatregelen en de...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-zet-in-op-toekomstperspectief-groningen-en-noord-drenthe
+
+---
+
+## Ambassadeursbenoemingen
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De ministerraad heeft op voorstel van minister Berendsen van Buitenlandse Zaken ingestemd met 16 ambassadeursbenoemingen. Deze zijn pas definitief als de gastlanden hun goedkeuring hebben verleend. De benoemingen gaan vanaf deze zomer in.
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/ambassadeursbenoemingen
+
+---
+
+## REPORT on the proposal for a regulation of the European Parliament and of the Council establishing the conditions for the implementation of the Union support to the Common Fisheries Policy, to the European Ocean Pact and of the Union’s maritime and aquaculture policy as part of the National and Regional Partnership Fund set out in Regulation (EU) [NRP Fund] for the period from 2028 to 2034 - A10-0354/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:33:12 GMT
+
+REPORT on the proposal for a regulation of the European Parliament and of the Council establishing the conditions for the implementation of the Union support to the Common Fisheries Policy, to the European Ocean Pact and of the Union’s maritime and aquaculture policy as part of the National and Regional Partnership Fund set out in Regulation (EU) [NRP Fund] for the period from 2028 to 2034 Committee on Fisheries Niclas Herbst Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/A-10-2026-0354_EN.html
+
+---
+
+## Answer to a written question - Transfers from Ceuta and reception guarantees under the Pact on Migration and Asylum - E-004411/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 11:56:56 GMT
+
+See question(s) : E-004411/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004411-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Blocking the online sale of items stolen during the riots of 17 October 2026 in France - E-004391/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 11:56:38 GMT
+
+See question(s) : E-004391/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004391-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Scope of the judicial cooperation between Eurojust and the Iraqi National Centre for International Judicial Cooperation - E-003441/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 11:45:57 GMT
+
+See question(s) : E-003441/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003441-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Invoking safeguard clause in response to the uptick in imports of small citrus fruits from South Africa - E-004481/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 11:45:57 GMT
+
+See question(s) : E-004481/2026 , E-004558/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004481-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Canada’s participation in the future EU Atlantic Maritime and Macro-regional Strategy - E-004501/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 11:45:49 GMT
+
+See question(s) : E-004501/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004501-ASW_EN.pdf
+
+---
+
+## Agenda - The Week Ahead 21 - 27 December 2026
+
+**Bron:** Europees Parlement - Agenda's en nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 11:33:03 GMT
+
+Delegations on 21 – 23 December 2026; Holiday recess Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/news/en/agenda/weekly-agenda/2026-52
+
+---
+
+## Wet rechtsvermoeden gaat vanaf 1 januari in
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 11:30:00 GMT
+
+Zzp'ers die € 39 of minder bruto per uur verdienen, kunnen vanaf 1 januari 2027 makkelijker een arbeidsovereenkomst claimen. Er komt daarvoor een ‘rechtsvermoeden’. Dit moet zzp'ers met een lager uurtarief beter beschermen, maar het betekent niet...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/wet-rechtsvermoeden-gaat-vanaf-1-januari-in
+
+---
+
+## Written question - EU diplomatic efforts to secure the release of political prisoners and end repression in Belarus - E-005085/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 11:26:04 GMT
+
+Question for written answer E-005085/2026/rev.1 to the Vice-President of the Commission / High Representative of the Union for Foreign Affairs and Security Policy Rule 144 Reinhold Lopatka (PPE), Michał Kobosko (Renew), Tomas Tobé (PPE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005085_EN.html
+
+---
+
+## Minutes - Thursday, 17 December 2026 - Strasbourg - Final edition
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Fri, 18 Dec 2026 11:01:43 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17_EN.html
+
+---
+
+## Answer to a written question - ‘Forever chemicals’ from wind turbines are poisoning Europe - E-004206/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:46:59 GMT
+
+See question(s) : E-004206/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004206-ASW_EN.pdf
+
+---
+
+## Written question - EU counterterrorism cooperation with non-EU countries and repression of civil society - E-004873/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:46:57 GMT
+
+Question for written answer E-004873/2026/rev.1 to the Commission Rule 144 Rima Hassan (The Left), Majdouline Sbai (Verts/ALE), Leila Chaibi (The Left), Damien Carême (The Left), Emma Fourreau (The Left), Mounir Satouri (Verts/ALE), Marc Botenga (The Left), Pernando Barrena Arza (The Left), Lynn Boylan (The Left), Manon Aubry (The Left), Ilaria Salis (The Left), Hana Jalloul Muro (S&D), Mélissa Camara (Verts/ALE), Marie Toussaint (Verts/ALE), Saskia Bricmont (Verts/ALE), Tilly Metz (Verts/ALE), Leoluca Orlando (Verts/ALE), David Cormand (Verts/ALE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004873_EN.html
+
+---
+
+## Answer to a written question - Health-care professionals practising under qualifications gained abroad and patient safety guarantees - E-004646/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:46:57 GMT
+
+See question(s) : E-004646/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004646-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Fulfilment of Spanish Government’s commitments to implement EU funds earmarked for Spanish high-speed rail services - E-004435/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:46:18 GMT
+
+See question(s) : E-004435/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004435-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Media resilience programme - E-004120/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:46:05 GMT
+
+See question(s) : E-004120/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004120-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Impact of new EU customs duties on affordable books and cultural goods in Ireland - E-004187/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:46:04 GMT
+
+See question(s) : E-004187/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004187-ASW_EN.pdf
+
+---
+
+## MOTION FOR A RESOLUTION on lowering costs and regulatory burdens for household appliance manufacturing in the EU - B10-0546/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:45:28 GMT
+
+MOTION FOR A RESOLUTION pursuant to Rule 149 of the Rules of Procedure on lowering costs and regulatory burdens for household appliance manufacturing in the EU Piotr Müller Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0546_EN.html
+
+---
+
+## Written question - Access of organisations linked to political Islam to EU funding and public benefits - E-005077/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:45:10 GMT
+
+Question for written answer E-005077/2026/rev.1 to the Commission Rule 144 Anna Maria Cisint (PfE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005077_EN.html
+
+---
+
+## MOTION FOR A RESOLUTION on the compatibility of a planned return hub in Rwanda with Regulation (EU) 2026/2280 - B10-0514/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:45:00 GMT
+
+MOTION FOR A RESOLUTION pursuant to Rule 149 of the Rules of Procedure on the compatibility of a planned return hub in Rwanda with Regulation (EU) 2026/2280 Damien Carême Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0514_EN.html
+
+---
+
+## MOTION FOR A RESOLUTION ‘Moratorium and consultation with local communities on the installation of data centres in Europe’ - B10-0512/2026
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:44:25 GMT
+
+MOTION FOR A RESOLUTION pursuant to Rule 149 of the Rules of Procedure ‘Moratorium and consultation with local communities on the installation of data centres in Europe’ Anthony Smith Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0512_EN.html
+
+---
+
+## Written question - Socio-economic implications of the Tobacco Products Directive (TPD) revision for European tobacco-growing regions - P-005203/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:18:11 GMT
+
+Priority question for written answer P-005203/2026 to the Commission Rule 144 Ilia Lazarov (PPE), Ilhan Kyuchyuk (Renew), Stanislav Stoyanov (ESN) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-005203_EN.html
+
+---
+
+## Indiening Beeld van de Uitvoering 2026 – informatie voor gemeenten
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:16:00 GMT
+
+Het college van B&W moet voor 1 maart 2027 het Beeld van de Uitvoering (BvdU) over 2026 bij het ministerie van Sociale Zaken en Werkgelegenheid (SZW) indienen. Het gaat hierbij om financiële informatie over de Participatiewet (inclusief...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/indiening-beeld-van-de-uitvoering-2026-informatie-voor-gemeenten
+
+---
+
+## Minutes - Thursday, 17 December 2026 - Strasbourg - Results of votes - Final edition
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:14:03 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-VOT_EN.pdf
+
+---
+
+## Minutes - Thursday, 17 December 2026 - Strasbourg - Roll-call votes - Final edition
+
+**Bron:** Europees Parlement - Plenaire vergadering
+
+**Gepubliceerd:** Fri, 18 Dec 2026 10:11:48 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_EN.pdf
+
+---
+
+## Answer to a written question - Asylum fraud through the Turkish justice system - E-004509/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 09:50:05 GMT
+
+See question(s) : E-004509/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004509-ASW_EN.pdf
+
+---
+
+## Answer to a written question - EU support for the Lebanese army and the risk of supporting Hezbollah - E-003906/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 09:49:13 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003906-ASW_EN.pdf
+
+---
+
+## Answer to a written question - The Indus Waters Treaty and its implications for regional stability - E-004700/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 09:49:03 GMT
+
+Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004700-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Commissioner Magnus Brunner praises EU, Spain and Morocco for their work relating to the migration crisis in Ceuta - E-003843/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 08:53:07 GMT
+
+See question(s) : E-003843/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003843-ASW_EN.pdf
+
+---
+
+## Written question - Cotton and preliminary discussions on an EU-Bangladesh trade agreement - E-005185/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 08:33:39 GMT
+
+Question for written answer E-005185/2026 to the Commission Rule 144 Yannis Maniatis (S&D) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005185_EN.html
+
+---
+
+## Written question - Impact of food waste in Greece on high cost of living - E-005183/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 08:23:16 GMT
+
+Question for written answer E-005183/2026 to the Commission Rule 144 Emmanouil Fragkos (ECR) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005183_EN.html
+
+---
+
+## Written question - Waste water treatment in Miltown Malbay and Spanish Point, County Clare, Ireland - P-005222/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 08:23:03 GMT
+
+Priority question for written answer P-005222/2026 to the Commission Rule 144 Michael McNamara (Renew) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-005222_EN.html
+
+---
+
+## Wtta: internetconsultatie uitlenen vanwege opleiding en handreiking tba
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 07:47:00 GMT
+
+Een bedrijf dat werknemers uitleent vanwege de opleiding van een werknemer kan in sommige gevallen een uitzondering krijgen op de Wet toelating terbeschikkingstelling van arbeidskrachten (Wtta). Hierdoor hoeven zij niet te voldoen aan de...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/wtta-internetconsultatie-uitlenen-vanwege-opleiding-en-handreiking-tba
+
+---
 
 ## Answer to a written question - Agricultural crisis in Calabria: rising costs, below-cost prices, competition from imports and protecting farm income - E-004401/2026(ASW)
 
@@ -50,13 +578,145 @@ See question(s) : E-003804/2026 Source : © European Union, 2026 - EP
 
 ---
 
+## EDF: Results of the two calls for proposals addressing hypersonic threats
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+On 17 December 2026, the European Commission announced the results of the two calls for proposals addressing hypersonic threats under the 2026 European Defence Fund (EDF) Work Programme.
+
+**Originele publicatie:** https://defence-industry-space.ec.europa.eu/edf-results-two-calls-proposals-addressing-hypersonic-threats-2026-12-18_en
+
+---
+
+## Commission seeks evidence on certain single-use packaging restrictions that apply from 2030 onwards
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+The deadline for contributions is 14 January 2027.
+
+**Originele publicatie:** https://environment.ec.europa.eu/news/eu-seeks-evidence-2030-single-use-packaging-restrictions-2026-12-18_en
+
+---
+
+## Commission updates EU steel tariff quota distribution
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+The European Commission published today a new implementing act updating the distribution of steel tariff quotas to the EU's trading partners defined in an implementing act adopted in June 2026.
+
+**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-updates-eu-steel-tariff-quota-distribution-2026-12-18_en
+
+---
+
+## Sharing knowledge and innovation: the European Commission conference explores AI in customs education
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+On 10 December 2026, DG TAXUD- the Directorate General for Taxation and Customs Union- held its 3rd online conference organised by the Project Group on the EU Customs Certificate of Recognition.
+
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en
+
+---
+
+## CBAM: A conversation on the carbon price deduction
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+The European Commission has released the fifth in a series of online information sessions on the implementation of the EU’s Carbon Border Adjustment Mechanism (CBAM).
+
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en
+
+---
+
+## Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+The additional funding will provide immediate support to the Bundibugyo Ebola outbreak response and will strengthen international coordination on the development of medical countermeasures needed to detect future disease outbreaks.
+
+**Originele publicatie:** https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-2026-12-18_en
+
+---
+
+## Commission seeks feedback for ReFuelEU Aviation targeted revision
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+The European Commission has launched a call for evidence to gather input from stakeholders on the upcoming targeted revision and simplification of the ReFuelEU Aviation Regulation.
+
+**Originele publicatie:** https://transport.ec.europa.eu/news-events/news/commission-seeks-feedback-refueleu-aviation-targeted-revision-2026-12-18_en
+
+---
+
+## From crisis to recovery: rebuilding lives in Guinea
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+When a devastating explosion ripped through Conakry’s main fuel depot in December 2023, thousands of people saw their lives and livelihoods disrupted, while growing social and economic pressures threatened community cohesion.
+
+**Originele publicatie:** https://fpi.ec.europa.eu/news-and-events/news/crisis-recovery-rebuilding-lives-guinea-2026-12-18_en
+
+---
+
+## CBAM Operator’s Emissions Report template is now available
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+On 18 December 2026, the European Commission published the CBAM Operator’s Emissions Report template.
+
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en
+
+---
+
+## Sharing good practices, shaping better apprenticeships: Highlights from the 11th EAfA–ETF Seminar in Brussels
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+On 9–10 December, the European Alliance for Apprenticeships (EAfA) and European Training Foundation (ETF) held the 11th joint seminar for Partner Countries in Brussels, bringing together 34 countries to share how they deliver quality apprenticeships.
+
+**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/sharing-good-practices-shaping-better-apprenticeships-highlights-11th-eafa-etf-seminar-brussels-2026-12-18_en
+
+---
+
+## 8th Eastern Partnership Informal Working Group Meeting on Research and Innovation meeting in Slovenia
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+European Commission, Member States and Eastern Partnership countries discussed R&I cooperation, researchers’ mobility, AI in science and research security.
+
+**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/8th-eastern-partnership-informal-working-group-meeting-research-and-innovation-meeting-slovenia-2026-12-18_en
+
+---
+
 ## Wetsvoorstel inkomens- en vermogensafhankelijke eigen bijdrage Wmo 2015 aangenomen
 
 **Bron:** Rijksoverheid Nieuws
 
 **Gepubliceerd:** Thu, 17 Dec 2026 21:25:00 GMT
 
-De Tweede Kamer heeft vandaag ingestemd met het voorstel voor een inkomens- en vermogensafhankelijke eigen bijdrage voor maatwerkvoorzieningen in de Wet maatschappelijke ondersteuning 2015 (Wmo 2015). Die vervangt het huidige abonnementstarief,...
+De Tweede Kamer heeft vandaag ingestemd met het voorstel voor een inkomens- en vermogensafhankelijke eigen bijdrage voor maatwerkvoorzieningen in de Wet maatschappelijke ondersteuning 2015 (Wmo 2015). Die vervangt het huidige abonnementstarief,...
 
 **Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/wetsvoorstel-inkomens-en-vermogensafhankelijke-eigen-bijdrage-wmo-2015-aangenomen
 
@@ -68,7 +728,7 @@ De Tweede Kamer heeft vandaag ingestemd met het voorstel voor een inkomens- en v
 
 **Gepubliceerd:** Thu, 17 Dec 2026 16:30:00 GMT
 
-De Mensenrechtentulp is dit jaar toegekend aan Fundación Sergio Urrego uit Colombia. Minister Sjoerdsma van Buitenlandse Handel en Ontwikkelingssamenwerking reikte de prijs op 17 december uit in het Vredespaleis.
+De Mensenrechtentulp is dit jaar toegekend aan Fundación Sergio Urrego uit Colombia. Minister Sjoerdsma van Buitenlandse Handel en Ontwikkelingssamenwerking reikte de prijs op 17 december 2026 uit in het Vredespaleis.
 
 **Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/mensenrechtentulp-2026
 
@@ -446,18 +1106,6 @@ European Parliament resolution of 17 December 2026 on Israeli settler attacks on
 
 ---
 
-## Kabinet: leraren moeten blijven leren voor goed onderwijs
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 17 Dec 2026 13:00:00 GMT
-
-Leraren zorgen elke dag dat leerlingen goed leren lezen, schrijven en rekenen, hoe ze met AI en sociale media omgaan, en nog veel meer. Dat vraagt veel van leraren en hun collega’s. Wat leerlingen nodig hebben om mee te kunnen doen in de...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/kabinet-leraren-moeten-blijven-leren-voor-goed-onderwijs
-
----
-
 ## Press release - Human rights violations in Tunisia, the West Bank and Afghanistan
 
 **Bron:** Europees Parlement - Persberichten
@@ -470,30 +1118,6 @@ On Thursday, Parliament adopted three resolutions on the human rights situations
 
 ---
 
-## Answer to a written question - Implementation of the Colonna Report recommendations by UNRWA - E-004153/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 12:53:31 GMT
-
-See question(s) : E-004153/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004153-ASW_EN.pdf
-
----
-
-## Handelingskader: bewoners recreatiewoningen ‘van dak naar dak’
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 17 Dec 2026 12:48:00 GMT
-
-Mensen die permanent wonen in een recreatiewoning mogen nooit zomaar op straat komen te staan. In schrijnende situaties gaan mensen van ‘dak naar dak’. Gemeenten ondersteunen bewoners in zo’n geval bij het zoeken naar een passende oplossing....
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/handelingskader-bewoners-recreatiewoningen-van-dak-naar-dak
-
----
-
 ## AMENDMENTS 020-021 - JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026(020-021)/REV1
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -503,78 +1127,6 @@ Mensen die permanent wonen in een recreatiewoning mogen nooit zomaar op straat k
 AMENDMENTS 020-021 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules of Procedure replacing the following motions: B10-0579/2026 (S&D) B10-0580/2026 (Verts/ALE) B10-0581/2026 (Renew) B10-0583/2026 (PPE) on Israeli settler attacks on churches in the West Bank and violations of freedom of religion (2026/3031(RSP)) Ingeborg Ter Laak, Michael Gahler, Isabel Wiseler-Lima, Željana Zovko, Sebastião Bugalho, Tomas Tobé, Reinhold Lopatka, Lukas Mandl, Jan Farský, Wouter Beke, Tomáš Zdechovský, Danuše Nerudová, Łukasz Kohut, Matej Tonin, Davor Ivo Stier, Luděk Niedermayer, Bogdan Andrzej Zdrojewski, Elżbieta Katarzyna Łukacijewska, Mirosława Nykiel, Michał Szczerba, Inese Vaidere on behalf of the PPE Group Evin Incir, Yannis Maniatis, Francisco Assis on behalf of the S&D Group Nathalie Loiseau, Karin Karlsbro, Ľubica Karvašová, Dan Barna, Hilde Vautmans, Veronika Cifrová Ostrihoňová, Engin Eroglu, Yvan Verougstraete, Lucia Yar, Helmut Brandstätter, Anna Stürgkh on behalf of the Renew Group Villy Søvndal on behalf of the Verts/ALE Group Nicolas Bay, Paolo Inselvini Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0579-AM-020-021_EN.pdf
-
----
-
-## Answer to a written question - Protecting Christian communities and places of worship in Jordan in the light of the terrorist attack in Hmoud - E-004368/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 11:53:57 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004368-ASW_EN.pdf
-
----
-
-## Answer to a written question - EU support for free internet connectivity in Iran - E-004496/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 11:53:54 GMT
-
-See question(s) : E-004496/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004496-ASW_EN.pdf
-
----
-
-## Answer to a written question - The war in Sudan and the role of the United Arab Emirates in illicit gold trafficking - E-004778/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 11:53:54 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004778-ASW_EN.pdf
-
----
-
-## Answer to a written question - Democratic Republic of the Congo: recognition of the ‘genocost’ - E-004339/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 11:53:51 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004339-ASW_EN.pdf
-
----
-
-## Answer to a written question - Fresh murders of Orthodox Christians in Ethiopia despite EU assurances - E-004609/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 11:53:47 GMT
-
-See question(s) : E-004609/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004609-ASW_EN.pdf
-
----
-
-## Answer to a written question - Coastal erosion in Tuscany: EU financing and 2026 masterplan for the coast - P-004508/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 11:53:44 GMT
-
-See question(s) : P-004508/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004508-ASW_EN.pdf
 
 ---
 
@@ -611,18 +1163,6 @@ Parliament approved a new digital trade agreement with South Korea on Thursday, 
 On Thursday, plenary decided to start talks with member states on proposed ‘made in Europe’ rules to support European companies producing, investing, and competing in the EU. Committee on the Internal Market and Consumer Protection Committee on International Trade Committee on Industry, Research and Energy Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430/
-
----
-
-## Kabinet faciliteert extra inzet politie in Ter Apel
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 17 Dec 2026 11:00:00 GMT
-
-Het kabinet geeft invulling aan de ambitie uit het coalitieakkoord om extra politiecapaciteit te organiseren voor gemeenten met een aanmeldcentrum. Minister Bart van den Brink van Asiel en Migratie zal deze capaciteit structureel faciliteren via...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/kabinet-faciliteert-extra-inzet-politie-in-ter-apel
 
 ---
 
@@ -686,42 +1226,6 @@ Question for written answer E-005109/2026 to the Commission Rule 144 Mathilde An
 
 ---
 
-## Answer to a written question - Economic impact of the ban on the export of plastic waste to non-OECD countries - E-004419/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 10:28:57 GMT
-
-See question(s) : E-004419/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004419-ASW_EN.pdf
-
----
-
-## Answer to a written question - Pilot fatigue and the enforcement of EU rules to protect passengers and crew - P-004738/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 10:28:56 GMT
-
-See question(s) : P-004738/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004738-ASW_EN.pdf
-
----
-
-## Answer to a written question - Alleged EU competence in the field of housing - E-003675/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 10:28:55 GMT
-
-See question(s) : E-003675/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003675-ASW_EN.pdf
-
----
-
 ## Written question - Red tape involved in Digital Waste Shipment System and lack of protection against carbon leakage for businesses - E-005095/2026
 
 **Bron:** Europees Parlement - Schriftelijke vragen
@@ -743,30 +1247,6 @@ Question for written answer E-005095/2026 to the Commission Rule 144 Lukas Mandl
 Priority question for written answer P-005274/2026 to the Commission Rule 144 Branko Grims (PfE) Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-005274_EN.html
-
----
-
-## Staatsbezoek Vietnam
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 17 Dec 2026 10:15:00 GMT
-
-Zijne Majesteit de Koning en Hare Majesteit Koningin Máxima brengen op uitnodiging van president Tô Lâm een staatsbezoek aan de Socialistische Republiek Vietnam. Het bezoek vindt plaats van dinsdag 6 april tot en met vrijdag 9 april 2027.
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/staatsbezoek-vietnam
-
----
-
-## Answer to a written question - EU-India agreement on Greece – expected benefits and risks - E-004610/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 09:56:23 GMT
-
-See question(s) : E-004610/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004610-ASW_EN.pdf
 
 ---
 
@@ -818,18 +1298,6 @@ Question for written answer E-005062/2026 to the Commission Rule 144 Claire Fita
 
 ---
 
-## Sekse voortaan niet meer op Nederlandse identiteitskaart
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 17 Dec 2026 09:38:00 GMT
-
-Tussen 2030 en 2032 wordt in Nederland een nieuwe generatie identiteitskaarten geïntroduceerd. Op deze kaarten wordt het geslacht niet meer vermeld. ⁠⁠ ⁠ ⁠ ⁠ ⁠⁠ ⁠ ⁠⁠ ⁠ ⁠ ⁠ ⁠⁠ ⁠ ⁠ ⁠ ⁠ ⁠ ⁠ Staatssecretaris Eric van der Burg (Binnenlandse Zaken)...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/sekse-voortaan-niet-meer-op-nederlandse-identiteitskaart
-
----
-
 ## Written question - Completeness, accuracy and timeliness of the Commission’s answers to written questions - P-004995/2026
 
 **Bron:** Europees Parlement - Schriftelijke vragen
@@ -878,66 +1346,6 @@ Question for written answer E-005137/2026 to the Commission Rule 144 Charlie Wei
 
 ---
 
-## Written question - Granting of Serbian citizenship to Ramzan Kadyrov’s son under a false identity and risks of EU sanctions circumvention - E-005064/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 09:23:22 GMT
-
-Question for written answer E-005064/2026 to the Commission Rule 144 Pina Picierno (Renew), Elisabetta Gualmini (Renew), Petras Auštrevičius (Renew), Karin Karlsbro (Renew), Sebastian Tynkkynen (ECR), Mariusz Kamiński (ECR), Rihards Kols (ECR) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005064_EN.html
-
----
-
-## Written question - Nord Stream: Notifications and authorisations under Article 5af of Regulation (EU) No 833/2014 - E-005140/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 09:23:17 GMT
-
-Question for written answer E-005140/2026 to the Commission Rule 144 Siegbert Frank Droese (ESN) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005140_EN.html
-
----
-
-## Written question - Nord Stream: Authorisation of inspection and repair under Article 5af(3)(e) of Regulation (EU) No 833/2014 - E-005138/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 09:14:06 GMT
-
-Question for written answer E-005138/2026 to the Commission Rule 144 Siegbert Frank Droese (ESN) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005138_EN.html
-
----
-
-## Written question - EU ETS2 – Auction launch and regulatory certainty - P-005176/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 09:13:55 GMT
-
-Priority question for written answer P-005176/2026 to the Commission Rule 144 Letizia Moratti (PPE), Fulvio Martusciello (PPE), Marco Falcone (PPE), Caterina Chinnici (PPE), Giusi Princi (PPE), Massimiliano Salini (PPE), Salvatore De Meo (PPE), Flavio Tosi (PPE), Dolors Montserrat (PPE), Maravillas Abadía Jover (PPE), Isabel Benjumea Benjumea (PPE), Pilar del Castillo Vera (PPE), Raúl de la Hoz Quintano (PPE), Rosa Estaràs Ferragut (PPE), Borja Giménez Larraz (PPE), Esteban González Pons (PPE), Esther Herranz García (PPE), Antonio López-Istúriz White (PPE), Gabriel Mato (PPE), Francisco José Millán Mon (PPE), Fernando Navarrete Rojas (PPE), Elena Nevado del Campo (PPE), Nicolás Pascual de la Parte (PPE), Susana Solís Pérez (PPE), Adrián Vázquez Lázara (PPE), Javier Zarzalejos (PPE), Juan Ignacio Zoido Álvarez (PPE), François-Xavier Bellamy (PPE), Céline Imart (PPE), Nadine Morano (PPE), Bartosz Arłukowicz (PPE), Krzysztof Brejza (PPE), Borys Budka (PPE), Andrzej Buła (PPE), Kamila Gasiuk-Pihowicz (PPE), Hanna Gronkiewicz-Waltz (PPE), Andrzej Halicki (PPE), Krzysztof Hetman (PPE), Adam Jarubas (PPE), Dariusz Joński (PPE), Elżbieta Katarzyna Łukacijewska (PPE), Jagna Marczułajtis-Walczak (PPE), Jacek Protas (PPE), Bartłomiej Sienkiewicz (PPE), Michał Wawrykiewicz (PPE), Bogdan Andrzej Zdrojewski (PPE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-005176_EN.html
-
----
-
-## Voorlopig akkoord bereikt: partijen in de ouderenzorg investeren samen in zorgzame gemeenschappen
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 17 Dec 2026 09:00:00 GMT
-
-De Rijksoverheid, gemeenten en organisaties die betrokken zijn bij de zorg en ondersteuning van ouderen zijn tot nieuwe afspraken gekomen in een voorlopig Aanvullend Hoofdlijnenakkoord Ouderenzorg. Dit aanvullend akkoord is bedoeld om de afspraken...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/voorlopig-akkoord-bereikt-partijen-in-de-ouderenzorg-investeren-samen-in-zorgzame-gemeenschappen
-
----
-
 ## Press release - Regional funds post-2028: MEPs want funding in housing, urban and rural areas
 
 **Bron:** Europees Parlement - Persberichten
@@ -950,18 +1358,6 @@ The Regional Development Committee adopted its position on the EU’s future reg
 
 ---
 
-## Written question - Ukrainian attack on Russian naval units near the Libyan coast and risk of an extension of the conflict in the Mediterranean - E-005011/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 08:43:28 GMT
-
-Question for written answer E-005011/2026/rev.1 to the Vice-President of the Commission / High Representative of the Union for Foreign Affairs and Security Policy Rule 144 Paolo Borchia (PfE), Susanna Ceccardi (PfE), Anna Maria Cisint (PfE), Aldo Patriciello (PfE), Silvia Sardone (PfE), Raffaele Stancanelli (PfE), Isabella Tovaglieri (PfE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005011_EN.html
-
----
-
 ## Agenda - Thursday, 17 December 2026 - Strasbourg
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -971,18 +1367,6 @@ Question for written answer E-005011/2026/rev.1 to the Vice-President of the Com
 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/OJQ-10-2026-12-17_EN.html
-
----
-
-## Answer to a written question - Potential withdrawal of EU funding for Saxony-Anhalt and political interference in democratic election results - E-003682/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 08:26:01 GMT
-
-See question(s) : E-003682/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003682-ASW_EN.pdf
 
 ---
 
@@ -1022,90 +1406,6 @@ Source : © European Union, 2026 - EP
 
 ---
 
-## Written question - Better coordination of works along European transport corridors - E-005036/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 08:03:01 GMT
-
-Question for written answer E-005036/2026/rev.1 to the Commission Rule 144 Sophia Kircher (PPE) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005036_EN.html
-
----
-
-## Ministerie van LVVN gaat risico op stalbranden verkleinen met verplichte elektrakeuring en brandveiligheidswijzer
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 17 Dec 2026 08:00:00 GMT
-
-De impact van stalbranden op mens en dier is zeer groot. In 2025 waren er 41 stalbranden, waarbij ruim 60.000 dieren overleden zijn. Daarom komt het ministerie van LVVN met regelgeving om de brandveiligheid op veehouderijen te verbeteren. Het gaat...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/ministerie-van-lvvn-gaat-risico-op-stalbranden-verkleinen-met-verplichte-elektrakeuring-en-brandveiligheidswijzer
-
----
-
-## Nieuwe wetten Justitie en Veiligheid per 1 januari 2027
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 17 Dec 2026 08:00:00 GMT
-
-Met ingang van 1 januari 2027 worden meerdere wetten van kracht die het werkgebied van Justitie en Veiligheid raken. Wat er precies verandert, staat hieronder.
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/nieuwe-wetten-justitie-en-veiligheid-per-1-januari-2027
-
----
-
-## Answer to a written question - Baltic Sea fishing quotas for 2027 – a threat to Polish fishermen - E-003764/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 07:53:14 GMT
-
-See question(s) : E-003764/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003764-ASW_EN.pdf
-
----
-
-## Answer to a written question - Improving road safety by making ABS a requirement for all new motorcycles placed on the EU market - E-003669/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 07:53:13 GMT
-
-See question(s) : E-003669/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003669-ASW_EN.pdf
-
----
-
-## Answer to a written question - ‘Associate membership’ for Ukraine - E-002304/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 07:53:11 GMT
-
-See question(s) : E-002304/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-002304-ASW_EN.pdf
-
----
-
-## Answer to a written question - Israel’s violent, arbitrary and illegal detention of activists for solidarity with the Palestinian people, including several Portuguese citizens - P-001792/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 07:53:07 GMT
-
-See question(s) : P-001792/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-001792-ASW_EN.pdf
-
----
-
 ## Press release - EP TODAY
 
 **Bron:** Europees Parlement - Persberichten
@@ -1115,18 +1415,6 @@ See question(s) : P-001792/2026 Source : © European Union, 2026 - EP
 Thursday 17 December 2026 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261210IPR49324/
-
----
-
-## Minister Van den Brink past Nederlandse wetgeving aan voor meer terugkeer
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 17 Dec 2026 06:00:00 GMT
-
-Op 16 oktober 2026 is de Terugkeerverordening in werking getreden. Daarmee wordt de terugkeer van bijvoorbeeld afgewezen asielzoekers sneller, effectiever en doeltreffender. De Terugkeerverordening breidt de terugkeermogelijkheden uit en biedt de...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/minister-van-den-brink-past-nederlandse-wetgeving-aan-voor-meer-terugkeer
 
 ---
 
@@ -1142,126 +1430,6 @@ On 4 November 2026, the European Commission adopted its 2027 work programme, set
 
 ---
 
-## Commission adopts guidance to help EU countries monitor soil health
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-It aims to ensure soil health data are comparable across the EU while allowing Member States to account for their specific circumstances.
-
-**Originele publicatie:** https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en
-
----
-
-## Europol supports international operations against human trafficking
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Europol-supported operations have uncovered various cases of exploitation and identified victims. In June 2026, Operation Global Chain led to the identification of 2,070 potential victims and 1,024 arrests. The September 2026 action week focused on human trafficking for labour exploitation.
-
-**Originele publicatie:** https://home-affairs.ec.europa.eu/news/europol-supports-international-operations-against-human-trafficking-2026-12-17_en
-
----
-
-## DGT podcast – Episode 16: Creating trust through clear language and human connection
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Listen to episode 16 of the DGT podcast: Languages and Technology.
-
-**Originele publicatie:** https://translation.ec.europa.eu/news-and-events/news/dgt-podcast-episode-16-creating-trust-through-clear-language-and-human-connection-2026-12-17_en
-
----
-
-## New cross-border exchanges will support clean energy innovation policy across Europe
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-How can governments decide which clean energy technologies to support, help bring them to market and assess whether their policies are effective? Experts will explore these questions through the newly launched exercise.
-
-**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/new-cross-border-exchanges-will-support-clean-energy-innovation-policy-across-europe-2026-12-17_en
-
----
-
-## Portugal sets out to strengthen its Research and Technology Infrastructures
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-The new PSF Country exercise will explore how Portugal can connect its diverse infrastructure landscape to help the translation of research results into products and processes.
-
-**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/portugal-sets-out-strengthen-its-research-and-technology-infrastructures-2026-12-17_en
-
----
-
-## EU–Ukraine Export and Defence Cooperation Knowledge Hub
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Following the signature of the EU–Ukraine Defence Industrial Partnership on 17/12, the European Commission has launched the “Export and Defence Industrial Cooperation Knowledge Hub.”
-
-**Originele publicatie:** https://defence-industry-space.ec.europa.eu/eu-ukraine-export-and-defence-cooperation-knowledge-hub-2026-12-17_en
-
----
-
-## Sustainability certification for renewables: Commission launches call for feedback on revision of rules
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-The European Commission has published a call for feedback on draft rules updating the sustainability certification of renewable fuels.
-
-**Originele publicatie:** https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en
-
----
-
-## Slovakia receives first €347,5 million payment under SAFE defence instrument
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Slovakia received its first payment of € 347,5 million under the Security Action for Europe (SAFE) defence instrument, representing 15% of its total allocation of €2.3 billion.
-
-**Originele publicatie:** https://defence-industry-space.ec.europa.eu/slovakia-receives-first-eur3475-million-payment-under-safe-defence-instrument-2026-12-17_en
-
----
-
-## Commission announces tentative allocation of remaining €12.7 billion under SAFE
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Commission adopted the tentative allocation under the second call for the Security Action for Europe (SAFE) instrument.
-
-**Originele publicatie:** https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en
-
----
-
-## Commission adopted guidelines implementing the visa ban on combatants in Russia's war of aggression against Ukraine
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Alongside its proposal for the EU's 22nd sanctions package, the Commission adopted revised guidelines to support the implementation of the visa ban on current and former combatants. With these guidelines and supporting documents, Member States will have the tools necessary to apply the ban.
-
-**Originele publicatie:** https://home-affairs.ec.europa.eu/news/commission-adopted-guidelines-implementing-visa-ban-combatants-russias-war-aggression-against-2026-12-17_en
-
----
-
 ## EU and Ukraine extend road transport agreement until March 2029
 
 **Bron:** Europese Commissie
@@ -1274,15 +1442,39 @@ The EU and Ukraine have agreed to extend their current road transport agreement 
 
 ---
 
-## In Zagreb, EU and Croatian stakeholders discuss how to speed up road transport electrification
+## Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-On 15 December 2026, the European Commission held a Policy Dialogue in Zagreb on road transport decarbonisation and electrification in Croatia.
+Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.
 
-**Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en
+**Originele publicatie:** https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en
+
+---
+
+## Commission presents Council with landmark EU-Australia trade agreement
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).
+
+**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en
+
+---
+
+## DGT podcast – Episode 16: Creating trust through clear language and human connection
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Listen to episode 16 of the DGT podcast: Languages and Technology.
+
+**Originele publicatie:** https://translation.ec.europa.eu/news-and-events/news/dgt-podcast-episode-16-creating-trust-through-clear-language-and-human-connection-2026-12-17_en
 
 ---
 
@@ -1334,27 +1526,87 @@ The European Commission, in cooperation with the European Social Fund Agency (ES
 
 ---
 
-## Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments
+## Europol supports international operations against human trafficking
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.
+Europol-supported operations have uncovered various cases of exploitation and identified victims. In June 2026, Operation Global Chain led to the identification of 2,070 potential victims and 1,024 arrests. The September 2026 action week focused on human trafficking for labour exploitation.
 
-**Originele publicatie:** https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en
+**Originele publicatie:** https://home-affairs.ec.europa.eu/news/europol-supports-international-operations-against-human-trafficking-2026-12-17_en
 
 ---
 
-## Commission presents Council with landmark EU-Australia trade agreement
+## New cross-border exchanges will support clean energy innovation policy across Europe
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).
+How can governments decide which clean energy technologies to support, help bring them to market and assess whether their policies are effective? Experts will explore these questions through the newly launched exercise.
 
-**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en
+**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/new-cross-border-exchanges-will-support-clean-energy-innovation-policy-across-europe-2026-12-17_en
+
+---
+
+## Portugal sets out to strengthen its Research and Technology Infrastructures
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+The new PSF Country exercise will explore how Portugal can connect its diverse infrastructure landscape to help the translation of research results into products and processes.
+
+**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/portugal-sets-out-strengthen-its-research-and-technology-infrastructures-2026-12-17_en
+
+---
+
+## EU–Ukraine Export and Defence Cooperation Knowledge Hub
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Following the signature of the EU–Ukraine Defence Industrial Partnership on 17/12, the European Commission has launched the “Export and Defence Industrial Cooperation Knowledge Hub.”
+
+**Originele publicatie:** https://defence-industry-space.ec.europa.eu/eu-ukraine-export-and-defence-cooperation-knowledge-hub-2026-12-17_en
+
+---
+
+## Slovakia receives first €347,5 million payment under SAFE defence instrument
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Slovakia received its first payment of € 347,5 million under the Security Action for Europe (SAFE) defence instrument, representing 15% of its total allocation of €2.3 billion.
+
+**Originele publicatie:** https://defence-industry-space.ec.europa.eu/slovakia-receives-first-eur3475-million-payment-under-safe-defence-instrument-2026-12-17_en
+
+---
+
+## Commission announces tentative allocation of remaining €12.7 billion under SAFE
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Commission adopted the tentative allocation under the second call for the Security Action for Europe (SAFE) instrument.
+
+**Originele publicatie:** https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en
+
+---
+
+## Commission adopted guidelines implementing the visa ban on combatants in Russia's war of aggression against Ukraine
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Alongside its proposal for the EU's 22nd sanctions package, the Commission adopted revised guidelines to support the implementation of the visa ban on current and former combatants. With these guidelines and supporting documents, Member States will have the tools necessary to apply the ban.
+
+**Originele publicatie:** https://home-affairs.ec.europa.eu/news/commission-adopted-guidelines-implementing-visa-ban-combatants-russias-war-aggression-against-2026-12-17_en
 
 ---
 
@@ -1370,27 +1622,39 @@ President of the European Commission Ursula von der Leyen and President of Ukrai
 
 ---
 
-## Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership
+## Commission adopts guidance to help EU countries monitor soil health
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-Today, the European Commission has disbursed €2.9 billion to Ukraine to address financing needs and maintain the functioning of the country's public administration, as it continues to defend itself against Russia's war of aggression.
+It aims to ensure soil health data are comparable across the EU while allowing Member States to account for their specific circumstances.
 
-**Originele publicatie:** https://enlargement.ec.europa.eu/news/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en
+**Originele publicatie:** https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en
 
 ---
 
-## EU adopts 22nd package of sanctions against Russia
+## In Zagreb, EU and Croatian stakeholders discuss how to speed up road transport electrification
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-The Commission welcomes the Council's adoption of the 22nd Russia sanctions package, that further restricts Russia's ability to fund its illegal war and to carry out attacks on Ukrainian civilians and civilian infrastructure.
+On 15 December 2026, the European Commission held a Policy Dialogue in Zagreb on road transport decarbonisation and electrification in Croatia.
 
-**Originele publicatie:** https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en
+**Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en
+
+---
+
+## Sustainability certification for renewables: Commission launches call for feedback on revision of rules
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+The European Commission has published a call for feedback on draft rules updating the sustainability certification of renewable fuels.
+
+**Originele publicatie:** https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en
 
 ---
 
@@ -1514,18 +1778,6 @@ AMENDMENTS 005-005 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 13
 
 ---
 
-## Written question - EU funding for Forbidden Colours and the report ‘The Hate Review’ – epidemic-related terminology used against named women’s rights defenders - E-005066/2026
-
-**Bron:** Europees Parlement - Schriftelijke vragen
-
-**Gepubliceerd:** Wed, 16 Dec 2026 17:18:14 GMT
-
-Question for written answer E-005066/2026 to the Commission Rule 144 Irmhild Boßdorf (ESN) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005066_EN.html
-
----
-
 ## AMENDMENTS 001-002 - JOINT MOTION FOR A RESOLUTION on the continued restriction of women’s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 - RC-B10-0585/2026(001-002)
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -1571,42 +1823,6 @@ JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules o
 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 136(4) of the Rules of Procedure replacing the following motions: B10-0585/2026 (The Left) B10-0586/2026 (Verts/ALE) B10-0587/2026 (S&D) B10-0589/2026 (Renew) B10-0591/2026 (PPE) B10-0592/2026 (ECR) on the continued restriction of women’s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 (2026/3032(RSP)) Ingeborg Ter Laak, Ana Miguel Pedro, Michael Gahler, Isabel Wiseler-Lima, David McAllister, Željana Zovko, Danuše Nerudová, Sebastião Bugalho, Tomas Tobé, Loucas Fourlas, Rosa Estaràs Ferragut, Reinhold Lopatka, Lukas Mandl, Andrey Kovatchev, Jan Farský, Wouter Beke, Liudas Mažylis, Łukasz Kohut, Tomáš Zdechovský, Dirk Gotink, Matej Tonin, Davor Ivo Stier, Luděk Niedermayer, Bogdan Andrzej Zdrojewski, Elżbieta Katarzyna Łukacijewska, Kamila Gasiuk-Pihowicz, Mirosława Nykiel, Michał Szczerba, Inese Vaidere, Vangelis Meimarakis on behalf of the PPE Group Yannis Maniatis, Francisco Assis, Leire Pajín on behalf of the S&D Group Adam Bielan, Sebastian Tynkkynen, Małgorzata Gosiewska, Geadis Geadi, Rihards Kols, Aurelijus Veryga, Waldemar Tomaszewski, Nikola Bartůšek, Marlena Maląg, Joachim Stanisław Brudziński on behalf of the ECR Group Raquel García Hermida-Van Der Walle, Karin Karlsbro, Dainius Žalimas, Urmas Paet, Ľubica Karvašová, Oihane Agirregoitia Martínez, Ilhan Kyuchyuk, Benoit Cassart, João Cotrim De Figueiredo, Ana Vasconcelos, Dan Barna, Hilde Vautmans, Petras Auštrevičius, Veronika Cifrová Ostrihoňová, Engin Eroglu, Helmut Brandstätter, Anna Stürgkh, Svenja Hahn, Marie-Agnes Strack-Zimmermann, Jan-Christoph Oetjen, Lucia Yar on behalf of the Renew Group Hannah Neumann on behalf of the Verts/ALE Group Isabel Serra Sánchez on behalf of The Left Group Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/RC-10-2026-0585_EN.html
-
----
-
-## Start versnelde aanpak schademeldingen buitenste ringen rondom Geelbroek
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Wed, 16 Dec 2026 15:00:00 GMT
-
-Woningeigenaren en micro-ondernemers die na de beving bij Geelbroek van 14 maart 2026 schade hebben gemeld in ring 3 of ring 4 van het bevingsgebied, kunnen binnenkort kiezen voor een vaste vergoeding van € 3.000 (ring 3) of € 1.000 (ring 4). Zij...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/start-versnelde-aanpak-schademeldingen-buitenste-ringen-rondom-geelbroek
-
----
-
-## Atradius Dutch State Business wint de aanbesteding van de Nederlandse exportkredietverzekering
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Wed, 16 Dec 2026 15:00:00 GMT
-
-De uitvoering van de Nederlandse exportkredietverzekering (ekv) is definitief gegund aan Atradius Dutch State Business (ADSB), waarmee de samenwerking met hen wordt voortgezet. Dit maakt de staatssecretaris van Financiën, Eelco Eerenberg, samen...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/atradius-dutch-state-business-wint-de-aanbesteding-van-de-nederlandse-exportkredietverzekering
-
----
-
-## SZW: wat verandert er op 1 januari 2027?
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Wed, 16 Dec 2026 14:00:00 GMT
-
-Op 1 januari 2027 veranderen de regels op het terrein van het ministerie van Sociale Zaken en Werkgelegenheid. Hieronder een overzicht van een aantal wijzigingen.
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/szw-wat-verandert-er-op-1-januari-2027
 
 ---
 
@@ -1694,78 +1910,6 @@ European Parliament legislative resolution of 16 December 2026 on the draft Coun
 
 ---
 
-## Text adopted - EU–Indonesia Comprehensive Economic Partnership Agreement - P10_TA(2026)0435 - Wednesday, 16 December 2026 - Strasbourg
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 16 Dec 2026 13:41:32 GMT
-
-European Parliament legislative resolution of 16 December 2026 on the draft Council decision on the conclusion of the Comprehensive Economic Partnership Agreement between European Union and the Republic of Indonesia (11309/2026 – C10-0316/2026 – 2026/0182(NLE)) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0435_EN.pdf
-
----
-
-## Text adopted - Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices - P10_TA(2026)0433 - Wednesday, 16 December 2026 - Strasbourg
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 16 Dec 2026 13:41:31 GMT
-
-Amendment adopted by the European Parliament on 16 December 2026 on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I (COM(2025)1023 – C10-0360/2025 – 2025/0404(COD)) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0433_EN.pdf
-
----
-
-## Text adopted - EU–Indonesia Comprehensive Economic Partnership Agreement (Interim report) - P10_TA(2026)0434 - Wednesday, 16 December 2026 - Strasbourg
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 16 Dec 2026 13:41:27 GMT
-
-European Parliament resolution of 16 December 2026 on the proposal for a Council decision on the conclusion of the Comprehensive Economic Partnership Agreement between the European Union and Indonesia (11309/2026 – C10-0316/2026 – 2026/0182R(NLE)) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0434_EN.pdf
-
----
-
-## Text adopted - Non-objection to a delegated act: timing, administration, structure and level of fees and other aspects related to the management of the sale and repurchase of CBAM certificates, as well as the organisation and use of the common central platform, including the fees to cover the costs of the operation and management of the platform - P10_TA(2026)0432 - Wednesday, 16 December 2026 - Strasbourg
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 16 Dec 2026 13:41:15 GMT
-
-European Parliament decision to raise no objections to the Commission delegated regulation of 25 November 2026 supplementing Regulation (EU) 2023/956 of the European Parliament and of the Council by further specifying the timing, administration, structure and level of fees and other aspects related to the management of the sale and repurchase of CBAM certificates, as well as the organisation and use of the common central platform, including the fees to cover the costs of the operation and management of the platform (C(2026)8367 – 2026/3004(DEA)) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0432_EN.pdf
-
----
-
-## € 960 miljoen om energierekening huishoudens en kleine ondernemers te verlagen
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Wed, 16 Dec 2026 12:16:00 GMT
-
-Nederland krijgt bijna € 720 miljoen uit het Europese Sociaal Klimaatfonds. Met een eigen bijdrage uit Nederland komt in totaal zo’n € 960 miljoen beschikbaar tot en met 2032. Het geld is bedoeld om huishoudens met een laag inkomen te helpen hun...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/euro960-miljoen-om-energierekening-huishoudens-en-kleine-ondernemers-te-verlagen
-
----
-
-## Voorlopige erkenning Ongehoord Nederland ingetrokken
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Wed, 16 Dec 2026 12:00:00 GMT
-
-Minister Letschert trekt de voorlopige erkenning van Ongehoord Nederland (ON!) per 1 januari 2027 in. Dat heeft zij vandaag aan ON! zelf en aan de Tweede Kamer laten weten. Het besluit volgt op een periode van hoor- en wederhoor, nadat zij in...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/voorlopige-erkenning-ongehoord-nederland-ingetrokken
-
----
-
 ## Press release - More trade with Indonesia, less dependence on China
 
 **Bron:** Europees Parlement - Persberichten
@@ -1775,54 +1919,6 @@ Minister Letschert trekt de voorlopige erkenning van Ongehoord Nederland (ON!) p
 On Wednesday, Parliament approved two major trade and investment agreements with Indonesia, as the EU seeks to diversify its economic ties. Committee on International Trade Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/
-
----
-
-## Minutes - Tuesday, 15 December 2026 - Strasbourg - Roll-call votes - Final edition
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 16 Dec 2026 10:59:15 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-15-RCV_EN.pdf
-
----
-
-## Minutes - Tuesday, 15 December 2026 - Strasbourg - Results of votes - Final edition
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 16 Dec 2026 10:58:46 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-15-VOT_EN.pdf
-
----
-
-## Corrigendum 01 - Transport: enforcement of passenger rights in the Union - P10_TA(2026)0347(COR01)
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 16 Dec 2026 10:33:31 GMT
-
-CORRIGENDUM to the position of the European Parliament adopted at first reading on 20 October 2026 with a view to the adoption of Regulation (EU) 2026/... of the European Parliament and of the Council amending Regulations (EC) No 261/2004, (EC) No 1107/2006, (EU) No 1177/2010, (EU) No 181/2011 and (EU) 2021/782 as regards enforcement of passenger rights in the Union (COM(2023)0753 ; C9-0434/2023 ; 2023/0437(COD)) Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0347-FNL-COR01_EN.pdf
-
----
-
-## Minutes - Tuesday, 15 December 2026 - Strasbourg - Final edition
-
-**Bron:** Europees Parlement - Plenaire vergadering
-
-**Gepubliceerd:** Wed, 16 Dec 2026 10:33:07 GMT
-
-Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-15_EN.html
 
 ---
 
@@ -1847,114 +1943,6 @@ On Tuesday, MEPs adopted their position on new measures to accelerate the uptake
 Wednesday 16 December 2026 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261210IPR49323/
-
----
-
-## H-Gaza: Safeguarding research capacity and reconnecting Gaza's scientific community
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-EU-funded H-Gaza safeguards Gaza's research capacity, reconnects Palestinian researchers and strengthens opportunities for international scientific cooperation.
-
-**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/h-gaza-safeguarding-research-capacity-and-reconnecting-gazas-scientific-community-2026-12-16_en
-
----
-
-## Commission welcomes agreement on modernising EU rules on weights and dimensions of heavy-duty vehicles
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-The European Commission welcomes the political agreement reached by the European Parliament and the Council of the EU on revising EU rules governing the weights and dimensions of heavy-duty vehicles.
-
-**Originele publicatie:** https://transport.ec.europa.eu/news-events/news/commission-welcomes-agreement-modernising-eu-rules-weights-and-dimensions-heavy-duty-vehicles-2026-12-16_en
-
----
-
-## December infringements package: key decisions on energy
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-In the list of December infringements, there are 4 energy-related reasoned opinions.
-
-**Originele publicatie:** https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en
-
----
-
-## Commission presents fairer and simpler VAT rules for travel agents and passenger transport
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-The Commission proposes a reform of the EU VAT rules for travel agents and passenger transport services. The reform modernises these rules to be fit for the digitalised economy, increased global competition and growing cross-border passenger mobility.
-
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/commission-presents-fairer-and-simpler-vat-rules-travel-agents-and-passenger-transport-2026-12-16_en
-
----
-
-## Commission adopted the EDF Work Programme for 2027
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-The European Commission has adopted the final annual Work Programme of the European Defence Fund (EDF) for 2027, dedicating one billion euros to supporting collaborative defence research and development (R&D) projects.
-
-**Originele publicatie:** https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en
-
----
-
-## Commission adopts new Rescue and Restructuring State aid Guidelines
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-The European Commission has adopted revised Guidelines on State aid for rescuing and restructuring non-financial undertakings in difficulty (Rescue and Restructuring Guidelines).
-
-**Originele publicatie:** https://competition-policy.ec.europa.eu/about/news/commission-adopts-new-rescue-and-restructuring-state-aid-guidelines-2026-12-16_en
-
----
-
-## Commission adopts new State aid General Block Exemption Regulation
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-The European Commission has adopted a new General Block Exemption Regulation (GBER) today. These new rules are simpler, updated and streamlined and give Member States more flexibility to grant State aid faster and with less administrative burden.
-
-**Originele publicatie:** https://competition-policy.ec.europa.eu/about/news/commission-adopts-new-state-aid-general-block-exemption-regulation-2026-12-16_en
-
----
-
-## Commission publishes new study on cybersecurity of the gas, oil and hydrogen sectors
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-The Commission has released the results of a new study on the cybersecurity vulnerabilities in the gas, oil and hydrogen sectors.
-
-**Originele publicatie:** https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en
-
----
-
-## Ship recycling: Updated list includes first facilities located in non-OECD country
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-For the first time, the updated European List includes two installations in India.
-
-**Originele publicatie:** https://environment.ec.europa.eu/news/new-ship-recycling-list-includes-first-non-oecd-facilities-2026-12-16_en
 
 ---
 
@@ -2123,18 +2111,6 @@ Plenary session, Strasbourg Source : © European Union, 2026 - EP
 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/AGRI-PV-2026-11-30-1_EN.pdf
-
----
-
-## Agenda - The Week Ahead 07 – 13 December 2026
-
-**Bron:** Europees Parlement - Agenda's en nieuws
-
-**Gepubliceerd:** Fri, 04 Dec 2026 15:53:01 GMT
-
-Committee and political group meetings Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/news/en/agenda/weekly-agenda/2026-50
 
 ---
 
@@ -2510,6 +2486,56 @@ his study presents a systematic literature review of food waste and loss interve
 
 ---
 
+## Enlargement: EU and Albania provisionally close negotiations on trans-European networks
+
+**Bron:** Raad van de EU - Persberichten
+
+The EU and Albania provisionally closed accession negotiations on trans-European networks (chapter 21).
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/
+
+---
+
+## Guatemala: Council upholds restrictive measures for another year
+
+**Bron:** Raad van de EU - Persberichten
+
+The Council prolonged EU restrictive measures in view of the situation in Guatemala until 13 January 2028.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/
+
+---
+
+## European Peace Facility: Council adopts €20 million package to support the Army of the Republic of North Macedonia
+
+**Bron:** Raad van de EU - Persberichten
+
+Today the Council adopted the fourth bilateral assistance measure under the European Peace Facility (EPF) to strengthen the operational readiness of the army of the Republic of North Macedonia.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/european-peace-facility-council-adopts-20-million-package-to-support-the-army-of-the-republic-of-north-macedonia/
+
+---
+
+## Enlargement: EU and Moldova open negotiations on two remaining clusters
+
+**Bron:** Raad van de EU - Persberichten
+
+The EU and Moldova opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5).
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-moldova-open-negotiations-on-two-remaining-clusters/
+
+---
+
+## Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters
+
+**Bron:** Raad van de EU - Persberichten
+
+The EU and Ukraine opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5).
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/
+
+---
+
 ## Simplification: Council greenlights law to cut red tape for small packaging producers
 
 **Bron:** Raad van de EU - Persberichten
@@ -2657,56 +2683,6 @@ G20 leaders met in Miami, United States, on 14-15 December 2026 and endorsed a d
 European Council President, António Costa, delivered his remarks at the Session II of the G20 summit in Miami on energy abundance, on 15 December 2026.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/remarks-by-president-antonio-costa-at-g20-session-ii-energy-abundance/
-
----
-
-## Council reaffirms importance of EU’s maritime security strategy
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council approved today conclusions on the implementation of the EU maritime security strategy.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/council-reaffirms-importance-of-eu-s-maritime-security-strategy/
-
----
-
-## Sahel: Council establishes a new EU security and defence initiative in Mauritania and Chad to support their security needs
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council has established a European Union Security and Defence Initiative in support of Sahel countries (EUSDI Sahel) in Mauritania and Chad to strengthen their security and defence capacities, helping them build their capacities to address terrorism, organised crime and irregular migration.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/sahel-council-establishes-a-new-eu-security-and-defence-initiative-in-mauritania-and-chad-to-support-their-security-needs/
-
----
-
-## Enlargement: EU and Montenegro provisionally close accession negotiations on financial services and transport policy
-
-**Bron:** Raad van de EU - Persberichten
-
-The EU and Montenegro provisionally closed accession negotiations on financial services (chapter 9) and transport policy (chapter 14).
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-montenegro-provisionally-close-accession-negotiations-on-financial-services-and-transport-policy/
-
----
-
-## European Peace Facility: Council adopts assistance measures for Bosnia and Herzegovina, Ghana and Montenegro worth €95 million
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council adopted today assistance measures to support the armed forces of Montenegro, Ghana and Bosnia and Herzegovina worth €95 million in total under the European Peace Facility
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/european-peace-facility-council-adopts-assistance-measures-for-bosnia-and-herzegovina-ghana-and-montenegro-worth-95-million/
-
----
-
-## Enlargement: EU and Albania provisionally close negotiations on intellectual property law, and fisheries and aquaculture
-
-**Bron:** Raad van de EU - Persberichten
-
-The EU and Albania provisionally closed accession negotiations on intellectual property law (chapter 7), and fisheries and aquaculture (chapter 13).
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-albania-provisionally-close-negotiations-on-intellectual-property-law-and-fisheries-and-aquaculture/
 
 ---
 
