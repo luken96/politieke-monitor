@@ -1,6 +1,54 @@
 # Politieke monitor
 
-Laatste update: 2026-12-18T01:02:43.544895+00:00
+Laatste update: 2026-12-18T07:23:02.653180+00:00
+
+## Answer to a written question - Agricultural crisis in Calabria: rising costs, below-cost prices, competition from imports and protecting farm income - E-004401/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 06:53:04 GMT
+
+See question(s) : E-004401/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004401-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Traditional products under pressure from climate change and rules to protect geographical indications - E-004493/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 06:53:03 GMT
+
+See question(s) : E-004493/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004493-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Agricultural subsidies for EU Member States - E-004432/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 06:53:02 GMT
+
+See question(s) : E-004432/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004432-ASW_EN.pdf
+
+---
+
+## Answer to a written question - Review of existing markets under stress in light of proposal for a regulation&nbsp;2026/0268 (COD) (Affordable Housing Act) - E-003804/2026(ASW)
+
+**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
+
+**Gepubliceerd:** Fri, 18 Dec 2026 06:53:01 GMT
+
+See question(s) : E-003804/2026 Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003804-ASW_EN.pdf
+
+---
 
 ## Wetsvoorstel inkomens- en vermogensafhankelijke eigen bijdrage Wmo 2015 aangenomen
 
@@ -1067,30 +1115,6 @@ See question(s) : P-001792/2026 Source : © European Union, 2026 - EP
 Thursday 17 December 2026 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/news/en/press-room/20261210IPR49324/
-
----
-
-## Answer to a written question - Clarifications on modernising and increasing the capacity of container terminals, notably in Central and Eastern European Member States - P-003874/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 06:53:05 GMT
-
-See question(s) : P-003874/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-003874-ASW_EN.pdf
-
----
-
-## Answer to a written question - Urgent access to the drug ‘daraxonrasib’ for patients in the EU suffering from metastatic pancreatic cancer - P-004173/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Thu, 17 Dec 2026 06:53:03 GMT
-
-See question(s) : P-004173/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-004173-ASW_EN.pdf
 
 ---
 
