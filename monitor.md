@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-17T21:32:08.802435+00:00
+Laatste update: 2026-12-18T01:02:43.544895+00:00
 
 ## Wetsvoorstel inkomens- en vermogensafhankelijke eigen bijdrage Wmo 2015 aangenomen
 
@@ -1118,111 +1118,15 @@ On 4 November 2026, the European Commission adopted its 2027 work programme, set
 
 ---
 
-## EU and Ukraine extend road transport agreement until March 2029
+## Commission adopts guidance to help EU countries monitor soil health
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
 
-The EU and Ukraine have agreed to extend their current road transport agreement by two years, until 31 March 2029.
+It aims to ensure soil health data are comparable across the EU while allowing Member States to account for their specific circumstances.
 
-**Originele publicatie:** https://transport.ec.europa.eu/news-events/news/eu-and-ukraine-extend-road-transport-agreement-until-march-2029-2026-12-17_en
-
----
-
-## In Zagreb, EU and Croatian stakeholders discuss how to speed up road transport electrification
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-On 15 December 2026, the European Commission held a Policy Dialogue in Zagreb on road transport decarbonisation and electrification in Croatia.
-
-**Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en
-
----
-
-## Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.
-
-**Originele publicatie:** https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en
-
----
-
-## Commission presents Council with landmark EU-Australia trade agreement
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).
-
-**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en
-
----
-
-## DGT podcast – Episode 16: Creating trust through clear language and human connection
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Listen to episode 16 of the DGT podcast: Languages and Technology.
-
-**Originele publicatie:** https://translation.ec.europa.eu/news-and-events/news/dgt-podcast-episode-16-creating-trust-through-clear-language-and-human-connection-2026-12-17_en
-
----
-
-## Commission acts against imports of silico-manganese welding wire from China
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Today the Commission imposed anti-dumping duties on imports into the EU of silico-manganese welding wire from the People’s Republic of China.
-
-**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-acts-against-imports-silico-manganese-welding-wire-china-2026-12-17_en
-
----
-
-## EU-funded project Beyond EPICA wins the Into Change Award 2026 for reaching at least 1.2 million years of climate history
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-Research and innovation news alert: The Horizon 2020-funded project Beyond EPICA, which drilled Earth's oldest continuous ice-core climate record, wins Denmark's EUR 1.07 million Into Change Award 2026.
-
-**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eu-funded-project-beyond-epica-wins-change-award-2026-reaching-least-12-million-years-climate-2026-12-17_en
-
----
-
-## Commission adopts list of harmonised standards to simplify compliance and reduce costs for machinery manufacturers
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-The European Commission adopted around 800 harmonised standards to make compliance with the new EU Machinery Regulation easier and less costly for manufacturers.
-
-**Originele publicatie:** https://single-market-economy.ec.europa.eu/news/commission-adopts-list-harmonised-standards-simplify-compliance-and-reduce-costs-machinery-2026-12-17_en
-
----
-
-## Commission launches €12 million call to improve access to sport and culture for children in need
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-The European Commission, in cooperation with the European Social Fund Agency (ESFA), has launched a call for proposals to fund innovative cross-border projects that help children in need to take part in sport or cultural activities.
-
-**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/commission-launches-eur12-million-call-improve-access-sport-and-culture-children-need-2026-12-17_en
+**Originele publicatie:** https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en
 
 ---
 
@@ -1235,6 +1139,18 @@ The European Commission, in cooperation with the European Social Fund Agency (ES
 Europol-supported operations have uncovered various cases of exploitation and identified victims. In June 2026, Operation Global Chain led to the identification of 2,070 potential victims and 1,024 arrests. The September 2026 action week focused on human trafficking for labour exploitation.
 
 **Originele publicatie:** https://home-affairs.ec.europa.eu/news/europol-supports-international-operations-against-human-trafficking-2026-12-17_en
+
+---
+
+## DGT podcast – Episode 16: Creating trust through clear language and human connection
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Listen to episode 16 of the DGT podcast: Languages and Technology.
+
+**Originele publicatie:** https://translation.ec.europa.eu/news-and-events/news/dgt-podcast-episode-16-creating-trust-through-clear-language-and-human-connection-2026-12-17_en
 
 ---
 
@@ -1322,6 +1238,102 @@ Alongside its proposal for the EU's 22nd sanctions package, the Commission adopt
 
 ---
 
+## EU and Ukraine extend road transport agreement until March 2029
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+The EU and Ukraine have agreed to extend their current road transport agreement by two years, until 31 March 2029.
+
+**Originele publicatie:** https://transport.ec.europa.eu/news-events/news/eu-and-ukraine-extend-road-transport-agreement-until-march-2029-2026-12-17_en
+
+---
+
+## In Zagreb, EU and Croatian stakeholders discuss how to speed up road transport electrification
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+On 15 December 2026, the European Commission held a Policy Dialogue in Zagreb on road transport decarbonisation and electrification in Croatia.
+
+**Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en
+
+---
+
+## Commission acts against imports of silico-manganese welding wire from China
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Today the Commission imposed anti-dumping duties on imports into the EU of silico-manganese welding wire from the People’s Republic of China.
+
+**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-acts-against-imports-silico-manganese-welding-wire-china-2026-12-17_en
+
+---
+
+## EU-funded project Beyond EPICA wins the Into Change Award 2026 for reaching at least 1.2 million years of climate history
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Research and innovation news alert: The Horizon 2020-funded project Beyond EPICA, which drilled Earth's oldest continuous ice-core climate record, wins Denmark's EUR 1.07 million Into Change Award 2026.
+
+**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eu-funded-project-beyond-epica-wins-change-award-2026-reaching-least-12-million-years-climate-2026-12-17_en
+
+---
+
+## Commission adopts list of harmonised standards to simplify compliance and reduce costs for machinery manufacturers
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+The European Commission adopted around 800 harmonised standards to make compliance with the new EU Machinery Regulation easier and less costly for manufacturers.
+
+**Originele publicatie:** https://single-market-economy.ec.europa.eu/news/commission-adopts-list-harmonised-standards-simplify-compliance-and-reduce-costs-machinery-2026-12-17_en
+
+---
+
+## Commission launches €12 million call to improve access to sport and culture for children in need
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+The European Commission, in cooperation with the European Social Fund Agency (ESFA), has launched a call for proposals to fund innovative cross-border projects that help children in need to take part in sport or cultural activities.
+
+**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/commission-launches-eur12-million-call-improve-access-sport-and-culture-children-need-2026-12-17_en
+
+---
+
+## Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.
+
+**Originele publicatie:** https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en
+
+---
+
+## Commission presents Council with landmark EU-Australia trade agreement
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
+
+Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).
+
+**Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en
+
+---
+
 ## Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership
 
 **Bron:** Europese Commissie
@@ -1331,18 +1343,6 @@ Alongside its proposal for the EU's 22nd sanctions package, the Commission adopt
 President of the European Commission Ursula von der Leyen and President of Ukraine Volodymyr Zelenskyy also signed a Memorandum of Understanding (MoU) on the EU-Ukraine Strategic Defence Industrial Partnership. Commission also disbursed €2.9 billion to Ukraine the same day.
 
 **Originele publicatie:** https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en
-
----
-
-## Commission adopts guidance to help EU countries monitor soil health
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Thu, 17 Dec 2026 00:00:00 +0100
-
-It aims to ensure soil health data are comparable across the EU while allowing Member States to account for their specific circumstances.
-
-**Originele publicatie:** https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en
 
 ---
 
@@ -1826,6 +1826,30 @@ Wednesday 16 December 2026 Source : © European Union, 2026 - EP
 
 ---
 
+## H-Gaza: Safeguarding research capacity and reconnecting Gaza's scientific community
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
+
+EU-funded H-Gaza safeguards Gaza's research capacity, reconnects Palestinian researchers and strengthens opportunities for international scientific cooperation.
+
+**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/h-gaza-safeguarding-research-capacity-and-reconnecting-gazas-scientific-community-2026-12-16_en
+
+---
+
+## Commission welcomes agreement on modernising EU rules on weights and dimensions of heavy-duty vehicles
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
+
+The European Commission welcomes the political agreement reached by the European Parliament and the Council of the EU on revising EU rules governing the weights and dimensions of heavy-duty vehicles.
+
+**Originele publicatie:** https://transport.ec.europa.eu/news-events/news/commission-welcomes-agreement-modernising-eu-rules-weights-and-dimensions-heavy-duty-vehicles-2026-12-16_en
+
+---
+
 ## December infringements package: key decisions on energy
 
 **Bron:** Europese Commissie
@@ -1886,51 +1910,27 @@ The European Commission has adopted a new General Block Exemption Regulation (GB
 
 ---
 
-## EU-trained detection dogs support demining in Ukraine
+## Commission publishes new study on cybersecurity of the gas, oil and hydrogen sectors
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
 
-Through a Commission project, 50 dogs have been trained to help find mines and unexploded ordnance left by Russia's war of aggression in Ukraine. Since 2022, the EU has committed more than EUR 500 million to demining, with another 15 million announced to strengthen Ukraine's own capacity to demine.
+The Commission has released the results of a new study on the cybersecurity vulnerabilities in the gas, oil and hydrogen sectors.
 
-**Originele publicatie:** https://home-affairs.ec.europa.eu/news/eu-trained-detection-dogs-support-demining-ukraine-2026-12-16_en
+**Originele publicatie:** https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en
 
 ---
 
-## EU and India sign new Partnership Platform for Climate Support
+## Ship recycling: Updated list includes first facilities located in non-OECD country
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
 
-Today, Commissioner for Climate, Net Zero and Clean Growth Wopke Hoekstra and India’s Minister of Commerce and Industry Piyush Goyal signed a Memorandum of Understanding to establish a new EU-India Partnership Platform for Climate Support.
+For the first time, the updated European List includes two installations in India.
 
-**Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/eu-and-india-sign-new-partnership-platform-climate-support-2026-12-16_en
-
----
-
-## Revised 2027 EU ETS2 auction calendars published
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-Today, the European Energy Exchange (EEX) published the revised 2027 EU ETS2 auction calendars.
-
-**Originele publicatie:** https://climate.ec.europa.eu/news-other-reads/news/revised-2027-eu-ets2-auction-calendars-published-2026-12-16_en
-
----
-
-## Commission presents fairer and simpler VAT rules for travel agents and passenger transport*
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 16 Dec 2026 00:00:00 +0100
-
-Today, the Commission proposes a reform of the EU VAT rules for travel agents and passenger transport services. The reform modernises these rules to be fit for the digitalised economy, increased global competition and growing cross-border passenger mobility.
-
-**Originele publicatie:** https://transport.ec.europa.eu/news-events/news/commission-presents-fairer-and-simpler-vat-rules-travel-agents-and-passenger-transport-2026-12-16_en
+**Originele publicatie:** https://environment.ec.europa.eu/news/new-ship-recycling-list-includes-first-non-oecd-facilities-2026-12-16_en
 
 ---
 
