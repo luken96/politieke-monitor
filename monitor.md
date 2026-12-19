@@ -1,6 +1,18 @@
 # Politieke monitor
 
-Laatste update: 2026-12-19T18:55:45.956178+00:00
+Laatste update: 2026-12-19T22:36:12.471355+00:00
+
+## Vogelgriep vastgesteld in Moergestel
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Sat, 19 Dec 2026 19:59:00 GMT
+
+In Moergestel, gemeente Oisterwijk, provincie Noord-Brabant is vogelgriep vastgesteld op een pluimveebedrijf met kalkoenen. Om verspreiding van het virus te voorkomen, heeft het ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur (LVVN)...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/19/vogelgriep-vastgesteld-in-moergestel
+
+---
 
 ## Answer to a written question - Energy security, electricity prices and the role of the European Union Agency for the Cooperation of Energy Regulators in Romania - E-003535/2026(ASW)
 
@@ -1067,18 +1079,6 @@ AMENDMENTS 012-012 JOINT MOTION FOR A RESOLUTION pursuant to Rules 150(5) and 13
 Priority question for written answer P-005120/2026/rev.1 to the Commission Rule 144 Alexander Jungbluth (ESN) Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/P-10-2026-005120_EN.html
-
----
-
-## Startups en scale-ups kunnen werknemers fiscaal voordeliger belonen met aandelenopties
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Thu, 17 Dec 2026 15:36:00 GMT
-
-Vanaf 1 januari 2027 voert Nederland een nieuwe fiscale regeling in voor medewerkersparticipatie via aandelenopties, specifiek gericht op start-ups en scale-ups. Met deze regeling wil het kabinet innovatieve ondernemingen ondersteunen bij het...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/startups-en-scale-ups-kunnen-werknemers-fiscaal-voordeliger-belonen-met-aandelenopties
 
 ---
 
