@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-19T02:44:45.447800+00:00
+Laatste update: 2026-12-19T08:42:58.287591+00:00
 
 ## Answer to a written question - Energy security, electricity prices and the role of the European Union Agency for the Cooperation of Energy Regulators in Romania - E-003535/2026(ASW)
 
@@ -803,42 +803,6 @@ Een bedrijf dat werknemers uitleent vanwege de opleiding van een werknemer kan i
 See question(s) : E-004401/2026 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004401-ASW_EN.pdf
-
----
-
-## Answer to a written question - Traditional products under pressure from climate change and rules to protect geographical indications - E-004493/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Fri, 18 Dec 2026 06:53:03 GMT
-
-See question(s) : E-004493/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004493-ASW_EN.pdf
-
----
-
-## Answer to a written question - Agricultural subsidies for EU Member States - E-004432/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Fri, 18 Dec 2026 06:53:02 GMT
-
-See question(s) : E-004432/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004432-ASW_EN.pdf
-
----
-
-## Answer to a written question - Review of existing markets under stress in light of proposal for a regulation&nbsp;2026/0268 (COD) (Affordable Housing Act) - E-003804/2026(ASW)
-
-**Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
-
-**Gepubliceerd:** Fri, 18 Dec 2026 06:53:01 GMT
-
-See question(s) : E-003804/2026 Source : © European Union, 2026 - EP
-
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-003804-ASW_EN.pdf
 
 ---
 
