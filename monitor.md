@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-19T14:45:03.826608+00:00
+Laatste update: 2026-12-19T18:55:45.956178+00:00
 
 ## Answer to a written question - Energy security, electricity prices and the role of the European Union Agency for the Cooperation of Energy Regulators in Romania - E-003535/2026(ASW)
 
