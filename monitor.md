@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-19T08:42:58.287591+00:00
+Laatste update: 2026-12-19T14:45:03.826608+00:00
 
 ## Answer to a written question - Energy security, electricity prices and the role of the European Union Agency for the Cooperation of Energy Regulators in Romania - E-003535/2026(ASW)
 
@@ -1658,6 +1658,18 @@ Following the signature of the EU–Ukraine Defence Industrial Partnership on 17
 
 ---
 
+## Recommendations for actions to support food donation/ redistribution of surplus food
+
+**Bron:** EU Publications Office - opgeslagen zoekopdracht
+
+**Gepubliceerd:** Wed, 16 Dec 2026 23:00:00 GMT
+
+Food redistribution is taking place across the EU and involves a wide range of actors, including food banks, charities, commercial operators throughout the supply chain, and digital platforms. While these activities are growing, food redistribution continues to face a range of practical, financial and regulatory challenges that limit its scale and effectiveness. As highlighted in Chapters 3 and 4, the main obstacles are largely practical and structural. They include difficulties in identifying donation partners, shortages of staff and volunteers, weak logistics, transport constraints, and insufficient storage capacity. Economic disincentives also remain significant, particularly where tax rules or other costs make donation less attractive than disposal. At the same time, uncertainty about regulatory requirements, or restrictive interpretations of rules, can deter actors from engaging in redistribution. The report also identifies several enabling factors, including stronger partnerships, voluntary agreements, fiscal incentives, digital tools to match supply and demand, and communitybased redistribution models. Chapter 5 sets out recommendations to address regulatory barriers and create a more enabling and supportive legal framework for food redistribution. These include clarifying or, where necessary, amending rules related to food information for consumers, traceability, and specific hygiene requirements, as well as providing additional guidance at both EU and national level. The report also recommends complementary non-regulatory measures, such as discussing food donation more systematically in relevant Commission expert groups and promoting dialogue within Member States through national frameworks, including voluntary agreement settings and stakeholder dialogue fora.
+
+**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/c1a595d2-fb61-11f1-b38b-01aa75ed71a1/language-en
+
+---
+
 ## Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”
 
 **Bron:** Europees Parlement - Persberichten
@@ -2375,18 +2387,6 @@ Length of video : 150' Disclaimer : The interpretation of debates serves to faci
 Europe's food systems are facing a growing range of challenges. Climate change, biodiversity loss, pressure on natural resources, changing consumer expectations, global supply chain disruptions and the need to ensure long-term food security are increasingly shaping discussions about the future of food systems. At the same time, the European Union is seeking to strengthen the sustainability, resilience and competitiveness of its agri-food sector while continuing to ensure high standards of food safety and consumer protection. In this context, food innovation is receiving growing attention from policymakers, researchers, farmers, food producers and consumers. New technologies and production methods are being developed to help address challenges such as climate change, resource scarcity, pests and plant diseases, while supporting sustainable food production and expanding consumer choice. Food innovation may also contribute to broader European objectives related to food security, environmental sustainability, economic growth and scientific leadership.
 
 **Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/1f54451b-d7fd-11f1-8501-01aa75ed71a1/language-en
-
----
-
-## Food innovation : building public trust and outreach : Eurobarometer report
-
-**Bron:** EU Publications Office - opgeslagen zoekopdracht
-
-**Gepubliceerd:** Tue, 27 Oct 2026 23:00:00 GMT
-
-Europe's food systems are facing a growing range of challenges. Climate change, biodiversity loss, pressure on natural resources, changing consumer expectations, global supply chain disruptions and the need to ensure long-term food security are increasingly shaping discussions about the future of food systems. At the same time, the European Union is seeking to strengthen the sustainability, resilience and competitiveness of its agri-food sector while continuing to ensure high standards of food safety and consumer protection. In this context, food innovation is receiving growing attention from policymakers, researchers, farmers, food producers and consumers. New technologies and production methods are being developed to help address challenges such as climate change, resource scarcity, pests and plant diseases, while supporting sustainable food production and expanding consumer choice. Food innovation may also contribute to broader European objectives related to food security, environmental sustainability, economic growth and scientific leadership.
-
-**Originele publicatie:** https://op.europa.eu/en/publication-detail/-/publication/43151a21-d7fd-11f1-8501-01aa75ed71a1/language-en
 
 ---
 
