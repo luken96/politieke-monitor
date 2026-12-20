@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-20T13:50:36.993837+00:00
+Laatste update: 2026-12-20T17:59:19.432324+00:00
 
 ## Vogelgriep vastgesteld in Moergestel
 
