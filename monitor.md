@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-21T01:37:19.913844+00:00
+Laatste update: 2026-12-21T07:58:06.508531+00:00
 
 ## Vogelgriep vastgesteld in Moergestel
 
@@ -1246,7 +1246,7 @@ European Parliament resolution of 17 December 2026 with recommendations to the C
 
 European Parliament resolution of 17 December 2026 on the continued restriction of women’s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 (2026/3032(RSP)) Source : © European Union, 2026 - EP
 
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0445_EN.pdf
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0445_EN.html
 
 ---
 
@@ -1282,7 +1282,7 @@ European Parliament legislative resolution of 17 December 2026 on the draft Coun
 
 European Parliament resolution of 17 December 2026 on the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi (2026/3030(RSP)) Source : © European Union, 2026 - EP
 
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0443_EN.pdf
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0443_EN.html
 
 ---
 
@@ -1294,7 +1294,7 @@ European Parliament resolution of 17 December 2026 on the crackdown on press fre
 
 European Parliament resolution of 17 December 2026 on Israeli settler attacks on churches in the West Bank and violations of freedom of religion (2026/3031(RSP)) Source : © European Union, 2026 - EP
 
-**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0444_EN.pdf
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/TA-10-2026-0444_EN.html
 
 ---
 
