@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-21T18:17:06.417081+00:00
+Laatste update: 2026-12-22T01:03:02.563851+00:00
 
 ## Answer to a written question - Red tape hindering access to EU funds - E-004013/2026(ASW)
 
@@ -2798,6 +2798,16 @@ his study presents a systematic literature review of food waste and loss interve
 
 ---
 
+## Statement by President Costa on the adoption by the US Congress of the MATCH Act
+
+**Bron:** Raad van de EU - Persberichten
+
+President of the European Council, António Costa, issued a statement following the adoption by the US Congress of the MATCH Act, on 21 December 2026.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/
+
+---
+
 ## Council approves EU-UK fishing deal for 2027
 
 **Bron:** Raad van de EU - Persberichten
@@ -2985,16 +2995,6 @@ EU ambassadors have agreed on the Council’s negotiating position for a propose
 The Council reaches a political agreement on the fishing opportunities for 2027 in the Atlantic and the North Sea, and in the Mediterranean and the Black Seas.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement/
-
----
-
-## G20 summit - Doral Declaration - Miami, United States, 14-15 December 2026
-
-**Bron:** Raad van de EU - Persberichten
-
-G20 leaders met in Miami, United States, on 14-15 December 2026 and endorsed a declaration.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/
 
 ---
 
