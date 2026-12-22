@@ -1,6 +1,54 @@
 # Politieke monitor
 
-Laatste update: 2026-12-22T16:15:05.999415+00:00
+Laatste update: 2026-12-22T21:42:42.857609+00:00
+
+## Written question - France’s Regulatory Authority for Audiovisual and Digital Communication should not overstep its remit - E-005000/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 22 Dec 2026 17:28:34 GMT
+
+Question for written answer E-005000/2026/rev.1 to the Commission Rule 144 Catherine Griset (PfE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005000_EN.html
+
+---
+
+## Written question - Criminal prosecution of mohels in Belgium and the freedom of religion - E-004938/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 22 Dec 2026 17:27:29 GMT
+
+Question for written answer E-004938/2026/rev.1 to the Commission Rule 144 Lukas Mandl (PPE) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-004938_EN.html
+
+---
+
+## Written question - Settler attacks on Christian churches in the West Bank - E-005254/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 22 Dec 2026 16:52:46 GMT
+
+Question for written answer E-005254/2026 to the Vice-President of the Commission / High Representative of the Union for Foreign Affairs and Security Policy Rule 144 Yannis Maniatis (S&D) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005254_EN.html
+
+---
+
+## Written question - Packaging recyclability criteria and technological neutrality - E-005251/2026
+
+**Bron:** Europees Parlement - Schriftelijke vragen
+
+**Gepubliceerd:** Tue, 22 Dec 2026 16:51:48 GMT
+
+Question for written answer E-005251/2026 to the Commission Rule 144 Francesco Torselli (ECR), Nicola Procaccini (ECR), Pietro Fiocchi (ECR) Source : © European Union, 2026 - EP
+
+**Originele publicatie:** https://www.europarl.europa.eu/doceo/document/E-10-2026-005251_EN.html
+
+---
 
 ## Gelijkwaardige arbeidsvoorwaarden voor uitzendkrachten
 
@@ -674,30 +722,6 @@ Question for written answer E-005234/2026 to the Commission Rule 144 César Luen
 
 ---
 
-## Apprenticeships across Europe: more learners, higher levels, new sectors
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Tue, 22 Dec 2026 00:00:00 +0100
-
-Apprenticeships are reaching more learners, opening pathways to higher qualifications and expanding into new sectors, reflecting the changing skills needs of Europe’s labour market.
-
-**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/apprenticeships-across-europe-more-learners-higher-levels-new-sectors-2026-12-22_en
-
----
-
-## Hydrogen delegated regulations: Commission launches call for feedback on revised rules
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Tue, 22 Dec 2026 00:00:00 +0100
-
-The European Commission has published 2 draft delegated regulations on renewable and low-carbon hydrogen and launched a 6-week call for feedback which runs through the Christmas break.
-
-**Originele publicatie:** https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en
-
----
-
 ## International operation targets drug trafficking through commercial air transport
 
 **Bron:** Europese Commissie
@@ -707,18 +731,6 @@ The European Commission has published 2 draft delegated regulations on renewable
 Customs and law enforcement authorities from 38 countries have concluded a major international operation against drug trafficking through commercial air transport, seizing large quantities of illicit drugs, drug precursors and undeclared cash.
 
 **Originele publicatie:** https://fpi.ec.europa.eu/news-and-events/news/international-operation-targets-drug-trafficking-through-commercial-air-transport-2026-12-22_en
-
----
-
-## Update on the derogation for fishery products granted to Cabo Verde
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Tue, 22 Dec 2026 00:00:00 +0100
-
-Economic operators are informed that the current derogation for fishery products under Implementing Regulation (EU) 2026/507, initially valid until 31 December 2027,  will expire on 31 December 2026.
-
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/update-derogation-fishery-products-granted-cabo-verde-2026-12-22_en
 
 ---
 
@@ -746,6 +758,18 @@ Commission disbursed nearly €10 billion to Ukraine under the Ukraine Support L
 
 ---
 
+## EU-UK Trade and Cooperation Agreement (TCA)
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Tue, 22 Dec 2026 00:00:00 +0100
+
+From 1 January 2027, changes to the product specific rules of origin under the EU-UK Trade and Cooperation Agreement (TCA) will apply to battery cells, battery modules, battery packs and parts thereof for electrified vehicles (EVs).
+
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/eu-uk-trade-and-cooperation-agreement-tca-2026-12-22_en
+
+---
+
 ## European Commission seeks feedback to prepare the European heatwave plan
 
 **Bron:** Europese Commissie
@@ -758,15 +782,39 @@ The European Commission has launched a call for evidence to support the preparat
 
 ---
 
-## EU-UK Trade and Cooperation Agreement (TCA)
+## Apprenticeships across Europe: more learners, higher levels, new sectors
 
 **Bron:** Europese Commissie
 
 **Gepubliceerd:** Tue, 22 Dec 2026 00:00:00 +0100
 
-From 1 January 2027, changes to the product specific rules of origin under the EU-UK Trade and Cooperation Agreement (TCA) will apply to battery cells, battery modules, battery packs and parts thereof for electrified vehicles (EVs).
+Apprenticeships are reaching more learners, opening pathways to higher qualifications and expanding into new sectors, reflecting the changing skills needs of Europe’s labour market.
 
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/eu-uk-trade-and-cooperation-agreement-tca-2026-12-22_en
+**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/apprenticeships-across-europe-more-learners-higher-levels-new-sectors-2026-12-22_en
+
+---
+
+## Hydrogen delegated regulations: Commission launches call for feedback on revised rules
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Tue, 22 Dec 2026 00:00:00 +0100
+
+The European Commission has published 2 draft delegated regulations on renewable and low-carbon hydrogen and launched a 6-week call for feedback which runs through the Christmas break.
+
+**Originele publicatie:** https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en
+
+---
+
+## Update on the derogation for fishery products granted to Cabo Verde
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Tue, 22 Dec 2026 00:00:00 +0100
+
+Economic operators are informed that the current derogation for fishery products under Implementing Regulation (EU) 2026/507, initially valid until 31 December 2027,  will expire on 31 December 2026.
+
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/update-derogation-fishery-products-granted-cabo-verde-2026-12-22_en
 
 ---
 
@@ -950,18 +998,6 @@ Elke 6 jaar vernieuwt het Ministerie van Infrastructuur en Waterstaat de waterpl
 
 ---
 
-## Commission allocates €61.2 million to boost Europe's Common Procurement under the European Defence Industry Programme
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Mon, 21 Dec 2026 00:00:00 +0100
-
-The European Commission allocates €61.2 million to support the first five projects under the Common Procurement Action (CPA) pillar of the European Defence Industry Programme (EDIP).
-
-**Originele publicatie:** https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en
-
----
-
 ## Commission clears €3 billion French compensation for La Poste's three public service missions under State aid rules
 
 **Bron:** Europese Commissie
@@ -971,6 +1007,18 @@ The European Commission allocates €61.2 million to support the first five proj
 The European Commission has approved, under EU State aid rules, France's plans to compensate La Poste for its universal postal service obligation, its territorial presence mission and its press transport and distribution mission over the period 2026-2030.
 
 **Originele publicatie:** https://competition-policy.ec.europa.eu/about/news/commission-clears-eur3-billion-french-compensation-la-postes-three-public-service-missions-under-2026-12-21_en
+
+---
+
+## Commission allocates €61.2 million to boost Europe's Common Procurement under the European Defence Industry Programme
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Mon, 21 Dec 2026 00:00:00 +0100
+
+The European Commission allocates €61.2 million to support the first five projects under the Common Procurement Action (CPA) pillar of the European Defence Industry Programme (EDIP).
+
+**Originele publicatie:** https://defence-industry-space.ec.europa.eu/commission-allocates-eur612-million-boost-europes-common-procurement-under-european-defence-industry-2026-12-21_en
 
 ---
 
@@ -1346,30 +1394,6 @@ Source : © European Union, 2026 - EP
 
 ---
 
-## Sharing knowledge and innovation: the European Commission conference explores AI in customs education
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-On 10 December 2026, DG TAXUD- the Directorate General for Taxation and Customs Union- held its 3rd online conference organised by the Project Group on the EU Customs Certificate of Recognition.
-
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en
-
----
-
-## CBAM: A conversation on the carbon price deduction
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-The European Commission has released the fifth in a series of online information sessions on the implementation of the EU’s Carbon Border Adjustment Mechanism (CBAM).
-
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en
-
----
-
 ## EDF: Results of the two calls for proposals addressing hypersonic threats
 
 **Bron:** Europese Commissie
@@ -1403,6 +1427,30 @@ The deadline for contributions is 14 January 2027.
 The European Commission published today a new implementing act updating the distribution of steel tariff quotas to the EU's trading partners defined in an implementing act adopted in June 2026.
 
 **Originele publicatie:** https://policy.trade.ec.europa.eu/news/commission-updates-eu-steel-tariff-quota-distribution-2026-12-18_en
+
+---
+
+## Sharing knowledge and innovation: the European Commission conference explores AI in customs education
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+On 10 December 2026, DG TAXUD- the Directorate General for Taxation and Customs Union- held its 3rd online conference organised by the Project Group on the EU Customs Certificate of Recognition.
+
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en
+
+---
+
+## CBAM: A conversation on the carbon price deduction
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+The European Commission has released the fifth in a series of online information sessions on the implementation of the EU’s Carbon Border Adjustment Mechanism (CBAM).
+
+**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en
 
 ---
 
@@ -1442,18 +1490,6 @@ When a devastating explosion ripped through Conakry’s main fuel depot in Decem
 
 ---
 
-## 8th Eastern Partnership Informal Working Group Meeting on Research and Innovation meeting in Slovenia
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-European Commission, Member States and Eastern Partnership countries discussed R&I cooperation, researchers’ mobility, AI in science and research security.
-
-**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/8th-eastern-partnership-informal-working-group-meeting-research-and-innovation-meeting-slovenia-2026-12-18_en
-
----
-
 ## CBAM Operator’s Emissions Report template is now available
 
 **Bron:** Europese Commissie
@@ -1463,6 +1499,18 @@ European Commission, Member States and Eastern Partnership countries discussed R
 On 18 December 2026, the European Commission published the CBAM Operator’s Emissions Report template.
 
 **Originele publicatie:** https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en
+
+---
+
+## 8th Eastern Partnership Informal Working Group Meeting on Research and Innovation meeting in Slovenia
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
+
+European Commission, Member States and Eastern Partnership countries discussed R&I cooperation, researchers’ mobility, AI in science and research security.
+
+**Originele publicatie:** https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/8th-eastern-partnership-informal-working-group-meeting-research-and-innovation-meeting-slovenia-2026-12-18_en
 
 ---
 
@@ -2642,6 +2690,16 @@ his study presents a systematic literature review of food waste and loss interve
 
 ---
 
+## Yemen: EU 27 statement on the humanitarian situation
+
+**Bron:** Raad van de EU - Persberichten
+
+The EU issued a statement on worsening humanitarian catastrophe in Yemen caused by Houthi escalation, the siege of Taiz and blocked humanitarian access. The EU condemns the siege and demands its immediate lift, unimpeded aid delivery, release of 70 detained aid workers, and compliance with international law, while reaffirming that only a UN-led political solution can end the conflict and pledging continued support, including nearly €2 billion delivered since 2015 and €110 million for 2026.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/22/yemen-eu-27-statement-on-the-humanitarian-situation/
+
+---
+
 ## Statement by President Costa on the adoption by the US Congress of the MATCH Act
 
 **Bron:** Raad van de EU - Persberichten
@@ -2829,16 +2887,6 @@ Council and the Parliament reach a provisional agreement on updated rules on wei
 EU ambassadors have agreed on the Council’s negotiating position for a proposed law to revise the European Labour Authority’s (ELA) mandate.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fair-labour-mobility-council-agrees-position-on-strengthening-the-european-labour-authority/
-
----
-
-## Fishing opportunities for 2027 in EU and non-EU waters: Council reaches agreement
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council reaches a political agreement on the fishing opportunities for 2027 in the Atlantic and the North Sea, and in the Mediterranean and the Black Seas.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement/
 
 ---
 
