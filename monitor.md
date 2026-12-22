@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-22T01:03:02.563851+00:00
+Laatste update: 2026-12-22T08:03:01.389602+00:00
 
 ## Answer to a written question - Red tape hindering access to EU funds - E-004013/2026(ASW)
 
@@ -674,6 +674,18 @@ Per 1 januari 2027 veranderen sommige regels voor burgers en organisaties. Hiero
 
 ---
 
+## Koning en staatssecretaris Herstel Toeslagen brengen werkbezoek in het kader van de hersteloperatie kinderopvangtoeslag
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Mon, 21 Dec 2026 10:30:00 GMT
+
+Zijne Majesteit de Koning brengt dinsdagochtend 19 januari samen met staatssecretaris Herstel Toeslagen Palmen-Schlangen een werkbezoek in het kader van de hersteloperatie kinderopvangtoeslag. Het werkbezoek staat in het teken van de voortgang en...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/21/koning-en-staatssecretaris-herstel-toeslagen-brengen-werkbezoek-in-het-kader-van-de-hersteloperatie-kinderopvangtoeslag
+
+---
+
 ## Written question - Transnational repression against EU citizens by the Lukashenka regime and Moscow - E-005165/2026
 
 **Bron:** Europees Parlement - Schriftelijke vragen
@@ -1295,18 +1307,6 @@ MOTION FOR A RESOLUTION pursuant to Rule 149 of the Rules of Procedure on the co
 MOTION FOR A RESOLUTION pursuant to Rule 149 of the Rules of Procedure ‘Moratorium and consultation with local communities on the installation of data centres in Europe’ Anthony Smith Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/B-10-2026-0512_EN.html
-
----
-
-## Indiening Beeld van de Uitvoering 2026 – informatie voor gemeenten
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 10:16:00 GMT
-
-Het college van B&W moet voor 1 maart 2027 het Beeld van de Uitvoering (BvdU) over 2026 bij het ministerie van Sociale Zaken en Werkgelegenheid (SZW) indienen. Het gaat hierbij om financiële informatie over de Participatiewet (inclusief...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/indiening-beeld-van-de-uitvoering-2026-informatie-voor-gemeenten
 
 ---
 
