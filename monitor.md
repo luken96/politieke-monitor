@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-22T21:42:42.857609+00:00
+Laatste update: 2026-12-23T01:49:05.176007+00:00
 
 ## Written question - France’s Regulatory Authority for Audiovisual and Digital Communication should not overstep its remit - E-005000/2026
 
