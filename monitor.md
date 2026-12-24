@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-23T21:40:01.000483+00:00
+Laatste update: 2026-12-24T02:00:17.624526+00:00
 
 ## Werknemer met beperking makkelijker naar werk door vaste loonkostensubsidie
 
