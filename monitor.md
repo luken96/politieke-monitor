@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-24T02:00:17.624526+00:00
+Laatste update: 2026-12-24T09:31:44.607577+00:00
 
 ## Werknemer met beperking makkelijker naar werk door vaste loonkostensubsidie
 
@@ -2486,6 +2486,16 @@ his study presents a systematic literature review of food waste and loss interve
 
 ---
 
+## Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom
+
+**Bron:** Raad van de EU - Persberichten
+
+Statement by the President of the European Council, the President of the European Commission, the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland and the Prime Minister of the United Kingdom.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/
+
+---
+
 ## Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of Russia’s destabilising activities
 
 **Bron:** Raad van de EU - Persberichten
@@ -2673,16 +2683,6 @@ The President of the European Council, António Costa, the President of the Euro
 President of the European Council, António Costa, addressed the press ahead of the EU-India Leaders’ meeting in Brussels, on 16 December 2026.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/press-remarks-by-president-antonio-costa-ahead-of-the-eu-india-leaders-meeting/
-
----
-
-## EUSM Lebanon: Council appoints the Heads of civilian and military pillars of newly established EU support mission
-
-**Bron:** Raad van de EU - Persberichten
-
-The Council has appointed Mr. Robert Boer and Brigadier General David Colussi as Heads of the civilian and military pillar of the EU Support Mission in Lebanon, respectively.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/eusm-lebanon-council-appoints-the-heads-of-civilian-and-military-pillars-of-newly-established-eu-support-mission/
 
 ---
 
