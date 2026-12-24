@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-24T09:31:44.607577+00:00
+Laatste update: 2026-12-24T16:52:44.885299+00:00
 
 ## Werknemer met beperking makkelijker naar werk door vaste loonkostensubsidie
 
@@ -1070,54 +1070,6 @@ Het kabinet wil scherpere keuzes maken over regionale samenwerking en een fundam
 
 ---
 
-## Benoeming raadsleden Nederlandse Sportraad
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-Anke Nizet en Jacco Vonhof worden raadsleden van de Nederlandse Sportraad. De ministerraad heeft ingestemd met deze voordracht. De benoemingen gaan in op 1 januari 2027 voor een periode van 4 jaar.
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoeming-raadsleden-nederlandse-sportraad
-
----
-
-## Benoeming hoofdofficier van het Landelijk Parket
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-J.A.C. (Jeroen) van Berkel wordt benoemd tot hoofdofficier van justitie van het Landelijk Parket. De ministerraad heeft op voorstel van minister Van Weel van Justitie en Veiligheid ingestemd met de benoeming van mr. Van Berkel. De benoeming gaat...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoeming-hoofdofficier-van-het-landelijk-parket
-
----
-
-## Ambassadeursbenoemingen
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-De ministerraad heeft op voorstel van minister Berendsen van Buitenlandse Zaken ingestemd met 16 ambassadeursbenoemingen. Deze zijn pas definitief als de gastlanden hun goedkeuring hebben verleend. De benoemingen gaan vanaf deze zomer in.
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/ambassadeursbenoemingen
-
----
-
-## Overheden en publieke dienstverleners gaan deals sluiten om digitalisering te versnellen
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-De rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners hebben besloten om samen tot deals te komen waarmee zij digitalisering binnen de overheid versnellen. De eerste 3 digitale deals richten zich op een soevereine...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/overheden-en-publieke-dienstverleners-gaan-deals-sluiten-om-digitalisering-te-versnellen
-
----
-
 ## Kabinet zet in op toekomstperspectief Groningen en Noord-Drenthe
 
 **Bron:** Rijksoverheid Nieuws
@@ -1163,6 +1115,54 @@ De rijksministerraad heeft op voorstel van staatssecretaris Van Bruggen van Just
 Het kabinet gaat op een gepaste wijze erkenning geven aan datgene dat de Molukse gemeenschappen in Nederland is overkomen. De ministerraad heeft daarmee ingestemd op voorstel van minister Sterk van Langdurige Zorg, Jeugd en Sport.
 
 **Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-aan-de-slag-met-moluks-erkenningstraject
+
+---
+
+## Kabinet zet stap richting 1 landelijke organisatie tegen discriminatie
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De ministerraad heeft op voorstel van minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties ingestemd met het wetsvoorstel Preventie van en bijstand bij discriminatie. Met dit wetsvoorstel komt er straks 1 landelijke organisatie voor de...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-zet-stap-richting-1-landelijke-organisatie-tegen-discriminatie
+
+---
+
+## Benoeming raadsleden Nederlandse Sportraad
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+Anke Nizet en Jacco Vonhof worden raadsleden van de Nederlandse Sportraad. De ministerraad heeft ingestemd met deze voordracht. De benoemingen gaan in op 1 januari 2027 voor een periode van 4 jaar.
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoeming-raadsleden-nederlandse-sportraad
+
+---
+
+## Benoeming hoofdofficier van het Landelijk Parket
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+J.A.C. (Jeroen) van Berkel wordt benoemd tot hoofdofficier van justitie van het Landelijk Parket. De ministerraad heeft op voorstel van minister Van Weel van Justitie en Veiligheid ingestemd met de benoeming van mr. Van Berkel. De benoeming gaat...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoeming-hoofdofficier-van-het-landelijk-parket
+
+---
+
+## Ambassadeursbenoemingen
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De ministerraad heeft op voorstel van minister Berendsen van Buitenlandse Zaken ingestemd met 16 ambassadeursbenoemingen. Deze zijn pas definitief als de gastlanden hun goedkeuring hebben verleend. De benoemingen gaan vanaf deze zomer in.
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/ambassadeursbenoemingen
 
 ---
 
