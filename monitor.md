@@ -1,6 +1,30 @@
 # Politieke monitor
 
-Laatste update: 2026-12-28T01:44:12.648770+00:00
+Laatste update: 2026-12-28T08:53:54.910794+00:00
+
+## Biotech-sector belangrijk voor maatschappij en economische groei: kabinet investeert in 57 nieuwe projecten
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Mon, 28 Dec 2026 05:30:00 GMT
+
+Van een geneesmiddel voor beschadigde longen tot het bestrijden van bodemschimmel: biotechnologie is onmisbaar voor onze gezondheid en leefbaarheid. Het is bovendien een sector waar Nederland sterk in is en waar we, ook in de toekomst, veel geld...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/28/biotech-sector-belangrijk-voor-maatschappij-en-economische-groei-kabinet-investeert-in-57-nieuwe-projecten
+
+---
+
+## European Health Insurance Card: keeping you safe while travelling abroad
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Mon, 28 Dec 2026 00:00:00 +0100
+
+The EHIC allows you to receive necessary and urgent medical care abroad, including for chronic or existing illnesses, as well as pregnancy and childbirth. EHIC is valid in any EU country, Iceland, Liechtenstein, Norway, Switzerland, and the United Kingdom.
+
+**Originele publicatie:** https://commission.europa.eu/news-and-media/news/european-health-insurance-card-keeping-you-safe-while-travelling-abroad-2026-12-28_en
+
+---
 
 ## Werknemer met beperking makkelijker naar werk door vaste loonkostensubsidie
 
@@ -14,18 +38,6 @@ Minister Thierry Aartsen (Werk en Participatie) vereenvoudigt de loonkostensubsi
 
 ---
 
-## EU agri-food trade surplus reaches €46.2 billion
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 23 Dec 2026 00:00:00 +0100
-
-The latest monthly agri-food trade report shows developments in imports and exports of EU agri-food products until October 2026.
-
-**Originele publicatie:** https://agriculture.ec.europa.eu/media/news/eu-agri-food-trade-surplus-reaches-eur462-billion-2026-12-23_en
-
----
-
 ## Commission reports on partner countries' compliance with visa-free travel requirements
 
 **Bron:** Europese Commissie
@@ -35,18 +47,6 @@ The latest monthly agri-food trade report shows developments in imports and expo
 On 23 December, the Commission adopted its ninth Visa Suspension Mechanism report, monitoring the EU visa-free regimes. While most partner countries have taken steps to address the recommendations issued under the previous Visa Suspension Mechanism reports, challenges persist.
 
 **Originele publicatie:** https://home-affairs.ec.europa.eu/news/commission-reports-partner-countries-compliance-visa-free-travel-requirements-2026-12-23_en
-
----
-
-## Vocational Excellence in Action | Issue 1
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Wed, 23 Dec 2026 00:00:00 +0100
-
-This edition of Vocational Excellence in Action explores how strong, sustainable partnerships drive vocational excellence. Drawing on recent research and case studies, it highlights the role of collaboration between education, industry and other stakeholders in building effective skills ecosystems.
-
-**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/vocational-excellence-action-issue-1-2026-12-23_en
 
 ---
 
@@ -71,6 +71,42 @@ In the third quarter of 2026, 50.7% of the electricity generated in the EU came 
 The Regulation suspending the obligation under the Packaging and Packaging Waste Regulation (PPWR) for certain EU producers to appoint an authorised representative in other Member States was published today.
 
 **Originele publicatie:** https://environment.ec.europa.eu/news/suspension-authorised-representative-requirement-under-packaging-rules-published-official-journal-2026-12-23_en
+
+---
+
+## EU agri-food trade surplus reaches €46.2 billion
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Wed, 23 Dec 2026 00:00:00 +0100
+
+The latest monthly agri-food trade report shows developments in imports and exports of EU agri-food products until October 2026.
+
+**Originele publicatie:** https://agriculture.ec.europa.eu/media/news/eu-agri-food-trade-surplus-reaches-eur462-billion-2026-12-23_en
+
+---
+
+## Bulgaria and Romania celebrate 20 years in the European Union
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Wed, 23 Dec 2026 00:00:00 +0100
+
+1 January 2027 will mark the 20th anniversary of Bulgaria and Romania joining the European Union.
+
+**Originele publicatie:** https://enlargement.ec.europa.eu/news/bulgaria-and-romania-celebrate-20-years-european-union-2026-12-23_en
+
+---
+
+## Vocational Excellence in Action | Issue 3
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Wed, 23 Dec 2026 00:00:00 +0100
+
+Learn how the 2026 ETF Camp in Poland brought together VET centres from 18 countries to strengthen international cooperation, explore the ISATCOVE self-assessment tool and advance vocational excellence as a driver of innovation and VET reform.
+
+**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/vocational-excellence-action-issue-3-2026-12-23_en
 
 ---
 
@@ -734,6 +770,18 @@ The European Commission has launched a call for evidence to support the preparat
 
 ---
 
+## Vocational Excellence in Action | Issue 2
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Tue, 22 Dec 2026 00:00:00 +0100
+
+Discover how international cooperation is driving innovation and excellence in vocational education and training. Explore global partnerships, applied research and new approaches to skills development, alongside expert insights, resources and events.
+
+**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/vocational-excellence-action-issue-2-2026-12-22_en
+
+---
+
 ## Answer to a written question - Red tape hindering access to EU funds - E-004013/2026(ASW)
 
 **Bron:** Europees Parlement - Antwoorden op schriftelijke vragen
@@ -974,6 +1022,18 @@ The interim evaluation finds that CAP Strategic Plans are broadly on track, whil
 
 ---
 
+## Vocational Excellence in Action | Issue 1
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Mon, 21 Dec 2026 00:00:00 +0100
+
+This edition of Vocational Excellence in Action explores how strong, sustainable partnerships drive vocational excellence. Drawing on recent research and case studies, it highlights the role of collaboration between education, industry and other stakeholders in building effective skills ecosystems.
+
+**Originele publicatie:** https://employment-social-affairs.ec.europa.eu/news/vocational-excellence-action-issue-1-2026-12-21_en
+
+---
+
 ## Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions
 
 **Bron:** Europese Commissie
@@ -1154,18 +1214,6 @@ J.A.C. (Jeroen) van Berkel wordt benoemd tot hoofdofficier van justitie van het 
 
 ---
 
-## Ambassadeursbenoemingen
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-De ministerraad heeft op voorstel van minister Berendsen van Buitenlandse Zaken ingestemd met 16 ambassadeursbenoemingen. Deze zijn pas definitief als de gastlanden hun goedkeuring hebben verleend. De benoemingen gaan vanaf deze zomer in.
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/ambassadeursbenoemingen
-
----
-
 ## REPORT on the proposal for a regulation of the European Parliament and of the Council establishing the conditions for the implementation of the Union support to the Common Fisheries Policy, to the European Ocean Pact and of the Union’s maritime and aquaculture policy as part of the National and Regional Partnership Fund set out in Regulation (EU) [NRP Fund] for the period from 2028 to 2034 - A10-0354/2026
 
 **Bron:** Europees Parlement - Plenaire vergadering
@@ -1259,54 +1307,6 @@ Source : © European Union, 2026 - EP
 Source : © European Union, 2026 - EP
 
 **Originele publicatie:** https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-17-RCV_EN.pdf
-
----
-
-## Sharing knowledge and innovation: the European Commission conference explores AI in customs education
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-On 10 December 2026, DG TAXUD- the Directorate General for Taxation and Customs Union- held its 3rd online conference organised by the Project Group on the EU Customs Certificate of Recognition.
-
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en
-
----
-
-## CBAM: A conversation on the carbon price deduction
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-The European Commission has released the fifth in a series of online information sessions on the implementation of the EU’s Carbon Border Adjustment Mechanism (CBAM).
-
-**Originele publicatie:** https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en
-
----
-
-## EDF: Results of the two calls for proposals addressing hypersonic threats
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-On 17 December 2026, the European Commission announced the results of the two calls for proposals addressing hypersonic threats under the 2026 European Defence Fund (EDF) Work Programme.
-
-**Originele publicatie:** https://defence-industry-space.ec.europa.eu/edf-results-two-calls-proposals-addressing-hypersonic-threats-2026-12-18_en
-
----
-
-## Commission seeks evidence on certain single-use packaging restrictions that apply from 2030 onwards
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Fri, 18 Dec 2026 00:00:00 +0100
-
-The deadline for contributions is 14 January 2027.
-
-**Originele publicatie:** https://environment.ec.europa.eu/news/eu-seeks-evidence-2030-single-use-packaging-restrictions-2026-12-18_en
 
 ---
 
