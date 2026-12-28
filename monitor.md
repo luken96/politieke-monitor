@@ -1,6 +1,23 @@
 # Politieke monitor
 
-Laatste update: 2026-12-28T08:53:54.910794+00:00
+Laatste update: 2026-12-28T19:38:07.323873+00:00
+
+## De asielinstroom van week 52 bedroeg ongeveer 700
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Mon, 28 Dec 2026 11:02:00 GMT
+
+De asielinstroom van week 52, bestaande uit eerste asielaanvragen, herhaalde asielaanvragen, hervestiging, herplaatsing en nareizigers, bedroeg circa 700.
+
+De totale asielinstroom is als volgt onderverdeeld:
+
+ * 500 eerste aanvragen,
+ * 170...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/28/de-asielinstroom-van-week-52-bedroeg-ongeveer-700
+
+---
 
 ## Biotech-sector belangrijk voor maatschappij en economische groei: kabinet investeert in 57 nieuwe projecten
 
@@ -23,6 +40,23 @@ Van een geneesmiddel voor beschadigde longen tot het bestrijden van bodemschimme
 The EHIC allows you to receive necessary and urgent medical care abroad, including for chronic or existing illnesses, as well as pregnancy and childbirth. EHIC is valid in any EU country, Iceland, Liechtenstein, Norway, Switzerland, and the United Kingdom.
 
 **Originele publicatie:** https://commission.europa.eu/news-and-media/news/european-health-insurance-card-keeping-you-safe-while-travelling-abroad-2026-12-28_en
+
+---
+
+## De asielinstroom van week 51 bedroeg ongeveer 830
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Thu, 24 Dec 2026 08:40:00 GMT
+
+De asielinstroom van week 51, bestaande uit eerste asielaanvragen, herhaalde asielaanvragen, hervestiging, herplaatsing en nareizigers, bedroeg circa 830.
+
+De totale asielinstroom is als volgt onderverdeeld:
+
+ * 580 eerste aanvragen,
+ * 220...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/28/de-asielinstroom-van-week-51-bedroeg-ongeveer-830
 
 ---
 
@@ -1118,6 +1152,18 @@ Source : © European Union, 2026 - EP
 
 ---
 
+## Ambassadeursbenoemingen
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De ministerraad heeft op voorstel van minister Berendsen van Buitenlandse Zaken ingestemd met 16 ambassadeursbenoemingen. Deze zijn pas definitief als de gastlanden hun goedkeuring hebben verleend. De benoemingen gaan vanaf deze zomer in.
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/ambassadeursbenoemingen
+
+---
+
 ## Kabinet geeft richting aan betere regionale samenwerking
 
 **Bron:** Rijksoverheid Nieuws
@@ -1142,54 +1188,6 @@ De ministerraad heeft op voorstel van minister Heerma van Binnenlandse Zaken en 
 
 ---
 
-## Gerichter arbeidsmigratiebeleid: vakkrachten aantrekken, aangescherpte regels voor kennismigratie
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-Het kabinet start een pilot voor de werving van vakkrachten van buiten de Europese Unie. De pilot is bedoeld voor specifieke tekorten in cruciale sectoren, zoals technisch personeel voor de energietransitie. De pilot duurt naar verwachting 3 jaar....
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/gerichter-arbeidsmigratiebeleid-vakkrachten-aantrekken-aangescherpte-regels-voor-kennismigratie
-
----
-
-## Benoemingen bij Gemeenschappelijk Hof van Justitie
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-De rijksministerraad heeft op voorstel van staatssecretaris Van Bruggen van Justitie en Veiligheid ingestemd met enkele voordrachten voor benoeming bij het Gemeenschappelijk Hof van Justitie. Het betreft de benoeming van 3 plaatsvervangende leden...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoemingen-bij-gemeenschappelijk-hof-van-justitie
-
----
-
-## Kabinet aan de slag met Moluks erkenningstraject
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-Het kabinet gaat op een gepaste wijze erkenning geven aan datgene dat de Molukse gemeenschappen in Nederland is overkomen. De ministerraad heeft daarmee ingestemd op voorstel van minister Sterk van Langdurige Zorg, Jeugd en Sport.
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-aan-de-slag-met-moluks-erkenningstraject
-
----
-
-## Kabinet zet stap richting 1 landelijke organisatie tegen discriminatie
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-De ministerraad heeft op voorstel van minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties ingestemd met het wetsvoorstel Preventie van en bijstand bij discriminatie. Met dit wetsvoorstel komt er straks 1 landelijke organisatie voor de...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-zet-stap-richting-1-landelijke-organisatie-tegen-discriminatie
-
----
-
 ## Benoeming raadsleden Nederlandse Sportraad
 
 **Bron:** Rijksoverheid Nieuws
@@ -1211,6 +1209,18 @@ Anke Nizet en Jacco Vonhof worden raadsleden van de Nederlandse Sportraad. De mi
 J.A.C. (Jeroen) van Berkel wordt benoemd tot hoofdofficier van justitie van het Landelijk Parket. De ministerraad heeft op voorstel van minister Van Weel van Justitie en Veiligheid ingestemd met de benoeming van mr. Van Berkel. De benoeming gaat...
 
 **Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoeming-hoofdofficier-van-het-landelijk-parket
+
+---
+
+## Overheden en publieke dienstverleners gaan deals sluiten om digitalisering te versnellen
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners hebben besloten om samen tot deals te komen waarmee zij digitalisering binnen de overheid versnellen. De eerste 3 digitale deals richten zich op een soevereine...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/overheden-en-publieke-dienstverleners-gaan-deals-sluiten-om-digitalisering-te-versnellen
 
 ---
 
@@ -2526,7 +2536,7 @@ Statement by the High Representative on behalf of the European Union on the alig
 
 ---
 
-## Yemen: EU 27 statement on the humanitarian situation
+## Yemen: statement by the High Representative on behalf of the European Union on the humanitarian situation
 
 **Bron:** Raad van de EU - Persberichten
 
