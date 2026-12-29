@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-29T18:19:52.823141+00:00
+Laatste update: 2026-12-29T23:57:29.253146+00:00
 
 ## De asielinstroom van week 52 bedroeg ongeveer 700
 
