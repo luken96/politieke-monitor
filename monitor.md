@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2026-12-29T10:06:18.706138+00:00
+Laatste update: 2026-12-29T18:19:52.823141+00:00
 
 ## De asielinstroom van week 52 bedroeg ongeveer 700
 
@@ -1152,18 +1152,6 @@ Source : © European Union, 2026 - EP
 
 ---
 
-## Ambassadeursbenoemingen
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-De ministerraad heeft op voorstel van minister Berendsen van Buitenlandse Zaken ingestemd met 16 ambassadeursbenoemingen. Deze zijn pas definitief als de gastlanden hun goedkeuring hebben verleend. De benoemingen gaan vanaf deze zomer in.
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/ambassadeursbenoemingen
-
----
-
 ## Kabinet geeft richting aan betere regionale samenwerking
 
 **Bron:** Rijksoverheid Nieuws
@@ -1188,39 +1176,51 @@ De ministerraad heeft op voorstel van minister Heerma van Binnenlandse Zaken en 
 
 ---
 
-## Benoeming raadsleden Nederlandse Sportraad
+## Gerichter arbeidsmigratiebeleid: vakkrachten aantrekken, aangescherpte regels voor kennismigratie
 
 **Bron:** Rijksoverheid Nieuws
 
 **Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
 
-Anke Nizet en Jacco Vonhof worden raadsleden van de Nederlandse Sportraad. De ministerraad heeft ingestemd met deze voordracht. De benoemingen gaan in op 1 januari 2027 voor een periode van 4 jaar.
+Het kabinet start een pilot voor de werving van vakkrachten van buiten de Europese Unie. De pilot is bedoeld voor specifieke tekorten in cruciale sectoren, zoals technisch personeel voor de energietransitie. De pilot duurt naar verwachting 3 jaar....
 
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoeming-raadsleden-nederlandse-sportraad
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/gerichter-arbeidsmigratiebeleid-vakkrachten-aantrekken-aangescherpte-regels-voor-kennismigratie
 
 ---
 
-## Benoeming hoofdofficier van het Landelijk Parket
+## Benoemingen bij Gemeenschappelijk Hof van Justitie
 
 **Bron:** Rijksoverheid Nieuws
 
 **Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
 
-J.A.C. (Jeroen) van Berkel wordt benoemd tot hoofdofficier van justitie van het Landelijk Parket. De ministerraad heeft op voorstel van minister Van Weel van Justitie en Veiligheid ingestemd met de benoeming van mr. Van Berkel. De benoeming gaat...
+De rijksministerraad heeft op voorstel van staatssecretaris Van Bruggen van Justitie en Veiligheid ingestemd met enkele voordrachten voor benoeming bij het Gemeenschappelijk Hof van Justitie. Het betreft de benoeming van 3 plaatsvervangende leden...
 
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoeming-hoofdofficier-van-het-landelijk-parket
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/benoemingen-bij-gemeenschappelijk-hof-van-justitie
 
 ---
 
-## Overheden en publieke dienstverleners gaan deals sluiten om digitalisering te versnellen
+## Kabinet aan de slag met Moluks erkenningstraject
 
 **Bron:** Rijksoverheid Nieuws
 
 **Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
 
-De rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners hebben besloten om samen tot deals te komen waarmee zij digitalisering binnen de overheid versnellen. De eerste 3 digitale deals richten zich op een soevereine...
+Het kabinet gaat op een gepaste wijze erkenning geven aan datgene dat de Molukse gemeenschappen in Nederland is overkomen. De ministerraad heeft daarmee ingestemd op voorstel van minister Sterk van Langdurige Zorg, Jeugd en Sport.
 
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/overheden-en-publieke-dienstverleners-gaan-deals-sluiten-om-digitalisering-te-versnellen
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-aan-de-slag-met-moluks-erkenningstraject
+
+---
+
+## Kabinet zet stap richting 1 landelijke organisatie tegen discriminatie
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De ministerraad heeft op voorstel van minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties ingestemd met het wetsvoorstel Preventie van en bijstand bij discriminatie. Met dit wetsvoorstel komt er straks 1 landelijke organisatie voor de...
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-zet-stap-richting-1-landelijke-organisatie-tegen-discriminatie
 
 ---
 
