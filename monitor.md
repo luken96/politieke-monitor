@@ -1,6 +1,18 @@
 # Politieke monitor
 
-Laatste update: 2026-12-30T07:24:59.172900+00:00
+Laatste update: 2026-12-30T15:36:46.853387+00:00
+
+## Know your EU passenger rights before you travel
+
+**Bron:** Europese Commissie
+
+**Gepubliceerd:** Wed, 30 Dec 2026 00:00:00 +0100
+
+Travelling home for the holidays or off on a winter break? Find out what you can claim if your flight, train, bus or ferry doesn’t go as planned.
+
+**Originele publicatie:** https://commission.europa.eu/news-and-media/news/know-your-eu-passenger-rights-you-travel-2026-12-30_en
+
+---
 
 ## De asielinstroom van week 52 bedroeg ongeveer 700
 
@@ -1068,18 +1080,6 @@ This edition of Vocational Excellence in Action explores how strong, sustainable
 
 ---
 
-## Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions
-
-**Bron:** Europese Commissie
-
-**Gepubliceerd:** Sun, 20 Dec 2026 00:00:00 +0100
-
-Jordan's execution of a number of convicted criminals on 19 December is a deeply regrettable step.
-
-**Originele publicatie:** https://north-africa-middle-east-gulf.ec.europa.eu/news/jordan-joint-statement-hrvp-kallas-and-commissioners-suica-and-lahbib-latest-executions-2026-12-20_en
-
----
-
 ## Vogelgriep vastgesteld in Moergestel
 
 **Bron:** Rijksoverheid Nieuws
@@ -1152,6 +1152,18 @@ Source : © European Union, 2026 - EP
 
 ---
 
+## Ambassadeursbenoemingen
+
+**Bron:** Rijksoverheid Nieuws
+
+**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
+
+De ministerraad heeft op voorstel van minister Berendsen van Buitenlandse Zaken ingestemd met 16 ambassadeursbenoemingen. Deze zijn pas definitief als de gastlanden hun goedkeuring hebben verleend. De benoemingen gaan vanaf deze zomer in.
+
+**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/ambassadeursbenoemingen
+
+---
+
 ## Kabinet geeft richting aan betere regionale samenwerking
 
 **Bron:** Rijksoverheid Nieuws
@@ -1209,18 +1221,6 @@ De rijksministerraad heeft op voorstel van staatssecretaris Van Bruggen van Just
 Het kabinet gaat op een gepaste wijze erkenning geven aan datgene dat de Molukse gemeenschappen in Nederland is overkomen. De ministerraad heeft daarmee ingestemd op voorstel van minister Sterk van Langdurige Zorg, Jeugd en Sport.
 
 **Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-aan-de-slag-met-moluks-erkenningstraject
-
----
-
-## Kabinet zet stap richting 1 landelijke organisatie tegen discriminatie
-
-**Bron:** Rijksoverheid Nieuws
-
-**Gepubliceerd:** Fri, 18 Dec 2026 12:35:00 GMT
-
-De ministerraad heeft op voorstel van minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties ingestemd met het wetsvoorstel Preventie van en bijstand bij discriminatie. Met dit wetsvoorstel komt er straks 1 landelijke organisatie voor de...
-
-**Originele publicatie:** https://www.rijksoverheid.nl/actueel/nieuws/2026/12/18/kabinet-zet-stap-richting-1-landelijke-organisatie-tegen-discriminatie
 
 ---
 
