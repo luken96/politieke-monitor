@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2027-01-01T11:54:13.000684+00:00
+Laatste update: 2027-01-01T19:18:29.523712+00:00
 
 ## Know your EU passenger rights before you travel
 
@@ -2496,6 +2496,16 @@ his study presents a systematic literature review of food waste and loss interve
 
 ---
 
+## Weekly schedule of President António Costa
+
+**Bron:** Raad van de EU - Persberichten
+
+Weekly schedule of President António Costa, 4-10 January 2027.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2027/01/01/weekly-schedule-of-president-antonio-costa/
+
+---
+
 ## Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom
 
 **Bron:** Raad van de EU - Persberichten
@@ -2683,16 +2693,6 @@ The Presidents of the EU institutions signed a new Joint Declaration today on th
 The President of the European Council, António Costa, the President of the European Commission, Ursula von der Leyen, and the Prime Minister of India, Narendra Modi, met in Brussels on 16 December 2026.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/
-
----
-
-## Press remarks by President António Costa ahead of the EU-India Leaders’ meeting
-
-**Bron:** Raad van de EU - Persberichten
-
-President of the European Council, António Costa, addressed the press ahead of the EU-India Leaders’ meeting in Brussels, on 16 December 2026.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/press-remarks-by-president-antonio-costa-ahead-of-the-eu-india-leaders-meeting/
 
 ---
 
