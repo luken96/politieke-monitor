@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2027-01-02T08:36:09.645721+00:00
+Laatste update: 2027-01-02T15:53:49.699160+00:00
 
 ## Know your EU passenger rights before you travel
 
@@ -2496,6 +2496,16 @@ his study presents a systematic literature review of food waste and loss interve
 
 ---
 
+## Statement by President Costa and President von der Leyen on the situation in the Middle East
+
+**Bron:** Raad van de EU - Persberichten
+
+Statement by President Costa and President von der Leyen on the situation in the Middle East, 2 January 2027.
+
+**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2027/01/02/statement-by-president-costa-and-president-von-der-leyen-on-the-situation-in-the-middle-east/
+
+---
+
 ## Weekly schedule of President António Costa
 
 **Bron:** Raad van de EU - Persberichten
@@ -2683,16 +2693,6 @@ The European Council appointed Pablo Hernández de Cos as the next President of 
 The Presidents of the EU institutions signed a new Joint Declaration today on their shared legislative priorities: strengthening Europe's competitiveness, security, and social model by end of 2027.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/eu-priorities-for-2027-competitiveness-resilience-and-affordability/
-
----
-
-## Joint press release following the EU-India Leaders' meeting
-
-**Bron:** Raad van de EU - Persberichten
-
-The President of the European Council, António Costa, the President of the European Commission, Ursula von der Leyen, and the Prime Minister of India, Narendra Modi, met in Brussels on 16 December 2026.
-
-**Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/
 
 ---
 
