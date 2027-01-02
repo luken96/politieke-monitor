@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2027-01-01T19:18:29.523712+00:00
+Laatste update: 2027-01-02T00:56:49.723308+00:00
 
 ## Know your EU passenger rights before you travel
 
