@@ -1,6 +1,6 @@
 # Politieke monitor
 
-Laatste update: 2027-01-02T15:53:49.699160+00:00
+Laatste update: 2027-01-02T20:25:47.750879+00:00
 
 ## Know your EU passenger rights before you travel
 
@@ -2510,7 +2510,7 @@ Statement by President Costa and President von der Leyen on the situation in the
 
 **Bron:** Raad van de EU - Persberichten
 
-Weekly schedule of President António Costa, 4-10 January 2027.
+Weekly schedule of President António Costa, 2-10 January 2027.
 
 **Originele publicatie:** https://www.consilium.europa.eu/en/press/press-releases/2027/01/01/weekly-schedule-of-president-antonio-costa/
 
